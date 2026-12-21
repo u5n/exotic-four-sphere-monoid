@@ -1,0 +1,31 @@
+{
+  "utc_logged": "2026-12-21 21:46:45 UTC",
+  "method": "GitHub search_commits on each repository, empty query with topn=1, default order",
+  "heads": [
+    {
+      "repo": "openai/math",
+      "sha": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+      "url": "https://github.com/openai/math/commit/25d68c071b4859f800ddbe07a3d51f37830104d2"
+    },
+    {
+      "repo": "anthropics/formal-math",
+      "sha": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+      "url": "https://github.com/anthropics/formal-math/commit/6bb031d7ecd6f25331359cd20e5d4333f389da9b"
+    },
+    {
+      "repo": "mathcommunity/oai-math-revised",
+      "sha": "f0a646a3f3e5a4e1214f78ce7cbe647ce76b752f",
+      "url": "https://github.com/mathcommunity/oai-math-revised/commit/f0a646a3f3e5a4e1214f78ce7cbe647ce76b752f"
+    },
+    {
+      "repo": "PalomarRegistry/PalomarTemplate",
+      "sha": "40509cb5b9a2721d6b662ad4f44dcb59e1b7d3b6",
+      "url": "https://github.com/PalomarRegistry/PalomarTemplate/commit/40509cb5b9a2721d6b662ad4f44dcb59e1b7d3b6"
+    },
+    {
+      "repo": "PalomarRegistry/PalomarPolicy",
+      "sha": "e82841006f41e7f9d7504869134b7989e3a73d07",
+      "url": "https://github.com/PalomarRegistry/PalomarPolicy/commit/e82841006f41e7f9d7504869134b7989e3a73d07"
+    }
+  ]
+}

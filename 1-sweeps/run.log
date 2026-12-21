@@ -1,0 +1,6 @@
+Polarized rank 2 symbolic, ranks 2..5 by permutation cycles and conjugation recurrence OK
+625 torus products, 32 paired powers, first jet composition and projective descent OK
+Perfect Lie brackets in ranks 2..5, adjoint action and all 255 grading supports in grades 0..7 OK
+Sharp pole witnesses, exact cyclotomic remainders: 153
+Positive characteristic multiplicity criterion for nonzero nodes over F2,F3,F5,F7 through length four OK
+Primitive coefficients 1..19, full-column signed ternary matrices: 624 plus four torsion examples. Width counts OK

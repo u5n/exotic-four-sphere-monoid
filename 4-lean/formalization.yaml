@@ -1,0 +1,104 @@
+version: "v0.4"
+
+project:
+  name: "Sweep381 — trace moments, charge support and stable multiplicities"
+  description: >-
+    Fourteen Lean theorems establish rank-two matrix identities and an abstract
+    trace recurrence, a sharp test for products of power sums, support detection
+    on a finite grid with signed weights, two charge-support lemmas, and recovery
+    of two multiplicities in a commutative monoid after a common addition.
+    The last result assumes a statistic that is additive on the specified words
+    and polynomial along tails, together with a swap of the two generators.
+  authors:
+    - name: "Haozun Huang"
+      orcid: "0009-0001-3656-0400"
+  responsible_maintainers:
+    - name: "Haozun Huang"
+      github: "u5n"
+      orcid: "0009-0001-3656-0400"
+  license: MIT
+
+classification:
+  arxiv: [math.GT, math.CO]
+  msc2020: [20M14, 57R55]
+
+sources:
+  - title: "Chirality, Low-Energy Additivity, and a Stable Rank-Two Free Submonoid of Smooth Homotopy Four-Spheres"
+    type: paper
+    authors: ["Haozun Huang"]
+    location: "https://github.com/u5n/exotic-four-sphere-monoid/blob/main/paper/main.pdf"
+    relationship: formalizes
+    note: >-
+      Preprint of 22 December 2026. Section 7 identifies the algebraic
+      implications of Sections 4–6 covered here.
+  - title: "Polynomial monopole degrees and infinitely many exotic four-spheres"
+    type: paper
+    authors: ["OpenAI"]
+    location: "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf"
+    relationship: background
+    note: "Theorem 4.1 motivates the finite-difference hypotheses."
+  - title: "The exact Yamabe invariant of an exotic four-sphere"
+    type: paper
+    authors: ["OpenAI"]
+    location: "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf"
+    relationship: background
+    note: "The crossed filling supplies the geometric application of the swap."
+  - title: "The connected-sum monoid of smooth homotopy four-spheres"
+    type: paper
+    authors: ["OpenAI"]
+    location: "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/paper.pdf"
+    relationship: adapts
+    note: "Only the finite-grid step in Lemma 5.1 enters grid_support."
+  - title: "Gluing, sweep operators and skein width in dimension four"
+    type: paper
+    authors: ["OpenAI"]
+    location: "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/paper.pdf"
+    relationship: adapts
+    note: "Only the common-parameter trace algebra of Theorem 4.4 is modeled."
+  - title: "Trace dictionary and a sharp number of power tests"
+    type: other
+    location: "Unpublished companion note, Section 2, December 2026"
+    relationship: formalizes
+    note: "Companion note. The power-sum test and sharpness witness are auxiliary to the manuscript."
+
+related_formalizations:
+  - id: "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/381.md"
+    relationship: independent
+    note: "Separate upstream target on smooth Poincaré. Sweep381 imports only Mathlib."
+
+status:
+  scope: >-
+    The fourteen targets in comparator.json are proved. The geometric
+    construction of the degree, its orientation values and word formula,
+    and the existence of geometric sweep operators are outside this scope.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+
+automation:
+  methods:
+    - method: agent
+      models: ["GPT-6"]
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, pinned Mathlib, Lake Comparator, Python and SymPy"
+      prompting_notes: "Develop algebraic statements, test examples, formalize proofs and audit dependencies."
+  notes: >-
+    Haozun Huang set the research questions and directed the project.
+    Codex assisted with derivations, counterexample searches, both Lean
+    modules, verification scripts and mathematical writing. Responsibility
+    for the content and any submission rests with the human author.
+
+fidelity:
+  divergences: >-
+    The matrix model specializes a trace identity. The abstract recurrence
+    assumes cyclicity and polarization. The sharpness example assumes a root
+    of prescribed order. The common-summand theorem assumes the statistic
+    and its properties. See README.md for the statement map.
+
+review:
+  status: self-assessed
+  notes: >-
+    The local run on Windows checked the axiom lists and recorded six
+    acceptances on exported terms without sandbox isolation. Challenge
+    and Solution both contain proofs. No independent peer review or
+    Palomar evaluation is claimed.

@@ -1,0 +1,4 @@
+# Exact environment for the offline checker on Python 3.13.18
+sympy==1.14.0
+PyYAML==6.0.3
+PyMuPDF==1.28.2

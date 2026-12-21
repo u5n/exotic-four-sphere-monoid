@@ -1,0 +1,106 @@
+% Compile from paper/ with XeLaTeX (successive runs) or Tectonic.
+\documentclass[11pt,twoside]{article}
+\usepackage[letterpaper,textwidth=6.08in,textheight=8.80in,headheight=15pt,
+  headsep=17pt,footskip=27pt,centering]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,xcolor,tikz-cd,fancyhdr,enumitem}
+\usepackage[unicode,colorlinks,bookmarksnumbered,hypertexnames=false]{hyperref}
+\definecolor{ink}{RGB}{24,57,83}
+\definecolor{link}{RGB}{17,79,108}
+\hypersetup{linkcolor=link,citecolor=link,urlcolor=link,
+  pdftitle={Chirality, Low-Energy Additivity, and a Stable Rank-Two Free Submonoid of Smooth Homotopy Four-Spheres},
+  pdfauthor={Haozun Huang},pdfsubject={Smooth four-manifolds and scalar curvature},
+  pdfkeywords={homotopy four-spheres, connected sum, monopole degree, Yamabe invariant}}
+\urlstyle{same}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[LE,RO]{\small\thepage}
+\fancyhead[CE]{\small\scshape Haozun Huang}
+\fancyhead[CO]{\small\scshape Chirality and connected sums of homotopy four-spheres}
+\renewcommand{\headrulewidth}{0.25pt}
+\setlength{\parindent}{1.35em}
+\setlength{\emergencystretch}{1.4em}
+\setlist{leftmargin=*,topsep=4pt,itemsep=3pt,parsep=0pt}
+\allowdisplaybreaks[1]
+\raggedbottom
+\clubpenalty=6000 \widowpenalty=6000 \displaywidowpenalty=6000
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\theoremstyle{definition}
+\newtheorem{defn}[thm]{Definition}
+\newtheorem{ex}[thm]{Example}
+\theoremstyle{remark}
+\newtheorem{rem}[thm]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\NN}{\mathbb N}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\Sph}{\mathcal S}
+\newcommand{\cV}{\mathcal V}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\su}{\mathfrak{su}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\Ric}{\mathrm{Ric}}
+\newcommand{\Sc}{\mathrm{Scal}}
+\newcommand{\vol}{\mathrm{vol}}
+\newcommand{\CT}{\mathrm{CT}}
+\newcommand{\ev}{\mathrm{ev}}
+\newcommand{\supp}{\mathrm{supp}}
+\newcommand{\Gr}{\mathrm{Gr}}
+\newcommand{\tr}{\mathrm{tr}}
+\newcommand{\rank}{\mathrm{rank}}
+\newcommand{\SU}{\mathrm{SU}}
+\newcommand{\Stab}{\mathrm{Stab}}
+\newcommand{\qst}{q_*}
+\newcommand{\ps}{\psi}
+\newcommand{\Ep}{E^{\mathrm{op}}}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\Dref}[1]{\cite[#1]{D}}
+\newcommand{\Yref}[1]{\cite[#1]{Y}}
+\newcommand{\Mref}[1]{\cite[#1]{M}}
+\newcommand{\Xref}[1]{\cite[#1]{X}}
+\newcommand{\commit}{25d68c071b4859f800ddbe07a3d51f37830104d2}
+\newcommand{\oaipaper}[2]{\href{https://github.com/openai/math/blob/\commit/preprints/#1-December-4-2026/paper.pdf}{\emph{#2}}}
+\newcommand{\repourl}{https://github.com/u5n/exotic-four-sphere-monoid}
+\newcommand{\documenttitle}{Chirality, Low-Energy Additivity, and a Stable Rank-Two Free Submonoid of Smooth Homotopy Four-Spheres}
+\begin{document}
+\thispagestyle{plain}
+\pdfbookmark[1]{Title and abstract}{front}
+\begin{center}
+{\Large\bfseries\color{ink} Chirality, Low-Energy Additivity, and a Stable\\[3pt]
+Rank-Two Free Submonoid of Smooth\\[3pt] Homotopy Four-Spheres\par}
+\vspace{12pt}
+{\large Haozun Huang}\par
+\vspace{3pt}
+{\small\href{https://orcid.org/0009-0001-3656-0400}{ORCID 0009-0001-3656-0400}
+\quad$\cdot$\quad 22 December 2026}
+\end{center}
+\begin{abstract}
+\noindent Let \(E\) be the oriented crossed filling of the OpenAI four-sphere construction. We prove that its monopole degree vanishes in the reverse orientation, whereas the given orientation has nonzero degree. The proof converts near equality in the scalar curvature estimate into a local rank restriction on spin curvature. The punctured exceptional curve in the limiting Kähler--Einstein surface then determines the orientation. We also construct a simultaneous polynomial degree that is additive on words of homotopy spheres whose individual squared negative Yamabe parts are less than \(512\pi^2/3\). A sharp moment estimate on circle-fixed spinors permits this refinement within the original finite-diagram construction. Consequently \(E\) and \(-E\) generate a free commutative monoid of rank two, even after a common homotopy-sphere summand is added. The sphere \(E\#(-E)\) is exotic. For the separate collision method, we determine the optimal number of colors in the scalar identities, characterize their obstruction for overlapping supports, and prove a quantitative alternative between infinite rational rank and failures of cancellation.
+\end{abstract}
+\smallskip
+{\small\noindent\textit{2020 Mathematics Subject Classification.}
+Primary 57R55. Secondary 53C21, 57R57, 20M14.\par}
+\input{introduction}
+\input{stabilizers}
+\input{curvature}
+\input{additivity}
+\input{applications}
+\input{collisions}
+\clearpage
+\input{verification}
+\clearpage
+\appendix
+\input{appendix}
+\clearpage
+\input{references}
+\end{document}

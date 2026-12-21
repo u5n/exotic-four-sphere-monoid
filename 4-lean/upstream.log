@@ -1,0 +1,16 @@
+Pin 25d68c071b4859f800ddbe07a3d51f37830104d2
+Module root: OAI.Geometry.SmoothPoincare
+Reachable OAI modules 2616 physical lines 428137
+OAI branches [('AlgebraicTopology', 107), ('Analysis', 18), ('DifferentialTopology', 371), ('GeometricTopology', 125), ('Geometry', 1), ('LinearAlgebra', 1), ('Yamabe', 1993)]
+Direct non-OAI import roots ['Lean', 'Mathlib', 'Std']
+Unresolved OAI imports []
+Flagged module / token pairs []
+Topic token hits []
+SHA256 of sorted module-name + space + source-SHA256 + LF records 86c3904137bae5e12fa4bb50b5b06b728a10298a64265454dfb813585ce351e6
+Upstream challenge placeholders (line numbers) [43]
+OAI.Geometry.SmoothPoincare [(71, 'smooth_dimension_four_false')]
+OAI.Yamabe.ExoticSphere [(55, 'filling_has_degree_two_and_is_exotic'), (61, 'exotic_four_sphere_exists')]
+OAI.Yamabe.TorusCap.FillingDegree [(24, 'fillingDegreeFormula_eq')]
+OAI.GeometricTopology.SphereRecognition.SmoothSphere [(93, 'homeomorphic_of_homotopy')]
+OAI.Yamabe.CountTransfer.Calibration [(23, 'calibrated_of_transfer'), (34, 'Calibrated.not_diffeomorphic_sphere')]
+Lexical traversal only. External libraries, macro expansions and kernel dependencies excluded.

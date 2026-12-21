@@ -1,0 +1,64 @@
+UTC 2026-12-21T21:42:14.320513+00:00
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+> lean --version
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+exit 0
+SHA256 Audit.lean c39cda92cb89287985afc23ff1a2654c603cc6e750957bcb2f45fbdacc439cd3
+SHA256 Challenge.lean b021a6ebb251b0194f41afcc920ca7a4dbbac49d4cb5701d3c9f7f1e5ae94e54
+SHA256 Solution.lean 9ae87c1231fde734238983e83c8e2f94dde161722afc30d9701b156aab3ee12e
+> lean -o <scratch>/Challenge.olean Challenge.lean
+exit 0
+> leanexport Challenge -- Quot Quot.mk Quot.lift Quot.ind Sweep381.polarized Sweep381.determinant_trace Sweep381.double_pass Sweep381.paired_step Sweep381.moment_zero Sweep381.paired_detect Sweep381.cancel_tail Sweep381.pseudo_step Sweep381.grid_support Sweep381.invisible_stabilizer Sweep381.paired_sharp Sweep381.forced_witness Sweep381.charge_collapse Sweep381.stable_rank_two propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+exit 0
+export SHA256 Challenge.ndjson 39573779 925e2ff22f7e7960a5902275a8dc38eb39cab89fbfd6231d6cb9efbb29f74278
+> lean -o <scratch>/Solution.olean Solution.lean
+exit 0
+> leanexport Solution -- Quot Quot.mk Quot.lift Quot.ind Sweep381.polarized Sweep381.determinant_trace Sweep381.double_pass Sweep381.paired_step Sweep381.moment_zero Sweep381.paired_detect Sweep381.cancel_tail Sweep381.pseudo_step Sweep381.grid_support Sweep381.invisible_stabilizer Sweep381.paired_sharp Sweep381.forced_witness Sweep381.charge_collapse Sweep381.stable_rank_two propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+exit 0
+export SHA256 Solution.ndjson 39656495 3244a3c9c072b078da14576328f9482f7ef380ff04f37d63c5cfc9580dfe5c29
+> lean Audit.lean
+'Sweep381.polarized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep381.determinant_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep381.double_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep381.paired_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep381.moment_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep381.paired_detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep381.cancel_tail' depends on axioms: [propext]
+'Sweep381.pseudo_step' depends on axioms: [propext, Quot.sound]
+'Sweep381.grid_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep381.invisible_stabilizer' depends on axioms: [propext]
+'Sweep381.paired_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep381.forced_witness' does not depend on any axioms
+'Sweep381.charge_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep381.stable_rank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+> lake comparator --paranoid --challenge-from-export <scratch>/Challenge.ndjson --solution-from-export <scratch>/Solution.ndjson --inadvisably-no-sandbox
+WARNING: Sandbox disabled, this run is not trustworthy.
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 8708 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 8707 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 8707 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+exit 0
+UTC 2026-12-21T21:43:52.210871+00:00

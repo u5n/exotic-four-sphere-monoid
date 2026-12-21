@@ -1,0 +1,172 @@
+\section{Sharp algebraic boundaries for connected sums}\label{sec:collision}
+
+This section addresses the scalar method of M independently of the crossed filling. The three parts of Theorem~\ref{thm:D} have different logical scopes. The first is universal algebra over a field of characteristic zero, the second tests a specified list of necessary conditions for equality, and the third concerns an actual submonoid of smooth types.
+
+\subsection{A sharp color threshold}
+
+Let $K$ be algebraically closed of characteristic zero. Let $U$ be a diagonalizable group with finitely generated character group $\Gamma$. Put $C=\pi_0(U)$, so $d=|C|=|\Gamma_{\rm tors}|$. Given a finite nonempty set $D_1$, set $\cA=K^{D_1}$. Through arity $N$ consider linear maps
+\[
+             F_n\colon\cA^{\otimes n}\longrightarrow K[U^n],
+                        \qquad 0\le n\le N,\qquad F_0=1 .
+\]
+Assume equivariance under simultaneous permutations of inputs and variables. A unit input deletes its variable, and restricting two variables to equality replaces their two inputs by their product. Finally require
+\begin{equation}\label{eq:ct}
+        \CT F_n(f_1,\ldots,f_n)=\prod_i\CT F_1(f_i).
+\end{equation}
+Here $\CT$ extracts the coefficient of the zero character in \emph{every} slot, including the torsion coordinates. Call the least $N$ forcing
+\[
+             p=\CT F_1(e)\in\{0,1/d,\ldots,1\}
+\]
+for all indicators $e$ and all $D_1$ the threshold. These are the scalar axioms of \Mref{Lemma~5.1}. We also consider the extra requirement of invariance under common translation by $U$, equivalent to total charge zero.
+
+\begin{proof}[Proof of Theorem~\ref{thm:D}(i), sufficiency]
+Suppose $1\le n\le N-2$. In one slot insert an indicator $e$, then replace it by two and three copies in turn. Fix the other arguments. Call the three resulting functions $H_j$ in $j$ variables. By collision,
+\[
+            H_3(s,s,t)=H_2(s,t),\qquad H_j(t,\ldots,t)=H_1(t).
+\]
+At a full diagonal the last differentials of $H_3$ and $H_2$ agree. Denote this covector by $\eta$. Symmetry and the second identity give $\mathrm d H_1=2\eta=3\eta$, so $\mathrm d H_1=0$. On a torus in characteristic zero this makes every nonconstant Laurent coefficient vanish, by logarithmic differentiation. Indicators span the algebra. Repeating in each slot gives a function of components alone. Thus $N=d+3$ suffices to obtain component functions through $d+1$. For finite $U$ the same conclusion holds directly for $N=d+1$.
+
+The constant term of a component function is its average by character orthogonality. Let $b_j$ be the sum of $F_j(e,\ldots,e)$ over ordered distinct components, with $b_0=1$. Partition a list of $n$ components according to equality of its entries. Collision, symmetry and \eqref{eq:ct} give
+\[
+          (dp)^n=\sum_{j=0}^n S(n,j)b_j,\qquad 0\le n\le d+1 .
+\]
+Here $S(n,j)$ counts partitions into $j$ nonempty blocks. This Stirling matrix is triangular with diagonal one. Comparing with the falling-factorial expansion of $x^n$ yields
+\[
+        b_j=(dp)_{\underline j},\qquad
+        (x)_{\underline j}=\prod_{l=0}^{j-1}(x-l).
+\]
+Since $b_{d+1}=0$, the grid assertion follows.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:D}(i), sharpness]
+Take $D_1=\{0,1\}$, let $e$ be the indicator of $1$ and use the basis $1,e$. Fix $p=1/(d+1)$, off the grid. It suffices to prescribe $H_n=F_n(e,\ldots,e)$. Define all tuples of basis inputs by deleting the unit slots and extend multilinearly. A collision involving a unit is then deletion at the coinciding point. All other collisions and \eqref{eq:ct} reduce to the all-$e$ formulas.
+
+For a list occupying $j$ distinct components assign the baseline
+\begin{equation}\label{eq:base}
+                 B_j=\frac{(dp)_{\underline j}}{(d)_{\underline j}},
+                    \qquad 0\le j\le d .
+\end{equation}
+Merging equal points does not change this value. For $n\le d$ the partition argument just used gives constant term $p^n$. This proves sharpness for a finite group.
+
+In positive free rank choose a splitting of $U$ into a torus and its finite component group. Use one torus coordinate and put
+\[
+                     Q(x,y)=(1-x/y)(1-y/x).
+\]
+This symmetric Laurent polynomial vanishes at coincidence, has constant term two, and is invariant under common scaling. Component patterns are open and closed, so the prescriptions below define regular functions. Continue the baseline \eqref{eq:base} to $d+1$ and $d+2$, with the following corrections supported only where all $d$ components occur.
+
+In arity $d+1$ one component occurs twice, with coordinates $x,y$. Add $aQ(x,y)$. Its contribution to the constant term is
+\[
+                      a\,\frac{d(d+1)!}{d^{\,d+1}} .
+\]
+Indeed there are $d(d+1)!/2$ such ordered lists of components. Choose $a$ uniquely to obtain $p^{d+1}$. On every diagonal the correction disappears.
+
+In arity $d+2$ use the corrections
+\[
+ \begin{array}{ll}
+ \text{one triple }x,y,z &
+       \dfrac a2\big(Q(x,y)+Q(x,z)+Q(y,z)\big),\\[3pt]
+ \text{two doubles }x,y\text{ and }z,w &
+       a\big(Q(x,y)+Q(z,w)\big).
+ \end{array}
+\]
+Identifying equal points specializes either expression to the required correction in arity $d+1$. A missing component cannot be created by a collision. Finally, on the triple pattern only, add
+\[
+                         b\,Q(x,y)Q(x,z)Q(y,z).
+\]
+This term vanishes on each diagonal. Its Laurent constant term on the triple is $6b$, by expanding the product of a Vandermonde determinant and the same determinant in inverse variables. Exactly the six equal-permutation terms survive. The triple pattern has positive rational frequency even for $d=1$. There is therefore a unique $b$ giving constant term $p^{d+2}$. These formulas depend only on the equality pattern of component labels and coordinate ratios. They are translation invariant and realize the off-grid value through $d+2$.
+\end{proof}
+
+\subsection{All arities and signed weights}
+
+\begin{prop}\label{prop:hist}
+In all arities the scalar systems correspond to $K$-valued weights of total mass one on the assignments $\omega\colon C\to D_1$ whose pushforward under the histogram map is a point mass. With common translation invariance, the weights must also be invariant under translations of component labels.
+\end{prop}
+\begin{proof}
+The differentiation argument applies in every arity. Evaluate $F_d$ on one copy of each component with point indicators as inputs. These values define $w_\omega$. By symmetry, merging repetitions and inserting missing unit slots,
+\begin{equation}\label{eq:weights}
+  F_n(f_1,\ldots,f_n)(c_1,\ldots,c_n)
+           =\sum_{\omega}w_\omega\prod_i f_i(\omega(c_i)).
+\end{equation}
+For a histogram $h(\omega)$ let $h_a$ count the occurrences of $a$. Averaging independent components turns the product in \eqref{eq:weights} for indicators into a monomial in $h_a/d$. By \eqref{eq:ct} every polynomial moment is evaluation at the first-moment vector. Its coordinates are on the grid just proved, and their sum is one. Interpolating the indicator of each histogram on this finite grid forces the pushforward to be the stated point mass. Conversely this pushforward gives \eqref{eq:ct}, and \eqref{eq:weights} has the collision and unit properties. Evaluating again on all distinct components proves the translation assertion.
+\end{proof}
+
+There is no positivity assumption. The total weight of an unwanted histogram is zero, but individual assignments with this histogram need not have zero weight.
+
+\subsection{The precise scalar test for overlapping supports}\label{sec:profiles}
+
+Fix the oriented sequence $X_i$ of \Mref{Theorem~1.3}, with the prime choices and good tail of \Mref{\S5.1}. For a finitely supported vector $a\in\NN^{(\NN)}$ write $X(a)=\sum a_iX_i$. We specify the tests for the proposed equality $X(a)=X(b)$. Include both donor--recipient directions whenever the recipient is nonempty, and make the tests also after arbitrary common additions from the family.
+
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item For a donor list use one factor per occurrence of a knot bar,
+\[
+       D_1=\prod_p D_p,\qquad
+       D_p=\{2+\zeta+\zeta^{-1}:\zeta^p=1\},
+             \qquad a_0=(4,\ldots,4).
+\]
+An empty donor has just the inactive tuple. For a recipient of length $r$ the torsion order is $d=32^r$ by \Xref{Proposition~5.2} and \Mref{\S5.1, II}. In each profile $\omega\in\{-1,1\}^r$ impose the all-arity scalar identities above, common translation invariance, and the one-color Galois equivariance of \Mref{\S5.3} over the recipient field.
+\item Use the integral one-color representatives $e_\omega$ of the profile indicators in \Mref{p.~17}. For $\lambda_\omega=\CT F_1^\omega(1_{a_0})$ impose integrality at the chosen valuation over $\ell$ and the residue equation
+\begin{equation}\label{eq:residue}
+           \sum_\omega\bar\lambda_\omega\bar e_\omega=0,
+                 \qquad \sum_\omega\bar e_\omega\ne0 .
+\end{equation}
+The second sum is the surviving vacuum. For clarity, the generic horizontal class expands as $\sum_\omega\lambda_\omega e_\omega$. Localization injectivity and torsion-freeness in \Mref{\S5.1, III} give this identity over the valuation ring before reduction. The annihilation relation for the inactive donor then gives the first equality. No linear independence after reduction is needed.
+\item Fix any collection of monopole degrees and allowed translates. For each finite list containing the two supports and each included fixed base $Z$, record $P_Z(t)=\nu(Z\#X(t))$. Require $P_Z(t+a)=P_Z(t+b)$ for every nonnegative integral $t$. When reversed statistics are included, apply the same test to those polynomials.
+\end{enumerate}
+
+Compatibility means the existence of scalar systems satisfying (a) and (b), together with (c) for the specified actual polynomials. It requires no realization of the scalar systems by a chain map, a class on the donor, or a diffeomorphism. The residue test is a necessary consequence retained from the comparison in M. This definition does not postulate all the relations of the underlying geometric theory.
+
+\begin{proof}[Proof of Theorem~\ref{thm:D}(ii)]
+For disjoint supports choose a nonempty recipient. The grid result and linearity give nonnegative integer multiplicities summing to $d$ for the donor point indicators in each profile. A noninactive tuple has a coordinate at a donor prime $p$ absent from the recipient. The real cyclotomic degree $(p-1)/2$ is divisible by the fixed odd prime $\ell$. As in \Mref{\S5.3}, distinct prime conductors give disjoint cyclotomic fields. The ground normal closure has degree prime to $\ell$, independent transcendental parameters do not reduce algebraic degrees, and the further extensions are quadratic. The orbit size of the coordinate, and hence of the tuple, is divisible by $\ell$. Multiplicities are constant on these orbits. Thus the inactive multiplicity is congruent to $d$ modulo $\ell$ at every sign, also directly for an empty donor. Since $d$ is a power of two, every $\lambda_\omega$ reduces to one. This contradicts \eqref{eq:residue}.
+
+If the supports meet, choose a shared index. Activate a bar of that index with one allowed nontrivial value, keeping the other entries inactive, to get $a_*$. The chosen value belongs to the recipient field since that prime occurs there \Mref{\S5.1, p.~13}. One may activate all identical occurrences in the same way. In every profile take the constant function
+\[
+                       F_n(f_1,\ldots,f_n)=\prod_j f_j(a_*).
+\]
+It has zero charge, the required Galois symmetry and all collision identities. The indicator values are integral and the inactive value is zero before reduction. This choice works in both directions and for any common addition. Thus the scalar part is feasible exactly in the overlap case.
+
+Finally (c) is a polynomial identity by successive univariate interpolation. Translating the variables gives period $a-b$ over $\QQ$. A polynomial on a line over characteristic zero with period one is constant. Equivalently the directional derivative in direction $a-b$ vanishes identically. Conversely this derivative condition implies constancy along each such line and hence (c).
+\end{proof}
+
+For instance, $2X_i$ and $X_i+X_j$ with $i\ne j$ pass the scalar test. The polynomial part rejects the pair precisely when some included translate detects the difference between $X_i$ and $X_j$. This is an explicit remaining evaluation problem.
+
+\begin{ex}[An abstract obstruction to inference]
+Give $\NN\times(\{\infty\}\cup\NN_{>0})$ the operation of addition in the first coordinate and minimum in the second. Use $(1,\infty)$ for the distinguished element and $(0,i)$ for $X_i$, with trivial reversal and first coordinate as statistic. The distinguished element has distinct powers, and disjoint nonempty supports yield different minima. Equal nonempty sums necessarily have overlapping supports and admit the scalar assignments above. Yet $mX_i=X_i$ for all $m>0$. There is no free pair. A generator of first coordinate zero is idempotent. For positive first coordinates $a,b$ take respectively $b$ and $a$ copies of the two generators, then add one of each generator to both sides to equalize the minima. This model concerns the disjoint-separation and scalar statements alone. It does not satisfy the two orientation values and word formula for the crossed filling.
+\end{ex}
+
+\subsection{A quantitative alternative and a uniform summand}
+
+Use the group completion of $S_X$ itself. Its map to the completion of $\Sph$ need not be assumed injective. We include the convex argument to keep track of the equal sizes of the resulting multisets.
+
+\begin{proof}[Proof of Theorem~\ref{thm:D}(iii)]
+In infinite rational rank, greedily select generators independent of those already chosen. Their nonnegative integral sums are distinguished in the vector space.
+
+Suppose now that $h<\infty$ and put $N=(h+1)(k-1)+1$. Identify the rationalized group with $\QQ^h$. In a given block of $N$ indices let $v_i=(x_i,1)$ be the homogenized images of its generators. In $\QQ^{k-1}$ use $u_1,\ldots,u_{k-1}$ equal to the standard basis and $u_k=-\sum_{j<k}u_j$. The $N$ color classes
+\[
+                \{v_i\otimes u_j:1\le j\le k\}
+                       \subset\RR^{N-1},\qquad 1\le i\le N,
+\]
+each contain zero in their convex hull. This is the tensor construction for Tverberg's theorem, as reviewed in \cite[\S1.2]{BS}.
+
+Choose one point of each color minimizing the distance from the resulting convex hull to zero, and let $y$ be its nearest point. If $y\ne0$, it belongs to the supporting face in $\langle y,x\rangle=\norm y^2$. An affinely independent subcollection on this face represents $y$ using at most $N-1$ colors. From a missing color choose a point $z$ with $\langle y,z\rangle\le0$. Replacing the selection of that color preserves $y$ in the hull and the segment toward $z$ decreases its norm, a contradiction.
+
+Thus there is a selection $j(i)$ and nonnegative coefficients $\lambda_i$ of sum one with
+\[
+                    \sum_i\lambda_i v_i\otimes u_{j(i)}=0 .
+\]
+The coefficients may be taken rational by choosing an affinely independent subcollection and solving its rational linear system. The tensor equation says the $k$ vector sums $\sum_{j(i)=j}\lambda_i v_i$ coincide. Their final coordinates equal $1/k$, so all groups are nonempty. Clearing denominators gives disjoint multisets of the same size with equal rational group images. Multiply all multiplicities by a common multiple of the finitely many torsion orders of their differences. The resulting sums $A_1,\ldots,A_k$ have identical integral group images. They are distinct in $S_X$ by \Mref{Theorem~1.3}.
+
+Choose witnesses $W_j+A_j=W_j+A_1$ in $S_X$ for $j>1$, and put $W=\sum_{j>1}W_j$. Each replacement retains $W$. Repeating gives
+\begin{equation}\label{eq:tver}
+            W+\sum_j n_j A_j=W+\Big(\sum_j n_j\Big) A_1
+                        \quad(n_j\in\NN).
+\end{equation}
+Before adding $W$, any two nonempty combinations on disjoint $A_j$-supports are distinguished by the same theorem of M.
+
+For the uniform assertion fix any finite block $B$. Consider all nonzero pairs $(u,v)\in\NN^B\times\NN^B$ with equal integral group images. The coordinatewise minimal pairs are finite by Dickson's lemma. Indeed in each coordinate an infinite sequence has an infinite constant or strictly increasing subsequence, and one can extract successively. Subtracting a smaller such pair preserves the group equality and decreases total size. Hence every pair is a sum of minimal ones. Choose $W_B$ to be the sum of one group-completion witness for each minimal pair, or zero if there are none. Retaining $W_B$ at every replacement proves
+\[
+ W_B+X(u)=W_B+X(v)
+        \quad\Longleftrightarrow\quad
+          [X(u)]=[X(v)]\ \text{in }\Gr(S_X).
+\]
+The reverse implication in the displayed equivalence was proved by replacement, and the forward one follows by applying group completion. The summand may use indices outside $B$.
+\end{proof}

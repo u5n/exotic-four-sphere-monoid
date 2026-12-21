@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Sweep381.polarized",
+    "Sweep381.determinant_trace",
+    "Sweep381.double_pass",
+    "Sweep381.paired_step",
+    "Sweep381.moment_zero",
+    "Sweep381.paired_detect",
+    "Sweep381.cancel_tail",
+    "Sweep381.pseudo_step",
+    "Sweep381.grid_support",
+    "Sweep381.invisible_stabilizer",
+    "Sweep381.paired_sharp",
+    "Sweep381.forced_witness",
+    "Sweep381.charge_collapse",
+    "Sweep381.stable_rank_two"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

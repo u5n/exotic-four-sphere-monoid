@@ -1,0 +1,5 @@
+# The recorded sources and execution logs use their original line endings.
+# Keep every byte stable across platforms for the SHA-256 manifests.
+* -text
+*.pdf binary
+*.zip binary

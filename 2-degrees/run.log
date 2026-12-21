@@ -1,0 +1,8 @@
+Kernel, Dynkin indices, fixed-index bound, ASD/Dirac index, energy square and weight tests OK
+Trace-free Ricci block injective, Kähler double-cover energy = 128*pi^2 downstairs
+Minimal sign covers (size, negative sums): [((1, 1), 1), ((2, 1), 19), ((2, 2), 6), ((3, 1), 18), ((3, 2), 3), ((3, 3), 1), ((4, 1), 1)]
+Forward-difference boundary samples OK
+Inversion orbits with proposed oriented weights +1,+2: 452 groups. C2 framed central count = 16
+Energy floor, cutoff square, homotopy-sphere bounds and 1328 small-charge vectors OK
+Degree-nine Newton interpolation and eight positive roots in the scalar model OK
+No analytic existence, sign transport or compactification follows from these finite tests.

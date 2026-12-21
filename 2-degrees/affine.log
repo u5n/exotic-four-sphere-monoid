@@ -1,0 +1,9 @@
+Sampled pair-circle ranks [(0, 400), (8, 40)] general-circle bound 12, marked and bottom indices OK
+Earlier 160*pi^2 check only: triplet defect and ten possible bottom charges OK
+Essential tags with arbitrary pairs of coordinates: 15879 patterns, survivors [((1, 1), 1), ((2, 1), 7)]
+Strict negative-sum L-1 fallback and affine difference identities checked.
+Resonant real tensor: triplet spectrum 1/2,1/2,0; d = [0, 0, 0, 4] t = [1, 1, 0] |mu|^2 = 1/4
+Circle slopes -2,0,2 exhausted. Energy ceilings at 128*pi^2: ordinary 12 and pair-fixed 2 versus cost 4 (pi^2 units).
+Low-energy omission: 11511 covering multisets tested, sole negative mask 7. Cap 3 forces q_*; cap 4 allows extra charges.
+Nonpositive index coefficients and L-2 bound checked. A zero index alone would not imply removal.
+No finite test proves the PDE estimates, the equivariant extension, or the functoriality of evaluation.

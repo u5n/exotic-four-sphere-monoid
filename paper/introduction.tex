@@ -1,0 +1,117 @@
+\section{Introduction and main results}\label{sec:intro}
+
+Let $\Sph$ be the commutative monoid of oriented diffeomorphism classes of smooth homotopy four-spheres. Its addition is connected sum, its zero is the standard sphere, and $-P$ denotes reversal of orientation. The warning in the introduction of \Mref{\S1.1} is the starting point of this paper. There is no general justification for treating $-P$ as an additive inverse. We give an example in which the two classes are linearly independent even after rational group completion.
+
+We use the crossed filling called $X$ in \Yref{\S4} and $E$ in \Mref{Theorem~1.1}. Write $\Ep=-E$ and $H=E+\Ep$. The two main ingredients of our argument have different roles. A local curvature obstruction distinguishes $E$ from $\Ep$. A refinement of the polynomial degree construction distinguishes $H$ from zero. Either task alone leaves open the possibility of a rank-one relation.
+
+\subsection{The degree and its two orientations}
+
+Our inputs are the December 2026 preprints \cite{D,Y,M,X}. We use their results as stated, with the version specified in the bibliography. We call them D, Y, M and X, respectively. In particular the existence of the calibrated sphere and of the finite-diagram calculus below are inputs to the results of this paper.
+
+Let $\cD$ denote the class of closed connected oriented rational homology four-spheres with first integral homology of odd order. A \emph{monopole degree} means a rational-valued function $\nu$ on oriented diffeomorphism classes in $\cD$ with the properties of \Dref{Theorem~4.1}. It agrees with every clean endpoint degree. On sums of a fixed base with homotopy-sphere variables it is polynomial in their nonnegative multiplicities. It also satisfies the cyclic-base identity recalled below. The construction does not specify a unique value on every manifold. We distinguish statements for every such function from statements for a simultaneous choice.
+
+\begin{mainthm}[Chirality]\label{thm:A}
+For every monopole degree,
+\[
+                         \nu(E)\ne0,\qquad \nu(\Ep)=0 .
+\]
+For every $T\in\Sph$ the oriented manifolds $E+T$ and $\Ep+T$ are distinct. In particular $E$ admits no orientation-reversing diffeomorphism.
+\end{mainthm}
+
+The nonvanishing is the calibrated endpoint of \Yref{Theorem~10.3}. The vanishing concerns the ordinary equations on a different sequence of metrics. It does not follow by changing a determinant orientation. The metrics contain larger and larger domains of the same complex surface. We show that a solution close to the sharp energy would force the positive spin curvature on that surface to have rank one. In the wrong orientation this would force negative holomorphic sectional curvature bounded away from zero, contradicting the exceptional curve.
+
+\subsection{A degree bound and a word formula}
+
+Write $Y(P)$ for the smooth Yamabe invariant, normalized by
+\[
+ Y(P)=\sup_{[g]}\inf_{\tilde g\in[g]}
+ \frac{\int_P\Sc_{\tilde g}\dd V_{\tilde g}}{\vol(P,\tilde g)^{1/2}} .
+\]
+Put
+\begin{equation}\label{eq:R}
+ \cR(P)=\max\{0,-Y(P)\}^2,\quad
+ L(P)=\left\lfloor\frac{3\cR(P)}{128\pi^2}\right\rfloor,\quad
+ \beta=8\sqrt2\,\pi .
+\end{equation}
+Throughout, $\NN$ includes zero. For a base $P\in\cD$ and $Z_i\in\Sph$ write
+\[
+       f_{P,Z}(\mathbf n)=\nu(P\# n_1Z_1\#\cdots\# n_kZ_k).
+\]
+The energy restrictions below concern the individual pieces. The length of a word and the energy of its sum are unrestricted.
+
+\begin{mainthm}[Low-energy additivity]\label{thm:B}
+One can choose a single monopole degree simultaneously for all tuples so that, with $L=\max\{L(P),L(Z_1),\ldots,L(Z_k)\}$, the following assertions hold.
+\begin{enumerate}[label=\textup{(\roman*)}]
+ \item The total degree of $f_{P,Z}$ is at most $3L$. If $L=0$ the polynomial is zero.
+ \item If every piece has $\cR<256\pi^2$, the polynomial is zero for $L<3$ and has total degree at most $L-2$ otherwise.
+ \item If every piece has $\cR<512\pi^2/3$, the polynomial is affine. In particular, on words of homotopy spheres satisfying this strict bound,
+ \[
+               \nu(P_1+\cdots+P_h)=\sum_{i=1}^h\nu(P_i).
+ \]
+\end{enumerate}
+\end{mainthm}
+
+The numerical input for the improvement is a sharp estimate of $|\mu|^2$ by $|\ps|^4/4$ on certain fixed subspaces, in place of the ambient lower bound $|\ps|^4/24$. This estimate holds before any perturbation. It allows us to impose an extra open condition on decorations. Path comparisons continue to use the original targets of D.
+
+For a positive-scalar-curvature base $P\in\cD$ with finite cyclic fundamental group, D supplies an odd integer $\eta_P$ for which $\nu(P\#Z)=\eta_P\nu(Z)$ whenever $Z$ has a clean endpoint. The standard sphere is allowed. Theorems~\ref{thm:A} and~\ref{thm:B} and the value at the origin now give
+\begin{equation}\label{eq:zeroexceptions}
+ \nu(P\#mE\#n\Ep)=m\eta_P\nu(E),\qquad m,n\in\NN.
+\end{equation}
+As a result $Y(P\#mE)\le-\beta$ for \emph{every} $m\ge1$, by \Dref{Corollary~4.2}. This removes the finite exceptional set in the scalar curvature application of \Dref{\S4} for these bases. It is a different assertion from the slope result below.
+
+\subsection{The monoid and its group completion}
+
+Let $\cV$ denote the submonoid generated by the homotopy spheres $Z$ with $Y(Z)>-\beta$. The strict bound applies to the generators. Let $V=\QQ\otimes_{\ZZ}\Gr(\Sph)$, where $\Gr$ denotes the Grothendieck group, and let $V_0$ be the span in $V$ of the image of $\cV$.
+
+\begin{mainthm}[Stable rank two]\label{thm:C}
+If $A,B\in\cV$, $T\in\Sph$ and
+\[
+                  mE+n\Ep+A+T=pE+q\Ep+B+T
+                  \quad\text{in }\Sph,
+\]
+then $(m,n)=(p,q)$. In particular $E,\Ep$ generate a free commutative submonoid of rank two. Their images are linearly independent in $V/V_0$.
+\end{mainthm}
+
+It follows that $H$ is an exotic four-sphere. Even if orientations are forgotten \emph{after} forming the sums, the words $rE+sH$ have pairwise distinct diffeomorphism types. The corresponding punctured manifolds have the same separation property for boundary connected sum. Strict scalar curvature estimates follow from a double-cover criterion in Section~\ref{sec:applications}. In a different direction, for fixed $Z\in\Sph$ at most one nonnegative rational slope $a/b$ can fail the distinct-powers conclusion for $aZ+bE$. This last statement uses only polynomiality and the calibrated nonzero value.
+
+\subsection{What collision data can distinguish}
+
+There is another family in \Mref{Theorem~1.3}, obtained from knot bars with distinct prime parameters. Denote its oriented members by $X_i$, and the submonoid they generate by $S_X$. We do not identify any $X_i$ with the crossed filling. The proof in M separates disjoint supports by scalar collision identities and a reduction modulo an odd prime. We determine an exact limit of those scalar tests. Here $d$ denotes the order of the torsion subgroup of the character group, and $h$ is the rational rank of $\Gr(S_X)$.
+
+\begin{mainthm}[Collision identities and cancellation]\label{thm:D}
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item The scalar collision identities of \Mref{Lemma~5.1} force indicator values into the grid of multiples of $1/d$ between zero and one. The least sufficient arity is $d+3$ for positive free rank and $d+1$ for a finite character group. Both answers persist under simultaneous translation invariance.
+\item For the scalar tests specified in Section~\ref{sec:profiles}, two multiplicity vectors $a,b$ other than the pair of zero vectors are compatible with equality exactly when their supports meet and
+\[
+                    \sum_i(a_i-b_i)\partial_i P=0
+\]
+for each included translated degree polynomial $P$.
+\item If $h$ is infinite, a subsequence freely generates a commutative monoid of countably infinite rank. If $h$ is finite, every block of $(h+1)(k-1)+1$ indices, $k\ge2$, contains $k$ disjoint nonempty multisets of equal size with distinct sums that become equal after a common addition in $S_X$. For each fixed finite block one common summand suffices for all equalities in its image in $\Gr(S_X)$.
+\end{enumerate}
+\end{mainthm}
+
+Part (ii) describes existence of scalar data satisfying named constraints. A lift to a geometric comparison is a further question. Part (iii) is a dichotomy inside the actual submonoid, using disjoint separation as an input. It leaves the value of $h$ open.
+
+\begin{table}[ht]
+\centering\small
+\renewcommand{\arraystretch}{1.18}
+\caption{Dependencies and evidence. All references to D, Y and M use the versions in the bibliography.}\label{tab:dependencies}
+\begin{tabular}{@{}p{.245\linewidth}@{\hspace{.03\linewidth}}p{.725\linewidth}@{}}
+\toprule
+Result & Inputs and additional argument\\
+\midrule
+Theorem A & D, Theorems 3.1, 4.1 and Corollary 4.2. Y, \S4.1, Theorem 10.3 and Proposition 11.1. Local spin curvature and the exceptional curve.\\
+Theorem B & D, \S\S5--12. Extra open conditions on single-problem tags. No new fixed-locus perturbation.\\
+Theorem C & A and B, with polynomial cancellation. The slope and equality criteria use only the original degree and curvature inputs.\\
+Theorem D & M, Theorem 1.3 and the scalar and arithmetic inputs of \S5, including X, Proposition 5.2. The threshold is algebraic. No refinement of D is used.\\
+Section~\ref{sec:verify} & Fourteen Lean declarations checked locally by six kernels. Algebraic implications only.\\
+Appendix~\ref{sec:indep} & Independent extension of D, Lemma 9.1, to a borderline fixed index. No theorem above depends on it.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Relation to contemporary work}
+
+Verjovsky \cite{V} develops conditional consequences of the proposed exotic smoothings, including questions about punctures and stabilization. Baykur \cite[Theorem~A]{B} studies torus and knot surgery descriptions and stabilization by either oriented sphere bundle over the two-sphere. Akhmedov and Park \cite[Theorem~1 and Corollary~2]{AP} use reversed knot-bar spheres in projective-plane sums, under the indicated ordinary module calculation, and also study circle surgery. Our common summand in Theorem~\ref{thm:C} is a homotopy sphere. A sphere bundle over a sphere has nonzero second Betti number and is outside that theorem.
+
+Goel \cite[Theorems~1.1--1.4]{G} uses a twisted monopole problem on definite manifolds. We keep the original equations and the odd-order domain of D. Zhang \cite[Theorem~3.2]{Z} discusses cancellation via group completion. We use the elementary stable-equality criterion and obtain a simultaneous witness for each finite block. Sonny \cite{S} audits the Lean proof of topological sphere recognition for smooth manifolds in the OpenAI development. The formal results here concern the algebra of traces, finite moments, charge selection and polynomial tails. These comparisons distinguish the problems and the hypotheses under which the arguments apply.

@@ -1,0 +1,6 @@
+F Lemma 4.3: 16 residue pairings, including coincident centers, unimodular
+X Proposition 5.2: twice the four match solutions modulo 4 [((0, 0), (0, 0), (0, 0), (0, 0)), ((0, 0), (0, 2), (0, 0), (0, 0)), ((2, 2), (2, 0), (2, 0), (2, 0)), ((2, 2), (2, 2), (2, 0), (2, 0))] ; with three page parities, 32
+K Theorem 6.3: all d >= 2, m positive even, d*m <= 18 pass the invariant matching count
+D (3.4): purity elimination and rank-three coefficient OK
+Y section 10.4: sector gaps and mod-3 sum conditional on equal central signs. Separate Lean filling formula 0..10000 OK
+M Lemma 7.1: all primes 5..61, reciprocal elimination and inactive idempotent OK

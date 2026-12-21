@@ -1,0 +1,82 @@
+[
+ {
+  "file": "381.md",
+  "url": "https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/381.md",
+  "sha256": "9eb15c9142145f468c8cb1c55a0bc488ce0315aac3bacda8e0bc0d06045350f9",
+  "bytes": 1829
+ },
+ {
+  "file": "X.pdf",
+  "url": "https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+  "sha256": "fc2b9ce0c5a479ce7c5f6106cace0d3c5aa79b10eb64e9ee08b169982358961a",
+  "bytes": 1365676,
+  "pages": 177,
+  "text_pages": 177
+ },
+ {
+  "file": "F.pdf",
+  "url": "https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/paper.pdf",
+  "sha256": "8a0118b503dfd1490c1103d7bca1566686357d0958749cd2297e4d5024e5bcd7",
+  "bytes": 871950,
+  "pages": 90,
+  "text_pages": 90
+ },
+ {
+  "file": "K.pdf",
+  "url": "https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026/paper.pdf",
+  "sha256": "1e5cf1290c73babb77b5d00e92198ead15c60aae8443f20260fffe1059da57f9",
+  "bytes": 673739,
+  "pages": 43,
+  "text_pages": 43
+ },
+ {
+  "file": "D.pdf",
+  "url": "https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf",
+  "sha256": "849f57b6c0224f7ef8532260edb41f5473f7e36f34e6e74edcfe1d9b01cadebc",
+  "bytes": 633037,
+  "pages": 57,
+  "text_pages": 57
+ },
+ {
+  "file": "Y.pdf",
+  "url": "https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf",
+  "sha256": "bf9023c8ef251774d71dd938545a05baf6e1807330e59e8bdca7cd46ce58d3b4",
+  "bytes": 713958,
+  "pages": 61,
+  "text_pages": 61
+ },
+ {
+  "file": "M.pdf",
+  "url": "https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/paper.pdf",
+  "sha256": "4d678f600db20f4923c3ebb0958100068c4159d9c495f9cc93565a7c7938cb93",
+  "bytes": 585317,
+  "pages": 37,
+  "text_pages": 37
+ },
+ {
+  "file": "C.pdf",
+  "url": "https://arxiv.org/pdf/2612.09805v1",
+  "sha256": "7a013d98690ef7bf836e0497a5a1bfc121370c60ae0438d1ed77f78d1cf3576c",
+  "bytes": 377744,
+  "pages": 15,
+  "text_pages": 15
+ },
+ {
+  "file": "Challenge.lean",
+  "url": "https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/ComparatorChallenges/SmoothPoincare.lean",
+  "sha256": "4d225bf90f2a537dea6251463f1545e423ca1bb40525828a15451dc45a2a8822",
+  "bytes": 1641
+ },
+ {
+  "file": "Solution.lean",
+  "url": "https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/Geometry/SmoothPoincare.lean",
+  "sha256": "d909326c381f58e9dc98af149c671a64337ceb4c81608723654e8d20929b147a",
+  "bytes": 3516
+ },
+ {
+  "file": "toolchain",
+  "url": "https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/lean-toolchain",
+  "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+  "bytes": 25
+ }
+]

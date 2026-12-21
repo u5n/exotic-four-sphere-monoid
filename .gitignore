@@ -1,0 +1,10 @@
+# Generated compiler caches and local previews
+/paper/.build/
+/paper/fc/
+/paper/*.aux
+/paper/*.out
+/paper/*.xdv
+/paper/*.synctex.gz
+/4-lean/.lake/
+__pycache__/
+*.py[cod]
