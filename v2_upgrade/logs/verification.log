@@ -1,0 +1,13 @@
+v2 offline verification | 2026-12-22 00:36:47Z
+PASS   v1 root receipt unchanged, 12 paper and 10 degree files intact, no Lean or sweep traversal
+PASS   center, four Dynkin indices, framed, fixed and stabilized indices, block rotation
+PASS   inversion orbits of 48 cyclic and 343 product groups, normal ranks and C2 factor
+PASS   49 minimal witness covers, two-letter deletion, integral support and affine thresholds
+PASS   Newton derivative, polarization, spin factorial moments, weighted word law and exponential obstruction
+PASS   symbolic minor relation, reversal equations and disjoint-support countermodel
+PASS   surgery determinants, explicit relations and coprimality for 165 primes, exhaustive PSL2(7) triangle test
+PASS   cover and index constants, hyperbolic periods, radial Laplacian and neck-test normalization
+PASS   meridian shears, volume and curvature forms, canonical potential and reduced index
+PASS   48 source blobs, 28 numbered environments, 158 citation ranges, 3143 lines indexed in D sections 5-11
+PASS   32 matching query results in three six-channel passes after retries, five supplements, four complete preprint subtrees
+PASS   v2 structural, receipt and exact checks complete. Analytic proofs require mathematical review.

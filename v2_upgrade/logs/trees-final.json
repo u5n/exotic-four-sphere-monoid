@@ -1,0 +1,122 @@
+[
+ {
+  "repo": "openai/math",
+  "utc": "2026-12-22T00:26:54.321587+00:00",
+  "responses": [
+   [
+    "https://api.github.com/repos/openai/math/git/trees/HEAD",
+    200,
+    "67a9b2cdb5d00b120bd159538976146b6f23cb352f48b6117e70526906a28669"
+   ],
+   [
+    "https://api.github.com/repos/openai/math/git/trees/3eaddf079c7afb4d5823d773b055f341427e646d?recursive=1",
+    200,
+    "647ca2065c447180c95347aa5fa94c8e665e3f9a606bc9236bb1bb1567ccacce"
+   ]
+  ],
+  "top": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+  "dirs": [
+   ".github",
+   "lean",
+   "preprints",
+   "reasoning_traces"
+  ],
+  "selected": {
+   "preprints": {
+    "truncated": false,
+    "count": 16309,
+    "matches": [
+     "A-Torsion-Free-Counterexample-to-Reduced-Baum-Connes-Injectivity-September-23-2026",
+     "A-nondegenerate-counterexample-to-the-Morse-number-Arnold-bound-September-23-2026",
+     "An-explicit-failure-of-complex-affine-space-cancellation-September-23-2026",
+     "An-infinite-finitely-presented-periodic-group-September-23-2026",
+     "Determination-of-a-metric-and-a-unitary-connection-from-one-boundary-patch-October-5-2026",
+     "Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+     "Global-classical-solutions-of-the-three-dimensional-relativistic-Vlasov-Maxwell-system-September-23-2026",
+     "Midpoint-lenses-in-segment-spaces-September-27-2026",
+     "Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026",
+     "Positive-Metric-Entropy-for-the-Standard-Map-at-Large-Parameters-September-23-2026",
+     "Positive-lower-density-of-large-prime-gaps-September-25-2026",
+     "Rational-homology-and-Quillens-conjecture-September-24-2026",
+     "Rokhlins-multiple-mixing-problem-for-one-transformation-September-23-2026",
+     "Routing-densities-and-representation-contraction-for-Thorp-sweeps-September-26-2026",
+     "The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026",
+     "The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "mathcommunity/oai-math-revised",
+  "utc": "2026-12-22T00:26:54.322006+00:00",
+  "responses": [
+   [
+    "https://api.github.com/repos/mathcommunity/oai-math-revised/git/trees/HEAD",
+    200,
+    "07e78fb625091ecd108b80bad53cf9b2a17cf3d802b8a3338b7f61e53f3da3d6"
+   ],
+   [
+    "https://api.github.com/repos/mathcommunity/oai-math-revised/git/trees/6eb37669426a3aacb950c5d7545d1952d1f3b283?recursive=1",
+    200,
+    "cc89d84e280418eb38359c55742b332cd116984154877dd2afa60f9193a17386"
+   ]
+  ],
+  "top": "f0a646a3f3e5a4e1214f78ce7cbe647ce76b752f",
+  "dirs": [
+   ".github",
+   "checks",
+   "docs",
+   "lean",
+   "preprints",
+   "reasoning_traces",
+   "site",
+   "tools"
+  ],
+  "selected": {
+   "preprints": {
+    "truncated": false,
+    "count": 17033,
+    "matches": [
+     "A-Torsion-Free-Counterexample-to-Reduced-Baum-Connes-Injectivity-September-23-2026",
+     "A-nondegenerate-counterexample-to-the-Morse-number-Arnold-bound-September-23-2026",
+     "An-explicit-failure-of-complex-affine-space-cancellation-September-23-2026",
+     "An-infinite-finitely-presented-periodic-group-September-23-2026",
+     "Determination-of-a-metric-and-a-unitary-connection-from-one-boundary-patch-October-5-2026",
+     "Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+     "Global-classical-solutions-of-the-three-dimensional-relativistic-Vlasov-Maxwell-system-September-23-2026",
+     "Midpoint-lenses-in-segment-spaces-September-27-2026",
+     "Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026",
+     "Positive-Metric-Entropy-for-the-Standard-Map-at-Large-Parameters-September-23-2026",
+     "Positive-lower-density-of-large-prime-gaps-September-25-2026",
+     "Rational-homology-and-Quillens-conjecture-September-24-2026",
+     "Rokhlins-multiple-mixing-problem-for-one-transformation-September-23-2026",
+     "Routing-densities-and-representation-contraction-for-Thorp-sweeps-September-26-2026",
+     "The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026",
+     "The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026"
+    ]
+   }
+  }
+ },
+ {
+  "repo": "anthropics/formal-math",
+  "utc": "2026-12-22T00:26:54.322338+00:00",
+  "responses": [
+   [
+    "https://api.github.com/repos/anthropics/formal-math/git/trees/HEAD",
+    200,
+    "14de8fbf90f9bd87d477d16af7772bbd6363aeb64e5cd6c120944af8dd968c5b"
+   ]
+  ],
+  "top": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+  "dirs": [
+   ".github",
+   "3sum-apsp",
+   "eth",
+   "isp-hilbert-spaces",
+   "lattices",
+   "vp-vnp",
+   "zeta23"
+  ],
+  "selected": {}
+ }
+]

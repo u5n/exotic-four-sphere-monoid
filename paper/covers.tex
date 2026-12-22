@@ -1,0 +1,133 @@
+\section{Negative K\"ahler--Einstein obstructions, local budgets, and neck limits}\label{sec:covers}
+
+Attaining the Yamabe supremum $-\beta=-8\sqrt2\,\pi$ in the presence of nonabelian monopoles forces extreme geometric rigidity: the energy excess \eqref{eq:excess} vanishes, splitting off a parallel self-dual line whose unit sections assemble into a negative K\"ahler--Einstein double cover. When $H_1$ has even order, such double covers exist topologically and must be obstructed geometrically. We establish this obstruction unconditionally, without using any extension of the nonabelian gauge group: period stretching eliminates $(S^2\times S^2)\#\Sigma$ directly, a localized Seiberg--Witten budget rules out negative K\"ahler--Einstein metrics on every finite cover of $M\# Z$ whenever $Y(M)>-\beta$, and a conformal neck test fixes the exact limiting supremum along long round cylinders.
+
+\subsection{The double-cover criterion for attainment}
+
+\begin{prop}[Double-cover attainment criterion]\label{prop:attain}
+Let $P\in\cR$ be an oriented spin rational homology four-sphere. If a smooth metric $g$ on $P$ carries an ordinary solution of \eqref{eq:ordinary} at $q\le\qst$ with $\int_P(s_g^-)^2=128\pi^2$, then $P$ admits a connected double cover on which the lifted metric is negative K\"ahler--Einstein (for the lifted orientation) and the deck involution is an antiholomorphic isometry.
+
+If, moreover, every smooth metric on $P$ admits an ordinary solution at some $q\le\qst$, then the following are equivalent:
+\begin{enumerate}[label=\textup{(\roman*)}]
+ \item $Y(P)=-\beta$ and some conformal class attains this supremum;
+ \item some connected double cover of $P$ admits a negative K\"ahler--Einstein metric for which the deck involution is an antiholomorphic isometry.
+\end{enumerate}
+\end{prop}
+
+\begin{proof}
+At $\delta(g)=0$ in \eqref{eq:excess}, we have $q=\qst$, $F_A^-=0$, and a parallel moment-minimizing spinor $\ps$ of constant norm squared $3s_g^-/2>0$ (nonzero since $q_{*,A}=-1$ precludes $F_A^+=0$). Hence $s_g<0$ is constant and $F_D=0$.
+
+Because $\nabla\ps=0$, the full tensor curvature annihilates $\ps$. Taking anti-self-dual parts leaves only $F_{S^+}^-\ps=0$; every nonzero element of $\su(2)$ is invertible on $U_0$, forcing $F_{S^+}^-=0$, which is the Einstein equation. Taking self-dual parts and applying Proposition~\ref{prop:stab} forces $\rank F_{S^+}^+\le 1$, and $s_g<0$ fixes $\rank F_{S^+}^+=1$. As in Corollary~\ref{cor:local}, the adjoint image defines a parallel real line subbundle of $\Lambda^+$. Its unit sections form a double cover $\widetilde P\to P$, necessarily connected because $b^+(P)=0$ rules out a global nonzero parallel self-dual two-form. Normalizing the tautological section on $\widetilde P$ to norm $\sqrt2$ yields a parallel orthogonal complex structure, hence a negative K\"ahler--Einstein structure, reversed in sign by the deck involution.
+
+For the equivalence, (i)$\Rightarrow$(ii) follows by applying the first part to a unit-volume Yamabe metric of scalar curvature $-\beta$ in the attaining class. Conversely, given (ii), multiplicativity gives $\chi(\widetilde P)=4$, $\sigma(\widetilde P)=0$, and $c_1^2=2\chi+3\sigma=8$. Writing $\Ric=\lambda g$ and $s=4\lambda$ with K\"ahler form $\omega$ ($\lambda\omega\in 2\pi c_1$, $\omega^2=2\dd V$) yields
+\[
+ \int_{\widetilde P} s^2\dd V = 32\pi^2 c_1^2 = 256\pi^2,
+\]
+so the quotient metric on $P$ has constant negative scalar curvature and energy $128\pi^2$. H\"older's inequality shows it achieves Yamabe constant $-\beta$, matching the upper bound from all-metrics solutions and \eqref{eq:excess}.
+\end{proof}
+
+In the odd-order subclass $\cD$, $H^1(P;\ZZ/2)=0$ precludes any connected double cover, so Proposition~\ref{prop:attain} immediately yields $\int_P(s_g^-)^2>128\pi^2$ whenever $\nu(P)\ne 0$. To extend strictness across even-order first homology we eliminate the covers themselves via abelian Seiberg--Witten theory.
+
+\subsection{Period stretching and proof of Theorem~\ref{thm:C}(i)}\label{sec:period}
+
+Suppose a compact complex surface $W$ admits a negative K\"ahler--Einstein metric, and set $a=c_1(TW,J)$. Then $a^2>0$ and $a\cdot[\omega]<0$. By LeBrun \cite[Theorem~1, pp.~4--5]{LeB}, the canonical $\mathrm{spin}^c$ structure has nonzero mod-$2$ Seiberg--Witten count in the K\"ahler polarization. Because $(a_g^+)^2\ge a^2>0$ for every Riemannian metric $g$, the self-dual harmonic projection $a_g^+$ never vanishes; every compact path of metrics stays away from reducibles for sufficiently small perturbations, so the mod-$2$ count is constant across all metrics even when $b^+(W)=1$. Sending perturbations to zero yields an unperturbed abelian monopole $(A,\Phi)$ for every smooth metric $g$ on $W$.
+
+Writing $f=iF_A$ and $u=|\Phi|^2$ in conventions where $[f/(2\pi)]=\pm a$ and $|f^+|^2=u^2/8$, the integrated Seiberg--Witten Weitzenb\"ock formula \cite[Theorem~2, pp.~5--6]{LeB} gives
+\[
+ 4\norm{\nabla_A\Phi}_2^2+\int_W u^2=-\int_W s_g u\le\norm{s_g^-}_2\norm{u}_2.
+\]
+Projecting $f^+$ onto harmonic self-dual two-forms therefore yields the negative-part curvature inequality
+\begin{equation}\label{eq:lebrun-neg}
+ \int_W(s_g^-)^2\dd V_g\ge\int_W u^2\dd V_g\ge 32\pi^2(a_g^+)^2.
+\end{equation}
+
+\begin{proof}[Proof of Theorem~\ref{thm:C}(i)]
+Let $W=(S^2\times S^2)\#\Sigma$ for a homotopy four-sphere $\Sigma$, and suppose $W$ admits a negative K\"ahler--Einstein metric with canonical class $a$. Since $\chi(W)=4$ and $\sigma(W)=0$, we have $a^2=2\chi+3\sigma=8$. Choose $S=S^2\times\{p\}$ disjoint from the connected-sum ball. In the hyperbolic intersection form of $S^2\times S^2$, $[S]\ne 0$ satisfies $[S]^2=0$ and $[S]^\perp=\ZZ[S]$, whereas $a^2=8\ne 0$; hence $k=\langle a,[S]\rangle\ne 0$ (in fact $a$ is characteristic and therefore even, forcing $|k|=2$).
+
+Excise a tubular neighborhood of $S$, endow collars on both sides of its $S^2\times S^1$ boundary with a fixed round product metric of sphere area $A$ and circle length $\ell$, and insert a product neck $[0,L]\times S^2\times S^1$ of length $L$. Because the inserted neck has positive scalar curvature $2/r^2$, the left side of \eqref{eq:lebrun-neg} is independent of $L$. By contrast, the $g_L$-harmonic representative $\alpha_L$ of $a$ has constant period $k$ on every slice $\{t\}\times S^2\times\{\theta\}$. Slicewise Cauchy--Schwarz gives
+\[
+ \norm{\alpha_L}_2^2\ge\frac{L\ell k^2}{A},\qquad
+ (a_{g_L}^+)^2=\frac{a^2+\norm{\alpha_L}_2^2}{2}=4+\frac12\norm{\alpha_L}_2^2\longrightarrow\infty
+\]
+as $L\to\infty$, contradicting \eqref{eq:lebrun-neg}.
+
+For $B_2=\partial\bigl((\mathbb{RP}^3\setminus\operatorname{int}D^3)\times D^2\bigr)$, the double cover of the punctured $\mathbb{RP}^3$ is $S^3$ minus two open balls; taking the product with $D^2$ and passing to the boundary produces $S^2\times S^2$. Each connected-sum ball in $B_2\# Z$ lifts twice, so the connected double cover is $(S^2\times S^2)\#(Z\# Z)$, which has no negative K\"ahler--Einstein metric.
+\end{proof}
+
+\subsection{Localized curvature budget and proof of Theorem~\ref{thm:C}(ii)}\label{sec:local-budget}
+
+When a negative K\"ahler--Einstein candidate splits off a rational homology four-sphere summand $Z$ of unknown geometry, stretching a round $S^3$-neck decouples the energy: the spectral gap on coexact one-forms of $S^3$ suppresses the Chern--Weil flux across the neck, trapping the entire $32\pi^2 a^2$ budget on the base summand $N$.
+
+\begin{lem}[Localized Seiberg--Witten budget]\label{lem:local-budget}
+Let $W=N\# Z$, where $Z$ is a closed oriented rational homology four-sphere. If $W$ carries a $\mathrm{spin}^c$ structure of first Chern class $a$ admitting unperturbed abelian Seiberg--Witten solutions for every smooth metric, then
+\begin{equation}\label{eq:local-budget}
+ R(N)\ge 32\pi^2 a^2.
+\end{equation}
+\end{lem}
+
+\begin{proof}
+Fix any smooth metric $g_N$ on $N$ and any $\epsilon>0$. We prepare an exact unit-radius round $S^3$-cylindrical end at a puncture of $N$ while increasing $\int_N(s^-)^2$ by less than $\epsilon$, independently of the metric placed on $Z$:
+\begin{enumerate}[label=\textup{(\arabic*)}]
+ \item Flatten a small normal ball around the puncture via a scaled cutoff; on the transition annulus of radius $r$, the metric changes by $O(r^2)$ with first and second derivatives $O(r)$ and $O(1)$ on volume $O(r^4)$, altering $\int(s^-)^2$ by $O(r^4)$.
+ \item Inside the resulting flat ball, multiply by $(1+\delta\theta(r)/r)^2$, where $\theta\equiv 1$ near $0$ and $\theta\equiv 0$ near the outer boundary. Where $\theta\equiv 1$, the conformal scalar curvature is proportional to $-\Delta(1+\delta/r)=\delta/r^3>0$; on the outer transition annulus the scalar-curvature perturbation is $O(\delta)$.
+ \item Setting $t=-\log r$, the inner metric reads $(e^{-t}+\delta)^2(dt^2+g_{S^3})$. With $\delta$ fixed, cut $e^{-t}$ smoothly to $0$ over a unit interval at sufficiently large $t$; after rescaling by $\delta^{-1}$ (which leaves $\int(s^-)^2$ invariant), the transition is $C^2$-close to the round product cylinder $dt^2+g_{S^3}$ and thus retains strictly positive scalar curvature.
+\end{enumerate}
+Prepare any analogous round cylindrical end on $Z$ and insert a unit round cylinder $[0,L]\times S^3$ between the two fixed pieces, preserving the $\mathrm{spin}^c$ structure and keeping $\int_W(s_{g_L}^-)^2$ bounded independently of $L$.
+
+For an unperturbed monopole $(A_L,\Phi_L)$ on $(W,g_L)$ with $f=iF_{A_L}$ and $u=|\Phi_L|^2$, the integrated Weitzenb\"ock identity and $\int_W f\wedge f=4\pi^2 a^2$ (using $|f|^2=|f^+|^2+|f^-|^2$ and $8|f^+|^2=u^2$) provide an $L$-independent bound on
+\[
+ \int_W\big(|f|^2+|\nabla_{A_L}\Phi_L|^2+|\Phi_L|^4\big)\dd V_{g_L}.
+\]
+By averaging over the middle half of $[0,L]\times S^3$, choose a unit band $[t_0,t_0+1]\times S^3$ on which this integral is $O(L^{-1})$, and inside its middle third pick a slice $S_0=\{t_1\}\times S^3$ with $\int_{S_0}|f|^2=O(L^{-1})$. Let $\xi$ be a smooth cutoff equal to $1$ on the $N$-side, $0$ on the $Z$-side, and varying only on $[t_0,t_0+1]\times S^3$ with bounded derivative. Testing the pointwise Weitzenb\"ock identity against $\xi$ adds an integration-by-parts boundary error bounded by $4\norm{d\xi}_\infty\norm{\nabla_{A_L}\Phi_L}_{2,\mathrm{band}}\norm{\Phi_L}_{2,\mathrm{band}}=O(L^{-3/4})=o(1)$. Writing $N^\circ$ for the prepared $N$-side together with the cylinder (which contributes zero negative scalar curvature) and $I=\int_W\xi u^2$, we obtain
+\[
+ I\le\left(\int_{N^\circ}(s^-)^2\right)^{1/2}I^{1/2}+o(1).
+\]
+
+On the $Z$-side $W_+$ beyond the slice $S_0$, $H^2(W_+;\RR)=H^2(Z;\RR)=0$, so the closed two-form $f$ is exact: $f=d\eta$ on $W_+$. Because $H^1(S^3;\RR)=0$, replacing $\eta|_{S_0}$ by the unique coexact primitive $\eta_0$ of $f|_{S_0}$ on $S^3$ leaves Stokes's integral unchanged:
+\[
+ \int_{W_+} f\wedge f = \pm\int_{S_0}\eta_0\wedge f|_{S_0}.
+\]
+The first nonzero eigenvalue of the Hodge Laplacian on coexact one-forms on the unit $S^3$ yields $\norm{\eta_0}_{L^2(S^3)}\le C_0\norm{f|_{S_0}}_{L^2(S^3)}$, so $\bigl|\int_{W_+} f\wedge f\bigr|\le C_0\norm{f|_{S_0}}_2^2=O(L^{-1})$. Replacing the sharp cut at $S_0$ by $\xi$ changes the integral by at most the curvature energy $O(L^{-1})$ on the band. Therefore
+\[
+ I = 8\int_W\xi|f^+|^2 \ge 8\int_W\xi\,f\wedge f = 32\pi^2 a^2 + o(1).
+\]
+Sending $L\to\infty$, then $\epsilon\to 0$, and taking the infimum over metrics on $N$ proves \eqref{eq:local-budget}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:C}(ii)]
+Lemma~\ref{lem:local-budget} is the first assertion. Now let $M$ be an oriented rational homology four-sphere with $Y(M)>-\beta$ (so $R(M)<128\pi^2$), and let $W\to M\# Z$ be a connected finite cover of degree $d$ induced from a cover $N\to M$ (which accounts for every connected finite cover when $Z\in\Sph$). Then $W\cong N\#(dZ)$, with $\chi(W)=2d$ and $\sigma(W)=0$. If $W$ admitted a negative K\"ahler--Einstein metric, its canonical class would satisfy $a^2=2\chi+3\sigma=4d>0$ and admit unperturbed abelian monopoles for every metric by the wall check of Section~\ref{sec:period}. Applying Lemma~\ref{lem:local-budget} to the rational homology summand $dZ$ gives
+\[
+ 128\pi^2 d = 32\pi^2 a^2 \le R(N) \le d\,R(M) < 128\pi^2 d,
+\]
+a contradiction.
+\end{proof}
+
+\subsection{Exact long-neck conformal limit: proof of Theorem~\ref{thm:C}(iii)}\label{sec:neck-limit}
+
+\begin{proof}[Proof of Theorem~\ref{thm:C}(iii)]
+Let $g$ represent a conformal class containing disjoint separating round cylinders $[-L,L]\times S^3$ ($L\ge 4$) along the edges of the connected-sum tree of $P_1,\dots,P_k$, with $Y(P_i)=-b_i<0$ and vertex valences $d_i$. Put $V=\vol(S^3)=2\pi^2$.
+
+\emph{Upper bound.} Cut along the outer ends of the cylinders surrounding piece $P_i$, attach half-infinite round cylinders $[0,\infty)\times S^3$ (with coordinate $t\ge 0$ entering the neck), and conformally compactify each end by a smooth point to recover the smooth manifold $P_i$. Let $u>0$ be a unit-$L^4$ Yamabe minimizer on this conformal class of $P_i$, transferred back to the cylindrical metric; its conformal energy is $-b'\le -b_i<0$ and $\int u^4=1$. On each cylindrical end, smooth compactification forces $u$ and its derivatives to decay as $O(e^{-t})$, and $u$ solves the Yamabe equation $-6\Delta u+6u=-b'u^3$ (as $s=6$ on the unit round cylinder). Writing $w(t)=\norm{u(t,\cdot)}_{L^2(S^3)}$, differentiating twice and applying Cauchy--Schwarz yields $w''(t)\ge w(t)$. Since $\int_0^1\int_{S^3}u^4\le 1$, H\"older's inequality gives some $t_0\in[0,1]$ with $w(t_0)^2\le\sqrt V$. By the maximum principle for $w''-w\ge 0$ with $w(\infty)=0$, we have
+\[
+ w(t)^2\le\sqrt V\,e^{-2(t-1)}\qquad(t\ge 1).
+\]
+
+On each end of $P_i$, let $\zeta$ increase linearly from $0$ to $1$ on $[L-2,L-1]$ (Lipschitz cutoffs are justified by smooth approximation). Testing the Yamabe equation against $\zeta^2 u$ gives
+\[
+ b'\int\zeta^2 u^4+\int 6\bigl(|d(\zeta u)|^2+\zeta^2 u^2\bigr)
+ =6\int|d\zeta|^2 u^2\le 6\sqrt V\,e^{-2(L-3)}.
+\]
+Now cut $u$ linearly to $0$ on $[L-1,L]$ along each of the $d_i$ ends via a Lipschitz function $\chi$. Because $b'>0$ and $\chi=1$ on $[0,L-1]$, the conformal numerator of $\chi u$ on the connected sum is
+\[
+ \int\bigl(6|d(\chi u)|^2+s_g(\chi u)^2\bigr)
+ =-b'\int\chi^2 u^4+6\int|d\chi|^2 u^2
+ \le -b'+d_i\bigl(6\sqrt V\,e^{-2(L-3)}+6\sqrt V\,e^{-2(L-2)}\bigr).
+\]
+Using $b'\ge b_i$ and $C=12\sqrt V(e^6+e^4)=12\sqrt2\,\pi(e^6+e^4)$ (with a factor of $2$ absorbing the boundary overlap between the two linear cutoffs on $[L-1,L]$ and the tail of $b'\int(1-\chi^2)u^4\le 6\sqrt V e^{-2(L-3)}$), the numerator is at most $-b_i+C d_i e^{-2L}$ while $\int(\chi u)^4\le 1$. Normalizing each test function with positive gap $\gamma_i=(b_i-C d_i e^{-2L})_+>0$ to unit $L^4$ norm gives functions $\phi_i$ with pairwise disjoint open supports. Taking $v=\bigl(\sum_i \gamma_i^2\bigr)^{-1/4}\sum_i \gamma_i^{1/2}\phi_i$ yields $\int v^4=1$ and Yamabe quotient
+\[
+ \int\bigl(6|dv|^2+s_g v^2\bigr)\le -\Bigl(\sum_{i=1}^k \gamma_i^2\Bigr)^{1/2},
+\]
+proving the stated upper bound.
+
+\emph{Sharpness.} Pick smooth metrics on $P_i$ with $\int_{P_i}(s^-)^2<b_i^2+\epsilon/k$, prepare the $d_i$ ends on each $P_i$ as in Lemma~\ref{lem:local-budget} with common small $\delta$ before constant rescaling so all ends have unit $S^3$-radius, and glue along cylinders of length at least $2L$. The resulting metric $g$ has $\int(s_g^-)^2\le\sum b_i^2+\epsilon$, so H\"older's inequality yields $Y([g])\ge-\bigl(\sum b_i^2+\epsilon\bigr)^{1/2}$. Letting $\epsilon\to 0$ and $L\to\infty$ establishes the exact limit $-\bigl(\sum b_i^2\bigr)^{1/2}$. On $H=E\#(-E)$, $b_1=b_2=\beta$ gives limiting supremum $-\sqrt2\,\beta=-16\pi$, strictly below $-\beta$ whenever $Ce^{-2L}<\beta(1-1/\sqrt2)$.
+\end{proof}

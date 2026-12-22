@@ -1,0 +1,10 @@
+{
+ "url": "https://api.datacite.org/dois/10.5281/zenodo.24989551",
+ "utc": "2026-12-21T23:59:26.097089+00:00",
+ "sha256": "aded0ed2e0c78d36837bded38246e826f6be7e2f2b22645d5482342f8a797246",
+ "status": 200,
+ "text": [
+  "Classifcation and Connected-Sum Cancellation of Smooth Homotopy 4-Spheres",
+  "This paper investigates the difeomorphism classifcation of closed, connected, oriented smooth homotopy 4-spheres, focusing on key problems such as handle cancellation, 3-manifold complements and Dehn flling, and the connected-sum cancellation law, while establishing an analytical framework that combines algebraic criteria with geometric constructions. Using tools including fundamental groups, Heegaard splittings, Alexander modules, Grothendieck groups, and complements of admissible embeddings, we organize and prove a series of algebraic obstructions and conditional geometric results, present several fnite certifcation methods and counterexamples, and explicitly delineate the hypotheses and domains of applicability on which each result depends. Building on this foundation, we further formulate several modular methods—namely, the dual obstruction via quotients by invertible elements and stabilizer sub-groups, flling invariants on the embedding transition graph, common-complement homotopy cylinder certifcates, persistent injection at fltration length zero, and a Whitney group-word-to-geometric-certifcate interface—specifying the assumptions and scope of validity for each.These methods represent structured combinations and applications built upon existing alge-braic and topological theories, without claiming novelty for the underlying foundational tools themselves. It should be emphasized that the smooth difeomorphism classifcation in the general case remains open in this paper; in particular, the global constancy of flling types across arbitrary admissible embeddings has not y"
+ ]
+}

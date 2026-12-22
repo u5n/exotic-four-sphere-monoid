@@ -1,0 +1,115 @@
+\section{Sharp algebraic boundaries, polarization, and axiomatic limits}\label{sec:boundaries}
+
+Having established stable rank two inside $\Sph$ and countable rank inside $\cI$, we turn to the exact limits of the algebraic detection methods available on $\Sph$. Three independent questions arise: the optimal arity and overlap obstruction of the scalar collision identities in M, the structural alternative forced by finite rational rank on the knot-bar submonoid $S_X$, and the sharp ceiling on what a single low-energy monopole degree can separate inside $\QQ\otimes_\ZZ\Gr(\Sph)$.
+
+\subsection{Optimal collision arities and signed histogram weights}\label{sec:threshold}
+
+Let $K$ be an algebraically closed field of characteristic zero, $U_0$ a diagonalizable algebraic group over $K$ with finitely generated character group $\Gamma$, and $C=\pi_0(U_0)$ with order $d=|C|=|\Gamma_{\mathrm{tors}}|$. For a finite nonempty set $D_1$, put $\cA=K^{D_1}$. Following \Mref{Lemma~5.1}, consider through arity $N$ linear maps
+\[
+ F_n\colon\cA^{\otimes n}\longrightarrow K[U_0^n]\qquad(0\le n\le N,\ F_0=1)
+\]
+that are equivariant under simultaneous permutations of inputs and variables, delete a variable upon inserting $1\in\cA$, multiply inputs upon restricting two variables to equality, and satisfy the constant-term factorization
+\begin{equation}\label{eq:ct}
+ \CT F_n(f_1,\dots,f_n)=\prod_{i=1}^n\CT F_1(f_i),
+\end{equation}
+where $\CT$ extracts the coefficient of the trivial character in every slot (including torsion characters). We determine the minimal $N$ forcing $p=\CT F_1(e)\in\{0,1/d,\dots,1\}$ for every indicator $e\in\cA$ and every $D_1$, both with and without common $U_0$-translation invariance.
+
+\begin{proof}[Proof of Theorem~\ref{thm:F}(i), arity threshold]
+\emph{Sufficiency.} Suppose $1\le n\le N-2$. Fix $n-1$ arguments and insert $1,2,3$ copies of an indicator $e$ in the remaining slot to get $H_j(u_1,\dots,u_j)$ ($j=1,2,3$). Collision gives $H_3(s,s,t)=H_2(s,t)$ and $H_j(t,\dots,t)=H_1(t)$. Along the diagonal, let $\eta$ be the last partial differential of $H_2$ and $H_3$; symmetry yields $dH_1=2\eta=3\eta$, forcing $dH_1=0$. Over characteristic zero, logarithmic differentiation kills all nonconstant torus Laurent coefficients, so $F_n$ depends only on component labels in $C^n$. Hence $N=d+3$ makes $F_n$ a component function through $n=d+1$ (and $N=d+1$ already suffices when $U_0$ is finite).
+
+On component functions, $\CT$ is the uniform average over $C^n$. Let $b_j$ be the sum of $F_j(e,\dots,e)$ over ordered $j$-tuples of distinct components ($b_0=1$). Partitioning $n$-tuples by equality of components yields
+\[
+ (dp)^n=\sum_{j=0}^n S(n,j)b_j\qquad(0\le n\le d+1),
+\]
+where $S(n,j)$ are Stirling numbers of the second kind. Inverting this unitriangular system gives $b_j=(dp)_{\underline j}=\prod_{l=0}^{j-1}(dp-l)$. Since $b_{d+1}=0$ (no $d+1$ components are distinct), $dp\in\{0,1,\dots,d\}$.
+
+\emph{Sharpness.} Take $D_1=\{0,1\}$ with indicator $e=1_{\{1\}}$ and off-grid value $p=1/(d+1)$. Prescribing $H_n=F_n(e,\dots,e)$ determines all basis tuples by deleting unit slots. Assigning $B_j=(dp)_{\underline j}/(d)_{\underline j}$ ($0\le j\le d$) whenever a tuple occupies $j$ distinct components satisfies all collisions and \eqref{eq:ct} through arity $d$, proving sharpness for finite $U_0$.
+
+When $\dim U_0>0$, split $U_0$ into a torus and $C$, pick one torus coordinate, and set $Q(x,y)=(1-x/y)(1-y/x)$, which is symmetric, translation-invariant, vanishes at $x=y$, and has $\CT(Q)=2$. Extend the baseline $B_j$ to arities $d+1$ and $d+2$, adding corrections only when all $d$ components appear:
+\begin{itemize}
+ \item At arity $d+1$, one component appears twice with coordinates $x,y$; add $aQ(x,y)$. Because $d(d+1)!/2$ component tuples have this pattern, its constant-term contribution is $a\cdot d(d+1)!/d^{d+1}$; pick $a$ uniquely to match $p^{d+1}$.
+ \item At arity $d+2$, add $\frac a2\bigl(Q(x,y)+Q(x,z)+Q(y,z)\bigr)+b\,Q(x,y)Q(x,z)Q(y,z)$ on the one-triple pattern $(x,y,z)$ and $a\bigl(Q(x,y)+Q(z,w)\bigr)$ on the two-double pattern $(x,y),(z,w)$.
+\end{itemize}
+Every diagonal specialization collapses the arity-$(d+2)$ formula cleanly to the arity-$(d+1)$ correction, while $Q(x,y)Q(x,z)Q(y,z)$ vanishes on all diagonals and has Laurent constant term $6$ (expanding the product of a $3\times 3$ Vandermonde determinant with its inverse, where only the $6$ equal-permutation terms survive). Since the triple pattern has positive frequency even at $d=1$, a unique $b$ matches $p^{d+2}$. The resulting system is translation-invariant and attains $p=1/(d+1)$ through arity $d+2$.
+\end{proof}
+
+In all arities, the differentiation argument forces every $F_n$ to be a component function, giving a complete signed-measure classification:
+
+\begin{prop}[All-arity signed histogram weights]\label{prop:hist}
+All-arity scalar collision systems correspond bijectively to $K$-valued weights $\{w_\omega\}$ of total mass $1$ on assignments $\omega\colon C\to D_1$ via
+\[
+ F_n(f_1,\dots,f_n)(c_1,\dots,c_n)=\sum_{\omega\colon C\to D_1}w_\omega\prod_{i=1}^n f_i(\omega(c_i)),
+\]
+whose pushforward under the histogram map $\omega\mapsto(h_a(\omega))_{a\in D_1}$ is a point mass. Common translation invariance corresponds to translation invariance of $w_\omega$ on $C$.
+\end{prop}
+
+\begin{proof}
+Setting $w_\omega=F_d(1_{\omega(c_1)},\dots,1_{\omega(c_d)})(c_1,\dots,c_d)$ on an enumeration of $C$ reconstructs every $F_n$ by merging repetitions and inserting units. Under \eqref{eq:ct}, every polynomial moment of the normalized histogram $h_a/d$ equals evaluation at its first-moment vector, which lies on the finite grid $\{0,1/d,\dots,1\}^{D_1}$; Lagrange interpolation on this finite grid forces the pushforward to be a single point mass (individual assignments of an unwanted histogram may still carry canceling nonzero weights).
+\end{proof}
+
+\subsection{Overlap criterion for scalar and polynomial tests}\label{sec:profiles}
+
+Fix the oriented knot-bar spheres $\{X_i\}$ of \Mref{Theorem~1.3} with the prime choices and good tail of \Mref{\S5.1}, and write $X(a)=\sum_i a_i X_i$ for $a\in\NN^{(\NN)}$. To test a proposed equality $X(a)=X(b)$ (in both donor--recipient directions whenever the recipient is nonempty, and after arbitrary common additions from $S_X$), consider:
+\begin{enumerate}[label=\textup{(\alph*)}]
+ \item For a donor list, set $D_1=\prod_p D_p$ with $D_p=\{2+\zeta+\zeta^{-1}:\zeta^p=1\}$ and inactive tuple $a_0=(4,\dots,4)$. For a recipient of length $r$, the torsion order is $d=32^r$ by \Xref{Proposition~5.2} and \Mref{\S5.1, II}. In each profile $\omega\in\{\pm 1\}^r$, impose the all-arity translation-invariant collision axioms and one-color Galois equivariance over the recipient field \Mref{\S5.3}.
+ \item Using the integral profile representatives $e_\omega$ of \Mref{p.~17}, require $\lambda_\omega=\CT F_1^\omega(1_{a_0})$ to be integral at the chosen valuation over the fixed odd prime $\ell$ and satisfy the residue obstruction
+ \begin{equation}\label{eq:residue}
+  \sum_\omega\bar\lambda_\omega\bar e_\omega=0,\qquad \sum_\omega\bar e_\omega\ne 0.
+ \end{equation}
+ \item For a fixed family of monopole degrees $\nu$ and bases $Z$, require $P_Z(t+a)=P_Z(t+b)$ for all $t\in\NN^{(\NN)}$, where $P_Z(t)=\nu(Z\# X(t))$ (and similarly for reversed degrees if included).
+\end{enumerate}
+
+\begin{proof}[Proof of Theorem~\ref{thm:F}(i), overlap criterion]
+If $\supp(a)\cap\supp(b)=\varnothing$ and one side is nonempty, choose a nonempty recipient. By the grid theorem, donor indicator multiplicities in each profile are nonnegative integers summing to $d=32^r$. Every tuple distinct from $a_0$ has a nontrivial coordinate at a donor prime $p$ absent from the recipient; since $\ell\mid (p-1)/2$ and distinct prime conductors have disjoint cyclotomic fields \Mref{\S5.3}, its Galois orbit size is divisible by $\ell$. Hence the inactive multiplicity is $\equiv d\pmod\ell$, forcing $\bar\lambda_\omega=1$ for every $\omega$ and contradicting \eqref{eq:residue}.
+
+Conversely, if $\supp(a)\cap\supp(b)\ne\varnothing$, pick a shared index and activate one bar at a nontrivial value belonging to the recipient field to form $a_*\ne a_0$ \Mref{\S5.1, p.~13}. Setting $F_n(f_1,\dots,f_n)=\prod_j f_j(a_*)$ in every profile satisfies all translation-invariant collision and Galois axioms with $\lambda_\omega=0$ integrally, passing (a)--(b) in both directions and after any common addition. Finally, by iterated univariate interpolation, $P_Z(t+a)=P_Z(t+b)$ on $\NN^{(\NN)}$ is equivalent to vanishing of the directional derivative $\sum_i(a_i-b_i)\partial_i P_Z=0$.
+\end{proof}
+
+\subsection{Quantitative Tverberg dichotomy and uniform stabilization}\label{sec:tverberg}
+
+\begin{proof}[Proof of Theorem~\ref{thm:F}(ii)]
+Let $h=\rank_\QQ\Gr(S_X)$. If $h=\infty$, greedy selection extracts a $\QQ$-linearly independent subsequence of $\{X_i\}$, which freely generates $\NN^{\oplus\infty}\hookrightarrow S_X$.
+
+Suppose now $h<\infty$, fix $k\ge 2$, and set $N=(h+1)(k-1)+1$. Embed $\QQ\otimes_\ZZ\Gr(S_X)\cong\QQ^h$ via homogenized vectors $v_i=(x_i,1)\in\QQ^{h+1}$ for a block of $N$ generators. Let $u_1,\dots,u_{k-1}$ be the standard basis of $\QQ^{k-1}$ and $u_k=-\sum_{j<k}u_j$. Each color class $\{v_i\otimes u_j:1\le j\le k\}\subset\RR^{N-1}$ ($1\le i\le N$) contains $0$ in its convex hull (the tensor Tverberg construction \cite[\S1.2]{BS}). Choose one point per color minimizing the Euclidean distance from their convex hull to $0$, and let $y$ be the nearest point. If $y\ne 0$, Carath\'eodory's theorem on the supporting hyperplane $\langle y,x\rangle=\norm y^2$ writes $y$ using at most $N-1$ colors; picking a point $z$ with $\langle y,z\rangle\le 0$ from an unused color strictly shrinks the distance to $0$, a contradiction. Thus $0=\sum_{i=1}^N\lambda_i v_i\otimes u_{j(i)}$ with $\lambda_i\ge 0$, $\sum\lambda_i=1$, which may be taken rational via an affinely independent subcollection. Equivalently, the $k$ partial sums $\sum_{j(i)=j}\lambda_i v_i$ coincide with common last coordinate $1/k>0$. Clearing denominators and multiplying by the torsion orders of the finitely many integral group differences produces $k$ disjoint nonempty multisets of equal size whose sums $A_1,\dots,A_k$ agree in $\Gr(S_X)$ yet are pairwise distinct in $S_X$ by \Mref{Theorem~1.3}. Choosing $W_j+A_j=W_j+A_1$ and putting $W=\sum_{j>1}W_j$ gives $W+\sum n_j A_j=W+(\sum n_j)A_1$.
+
+For a fixed finite block $B$, consider all nonzero pairs $(u,v)\in\NN^B\times\NN^B$ with $[X(u)]=[X(v)]$ in $\Gr(S_X)$. By Dickson's lemma, there are only finitely many coordinatewise minimal such pairs, and every pair decomposes as a sum of minimal ones. Taking $W_B\in S_X$ to be the sum of one stabilizing witness for each minimal pair yields $W_B+X(u)=W_B+X(v)\iff [X(u)]=[X(v)]$ in $\Gr(S_X)$.
+\end{proof}
+
+\subsection{Polarization, rank-two scalar barriers, and dual models}\label{sec:polarization}
+
+Set $V=\QQ\otimes_\ZZ\Gr(\Sph)$ and $U=\langle[E],[-E]\rangle\subset V$. By the polynomial cancellation principle of Section~\ref{sec:additivity}, every rational statistic $f$ on $\Sph$ that is jointly polynomial on all finite lists over arbitrary translates factors through $\Sph\to V$.
+
+\begin{prop}[Polarization and low-energy rank-two barrier]\label{prop:polar}
+\leavevmode
+\begin{enumerate}[label=\textup{(\roman*)}]
+ \item Every polynomial statistic $f$ on $\Sph$ with $f(0)=0$ defines symmetric multilinear forms $B_j\colon V^j\to\QQ$ vanishing for $j$ above the degree on any finite tuple, such that $f(X)=\sum_{j\ge 1}B_j([X],\dots,[X])$.
+ \item For any degree $\nu$ satisfying Theorem~\ref{thm:B}, all $B_j$ ($j\ge 2$) vanish identically on $(V_{<512\pi^2/3})^j$, where $V_{<a}$ is the rational span of spheres with $R<a$; more generally, for $a=128\pi^2 b/3$ ($b\in\ZZ_{\ge 1}$), $B_j$ vanishes on $(V_{<a})^j$ for $j>3(b-1)$ (and $j>b-3$ for $3\le b\le 6$).
+ \item Any nonzero higher form $B_j$ ($j\ge 2$) on $\Sph$, or any discrepancy between two normalized degrees agreeing on $E$, proves $\dim V\ge 3$ and produces a stable free triple in $\Sph$.
+ \item Conversely, on generators below the affine threshold $R<512\pi^2/3$, a single degree and its reverse (together with all their low-energy translates) separate at most two rationally independent multiplicities.
+\end{enumerate}
+\end{prop}
+
+\begin{proof}
+For (i), define $B_j(X_1,\dots,X_j)$ as $1/j!$ times the coefficient of $t_1\cdots t_j$ in $f(\sum_{i=1}^j t_i X_i)$ using independent variables even for repeated slots. Replacing one slot by $X+Y$ identifies its coordinate with two equal coordinates, extracting precisely the sum of the two separate linear terms; hence $B_j$ is additive in each slot, descends to $V^j$ by polynomial cancellation, and reconstructs $f$ via the multinomial expansion.
+
+Part (ii) is immediate from the degree bounds of Theorem~\ref{thm:B}. For (iii), $\nu|_U$ is linear and determined solely by $\alpha=\nu(E)$ and the two coordinates; if $\dim V=2$, then $V=U$, forcing every $B_j$ ($j\ge 2$) to vanish and all normalized degrees to agree on $\Sph$. Conversely, any nonzero $B_j$ ($j\ge 2$) or discrepancy witnesses a sphere $Z$ outside $U$, so $E,-E,Z$ form a stable free triple. For (iv), for any three generators $Y_1,Y_2,Y_3$ below the affine threshold, the $2\times 3$ rational matrix of oriented values $(\nu(Y_i),\nu(-Y_i))$ has a nonzero integral kernel vector; separating its positive and negative parts yields two distinct words agreeing under $\nu$ and all its low-energy translates and powers.
+\end{proof}
+
+\begin{proof}[Completion of Theorem~\ref{thm:F}(iii)]
+Proposition~\ref{prop:polar} establishes the polarization and scalar-barrier assertions. Now take any three distinct members $Y_1,Y_2,Y_3$ of the unoriented disjoint-support family of \Mref{Theorem~1.2}. If some $[Y_i]\notin U$, then $E,-E,Y_i$ form a stable free triple. Otherwise all three lie in $U$, with coordinate columns $v_1,v_2,v_3\in\QQ^2$ under the additive character $c$: at rank two, $\bigl(\det(v_2,v_3),\det(v_3,v_1),\det(v_1,v_2)\bigr)$ is a nontrivial rational relation (using a two-column or singleton relation at lower rank). Clearing denominators, multiplying by the integral torsion order, and moving negative entries across gives two disjoint words in $\{Y_1,Y_2,Y_3\}$---still unorientedly distinct by \Mref{Theorem~1.2}---that become oriented-diffeomorphic after a common homotopy-sphere summand (when $Y(Y_i)>-\beta$, $c(Y_i)=0$ sharpens the alternative to a free triple or actual absorption $W+dY_i=W$).
+
+To show that the scalar and disjoint-support axioms alone cannot distinguish infinite rank from rank two, compare two abstract monoids equipped with reversal, scalar statistic, and energy:
+\begin{itemize}
+ \item $M_1=\NN\langle e,\bar e,z_1,z_2,\dots\rangle$ (free commutative monoid, cancellative of infinite rank), with reversal swapping $e,\bar e$ and fixing $z_i$;
+ \item $M_2=\NN^2\times(\{\infty\}\cup\NN_{>0},\min)$, with $e=(1,0,\infty)$, $\bar e=(0,1,\infty)$, and idempotent generators $z_i=(0,0,i)$, having rational group completion $\QQ^2$ and no free triple (on any three proposed generators, equalize coordinates and add one copy of each generator to equalize minima).
+\end{itemize}
+Assigning first-coordinate statistic $f$ and energy $\beta^2$ whenever a coordinate in $\NN^2$ is nonzero ($0$ otherwise) satisfies the connected-sum energy inequality, the vanishing criterion, the word and degree bounds, and disjoint-support separation of $\{z_i\}$ in both models, with identical translated scalar polynomials on every named word.
+\end{proof}
+
+\begin{rem}[Dimension obstruction on $S^2\times S^2$]\label{rem:s2s2}
+Directly evaluating the unchanged $\SU(2)^4$ monopole equations on $S^2\times S^2$ does not produce a zero-dimensional count at $\qst$. Substituting the ASD index and $24\widehat A=-3\sigma$ from \Dref{\S2.2} gives virtual dimension
+\[
+ -4(q_A+q_B+q_C)-24q_D-12(1-b_1+b^+)-3\sigma,
+\]
+which equals $-12$ at $\qst$ on $S^2\times S^2$ ($b_1=0$, $b^+=1$, $\sigma=0$). By contrast, the abelian obstruction of Theorem~\ref{thm:C}(i) uses a $\mathrm{spin}^c$ class of positive square $a^2=8$, avoiding both negative index and wall crossing.
+\end{rem}

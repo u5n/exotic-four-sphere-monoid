@@ -1,0 +1,21 @@
+\section{An independent borderline fixed-index perturbation}\label{app:borderline}
+
+Theorems~\ref{thm:A}--\ref{thm:G} use no result of this appendix. Extending the fixed-locus perturbation of \Dref{Lemma~9.1} to the borderline index-zero stratum removes the $R<256\pi^2$ restriction from part~(ii) of Theorem~\ref{thm:B}.
+
+\begin{prop}\label{prop:extra}
+Extending the equivariant fixed-locus construction of \Dref{Lemma~9.1} to the borderline index-zero stratum permits a simultaneous degree on $\cD$ for which $f_{P,Z}\equiv 0$ when $L<3$ and $\deg f_{P,Z}\le L-2$ when $L\ge 3$, for arbitrary piece energies.
+\end{prop}
+
+\begin{proof}
+On designated single problems and their marked face factors (with charge $q$ excluding final marks and total mark weight $w$), replace the low-energy bound by imposing \eqref{eq:Acond} whenever $n(q)>0$ and $\csum(q)+\csum(w)\le 0$, leaving zero charge untouched and keeping separate comparison copies for clean and zero-charge tests. At a point-bubbling face, detaching lowers $q$ componentwise while preserving $\csum(q)+\csum(w)$; at a through break of a single problem, collapsing insertions and subtracting nonnegative cylinder charges preserves $n(q)>0$ and cannot increase $\csum(q)+\csum(w)$ on the unique main vertex, so normality of $G_{iD}$ passes \eqref{eq:Acond} up to the full tree.
+
+Let $H_0$ be the full incoming-frame stabilizer at an interior violation with $m$ marks, containing a circle in $G_{iD}$ of weights $(a,d)\ne(0,0)$ as in Proposition~\ref{prop:pair}. Since each mark contributes at least $1$ to $\csum(w)$, we have $\csum(q)\le -m$. Let $r$ be the complex rank of the $H_0$-fixed subbundle of $U_A\otimes U_B\otimes U_C\otimes D_0$. If $d\ne 0$, centrality in charged factors gives $q_D=0$, at most two of the six labeled weights $\pm a+\{2d,0,-2d\}$ vanish (each with multiplicity $4$), so $r\le 8$, the framed fixed ASD index is $8\csum(q)$, and the fixed Dirac index is $-(r/2)\csum(q)$. If $d=0$, then $a\ne 0$ forces $r=0$ and zero Dirac index even when $q_D\ne 0$. With $m$ marks and no path parameter, both cases satisfy
+\[
+ I_{H_0}=(8-r/2)\csum(q)+4m\le 0,
+\]
+with strict inequality $\le -4$ whenever $\csum(q)+\csum(w)<0$.
+
+Proceed inductively by removing maximal remaining conjugacy types of stabilizers first, as in \Dref{Lemma~9.1}. Over a finite-dimensional equivariant family $\RR^b$ (trivial $G$-action on parameters) spanning the fixed cokernel at exact stabilizer $H_0$, the universal fixed zero set has dimension $b+I_{H_0}$. For $I_{H_0}<0$, almost every small parameter misses the projection. At the borderline $I_{H_0}=0$, Sard's theorem (requiring only $C^1$ regularity in equal dimensions) gives a full-measure set of regular values in $\RR^b$ at which fixed solutions are locally discrete before dividing by the incoming frame. Yet since $n(q)>0$, some factor $j$ has $q_j<0$; the projection of $H_0$ to $G_j$ is central, so the entire incoming group $G_j$ commutes with $H_0$ and preserves the fixed zero set. Because a solution with $q_j<0$ has central projected stabilizer in $G_j$, its $G_j$-orbit is positive-dimensional inside the fixed locus, contradicting discreteness. Extending each family to later problems before selecting a small parameter, recentering, and iterating over the finitely many conjugacy types arranges the condition.
+
+Call a position in a charge decomposition $\sum q_j=\qst$ \emph{relevant} if $n(q_j)>0$ and $\csum(q_j)\le 0$. At total sum $-3$, at least one position has negative sum. If two or more positions were relevant, omitting any one leaves another satisfying \eqref{eq:Acond}; if two letters among $A,B,C$ still had witnesses, Lemma~\ref{lem:two} would kill the scalar. Hence each relevant position would have to uniquely witness at least two of the three letters, which is impossible for two disjoint subsets of $\{A,B,C\}$. Thus a unique position is relevant (with $\csum(q_j)\ge -L$), while every omitted zero-charge difference vanishes and every remaining difference position has $\csum\ge 1$, recovering \eqref{eq:degree} at arbitrary energy.
+\end{proof}

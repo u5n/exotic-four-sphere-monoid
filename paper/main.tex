@@ -1,24 +1,27 @@
 % Compile from paper/ with XeLaTeX (successive runs) or Tectonic.
 \documentclass[11pt,twoside]{article}
-\usepackage[letterpaper,textwidth=6.08in,textheight=8.80in,headheight=15pt,
-  headsep=17pt,footskip=27pt,centering]{geometry}
-\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,xcolor,tikz-cd,fancyhdr,enumitem}
+\usepackage[letterpaper,textwidth=6.15in,textheight=8.85in,headheight=15pt,
+  headsep=16pt,footskip=26pt,centering]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,xcolor,tikz,fancyhdr,enumitem}
+\usetikzlibrary{matrix,arrows,arrows.meta}
 \usepackage[unicode,colorlinks,bookmarksnumbered,hypertexnames=false]{hyperref}
 \definecolor{ink}{RGB}{24,57,83}
 \definecolor{link}{RGB}{17,79,108}
+\newcommand{\documenttitle}{Chirality, Normalized Monopole Degrees, and Cancellation in Smooth Four-Manifolds}
 \hypersetup{linkcolor=link,citecolor=link,urlcolor=link,
-  pdftitle={Chirality, Low-Energy Additivity, and a Stable Rank-Two Free Submonoid of Smooth Homotopy Four-Spheres},
-  pdfauthor={Haozun Huang},pdfsubject={Smooth four-manifolds and scalar curvature},
-  pdfkeywords={homotopy four-spheres, connected sum, monopole degree, Yamabe invariant}}
+  pdftitle={Chirality, Normalized Monopole Degrees, and Cancellation in Smooth Four-Manifolds},
+  pdfauthor={Haozun Huang},
+  pdfsubject={Smooth four-manifolds, monopole degrees, Yamabe invariants, and connected-sum monoids},
+  pdfkeywords={homotopy four-spheres, exotic four-spheres, monopole degree, Yamabe invariant, connected-sum monoid, negative Kahler-Einstein metrics, even-order first homology, spun lens spaces, integral homology four-spheres, calibrated meridian replacement}}
 \urlstyle{same}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[LE,RO]{\small\thepage}
 \fancyhead[CE]{\small\scshape Haozun Huang}
-\fancyhead[CO]{\small\scshape Chirality and connected sums of homotopy four-spheres}
+\fancyhead[CO]{\small\scshape Chirality, normalized monopole degrees, and cancellation}
 \renewcommand{\headrulewidth}{0.25pt}
 \setlength{\parindent}{1.35em}
-\setlength{\emergencystretch}{1.4em}
-\setlist{leftmargin=*,topsep=4pt,itemsep=3pt,parsep=0pt}
+\setlength{\emergencystretch}{1.6em}
+\setlist{leftmargin=*,topsep=3.5pt,itemsep=2.5pt,parsep=0pt}
 \allowdisplaybreaks[1]
 \raggedbottom
 \clubpenalty=6000 \widowpenalty=6000 \displaywidowpenalty=6000
@@ -39,28 +42,36 @@
 \newcommand{\RR}{\mathbb R}
 \newcommand{\ZZ}{\mathbb Z}
 \newcommand{\CC}{\mathbb C}
+\newcommand{\FF}{\mathbb F}
 \newcommand{\Sph}{\mathcal S}
-\newcommand{\cV}{\mathcal V}
+\newcommand{\cI}{\mathcal I}
+\newcommand{\cR}{\mathcal R}
 \newcommand{\cD}{\mathcal D}
+\newcommand{\cV}{\mathcal V}
 \newcommand{\cC}{\mathcal C}
 \newcommand{\cA}{\mathcal A}
-\newcommand{\cR}{\mathcal R}
+\newcommand{\cK}{\mathcal K}
+\newcommand{\cP}{\mathcal P}
 \newcommand{\su}{\mathfrak{su}}
+\newcommand{\ad}{\operatorname{ad}}
 \newcommand{\id}{\mathrm{id}}
 \newcommand{\Ric}{\mathrm{Ric}}
-\newcommand{\Sc}{\mathrm{Scal}}
 \newcommand{\vol}{\mathrm{vol}}
 \newcommand{\CT}{\mathrm{CT}}
 \newcommand{\ev}{\mathrm{ev}}
 \newcommand{\supp}{\mathrm{supp}}
 \newcommand{\Gr}{\mathrm{Gr}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Spin}{\operatorname{Spin}}
+\newcommand{\PSL}{\operatorname{PSL}}
 \newcommand{\tr}{\mathrm{tr}}
 \newcommand{\rank}{\mathrm{rank}}
+\newcommand{\csum}{\operatorname{sum}}
 \newcommand{\SU}{\mathrm{SU}}
+\newcommand{\Sp}{\mathrm{Sp}}
 \newcommand{\Stab}{\mathrm{Stab}}
 \newcommand{\qst}{q_*}
 \newcommand{\ps}{\psi}
-\newcommand{\Ep}{E^{\mathrm{op}}}
 \newcommand{\dd}{\,\mathrm d}
 \newcommand{\norm}[1]{\lVert #1\rVert}
 \newcommand{\abs}[1]{\lvert #1\rvert}
@@ -71,36 +82,37 @@
 \newcommand{\commit}{25d68c071b4859f800ddbe07a3d51f37830104d2}
 \newcommand{\oaipaper}[2]{\href{https://github.com/openai/math/blob/\commit/preprints/#1-December-4-2026/paper.pdf}{\emph{#2}}}
 \newcommand{\repourl}{https://github.com/u5n/exotic-four-sphere-monoid}
-\newcommand{\documenttitle}{Chirality, Low-Energy Additivity, and a Stable Rank-Two Free Submonoid of Smooth Homotopy Four-Spheres}
 \begin{document}
 \thispagestyle{plain}
 \pdfbookmark[1]{Title and abstract}{front}
 \begin{center}
-{\Large\bfseries\color{ink} Chirality, Low-Energy Additivity, and a Stable\\[3pt]
-Rank-Two Free Submonoid of Smooth\\[3pt] Homotopy Four-Spheres\par}
-\vspace{12pt}
+{\Large\bfseries\color{ink} Chirality, Normalized Monopole Degrees, and\\[3pt]
+Cancellation in Smooth Four-Manifolds\par}
+\vspace{11pt}
 {\large Haozun Huang}\par
 \vspace{3pt}
 {\small\href{https://orcid.org/0009-0001-3656-0400}{ORCID 0009-0001-3656-0400}
 \quad$\cdot$\quad 22 December 2026}
 \end{center}
 \begin{abstract}
-\noindent Let \(E\) be the oriented crossed filling of the OpenAI four-sphere construction. We prove that its monopole degree vanishes in the reverse orientation, whereas the given orientation has nonzero degree. The proof converts near equality in the scalar curvature estimate into a local rank restriction on spin curvature. The punctured exceptional curve in the limiting Kähler--Einstein surface then determines the orientation. We also construct a simultaneous polynomial degree that is additive on words of homotopy spheres whose individual squared negative Yamabe parts are less than \(512\pi^2/3\). A sharp moment estimate on circle-fixed spinors permits this refinement within the original finite-diagram construction. Consequently \(E\) and \(-E\) generate a free commutative monoid of rank two, even after a common homotopy-sphere summand is added. The sphere \(E\#(-E)\) is exotic. For the separate collision method, we determine the optimal number of colors in the scalar identities, characterize their obstruction for overlapping supports, and prove a quantitative alternative between infinite rational rank and failures of cancellation.
+\noindent Let $E$ be the oriented crossed filling in the December 2026 OpenAI construction of exotic homotopy four-spheres. We prove that every monopole degree vanishes on $-E$ while remaining nonzero on $E$, and construct a simultaneous low-energy additive degree under individual curvature threshold $R < 512\pi^2/3$; hence $E\#(-E)$ is exotic and $E,-E$ generate a stably embedded rank-two free submonoid of smooth homotopy four-spheres. Independently of gauge-group extensions, we prove by period stretching and a localized Seiberg--Witten curvature budget $R(N)\ge 32\pi^2 a^2$ that $(S^2\times S^2)\#\Sigma$ admits no negative K\"ahler--Einstein metric for any homotopy four-sphere $\Sigma$, obstructing negative K\"ahler--Einstein metrics on every finite cover of $M\# Z$ whenever $Y(M)>-8\sqrt{2}\pi$, and determine the exact long-neck conformal limit $-(\sum b_i^2)^{1/2}$. Lifting the gauge equations to actual $\mathrm{SU}(2)^4$-bundles removes the odd-order homology restriction: for every positive-scalar-curvature spin rational homology four-sphere $P$ with finite $\pi_1$, the clean product law scales by $|H_1(P;\mathbb{Z})|^4$, yielding two-parameter exotic smoothings on all spun lens manifolds $B_n$---including $B_2$---with exact unattained Yamabe invariant $-8\sqrt{2}\pi$. Normalizing by $|H_1|^4$ produces a global additive character $c\colon\mathcal{R}\to\mathbb{Q}^2$, strong cancellation modulo arbitrary spin rational homology stabilizers, and an explicit countable-rank free submonoid $\mathbb{N}^{\oplus\infty}$ of integral homology four-spheres sharing the unattained Yamabe invariant $-8\sqrt{2}\pi$. We also establish sharp collision arities, polarization barriers, and an eight-parameter family $E_{\mathbf v}$ of exotic chiral homotopy four-spheres via calibrated meridian replacements.
 \end{abstract}
 \smallskip
 {\small\noindent\textit{2020 Mathematics Subject Classification.}
 Primary 57R55. Secondary 53C21, 57R57, 20M14.\par}
+{\small\noindent\textit{Keywords.}
+Smooth homotopy four-spheres, exotic four-spheres, monopole degree, Yamabe invariant, connected-sum monoid, negative K\"ahler--Einstein metrics, spun lens spaces, integral homology four-spheres.\par}
 \input{introduction}
-\input{stabilizers}
-\input{curvature}
+\input{chirality}
 \input{additivity}
-\input{applications}
-\input{collisions}
-\clearpage
+\input{covers}
+\input{lifted}
+\input{cancellation}
+\input{boundaries}
+\input{meridians}
 \input{verification}
-\clearpage
 \appendix
-\input{appendix}
-\clearpage
+\input{appendix_transport}
+\input{appendix_index}
 \input{references}
 \end{document}

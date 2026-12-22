@@ -1,55 +1,57 @@
-\section{Formal verification and reproducibility}\label{sec:verify}
+\section{Formal verification, reproducibility, and acknowledgments}\label{sec:verify}
 
-\subsection{What the formal statements cover}
+The analytic and geometric proofs of Theorems~\ref{thm:A}--\ref{thm:G} are presented in Sections~\ref{sec:chirality}--\ref{sec:meridians} and Appendix~\ref{app:transport}. Their algebraic, combinatorial, and finite-arithmetic cores are independently machine-checked in Lean~4 and exact symbolic Python.
 
-The accompanying Lean development uses the namespace \texttt{Sweep381}. Table~\ref{tab:lean} lists every declaration selected in the local Comparator configuration. The three declarations at the end isolate the combinatorics and algebra used in Sections~\ref{sec:add} and~\ref{sec:applications}. The support lemma for a finite grid provides a second way to finish the multiplicity argument of M. For clarity we also list the algebraic declarations in the same package that are independent of the geometric results.
+\subsection{Lean~4 formalization (\texttt{Sweep381})}
+
+The accompanying Lean~4.36.0 package (\texttt{4-lean/}, pinned Mathlib revision \texttt{fc4f59e577fe}) formalizes fourteen algebraic theorems in namespace \texttt{Sweep381}, listed in Table~\ref{tab:lean}. The modules \texttt{Challenge.lean} (278 lines, 13{,}225 bytes) and \texttt{Solution.lean} (297 lines) compile independently with no \texttt{sorry}, \texttt{axiom}, \texttt{unsafe}, or \texttt{native\_decide} declarations. Local Comparator verification recorded acceptances of the exported proof terms by all six bundled kernels---Lean paranoid, \texttt{lean4lean}, NanoDa, \texttt{con-leche}, \texttt{con-ron}, and the default Lean kernel---with audited axiom lists contained in \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. (The Windows run compared locally exported terms without Linux sandbox isolation.) Separately, \texttt{upstream.py} inventoried 2{,}616 source modules (428{,}137 physical lines) in the \texttt{OAI} namespace reachable by textual imports from \texttt{OAI.Geometry.SmoothPoincare} at commit \texttt{25d68c071b48}.
 
 \begin{table}[!ht]
 \centering\small
-\caption{The fourteen selected Lean declarations. References indicate the scope of the formal implication.}\label{tab:lean}
+\caption{The fourteen Lean~4 declarations in \texttt{Sweep381} verified by six kernels.}\label{tab:lean}
 \renewcommand{\arraystretch}{1.12}
-\begin{tabular}{@{}>{\ttfamily}p{.29\linewidth}@{\hspace{.025\linewidth}}p{.685\linewidth}@{}}
+\begin{tabular}{@{}>{\ttfamily}p{.27\linewidth}@{\hspace{.025\linewidth}}p{.705\linewidth}@{}}
 \toprule
-\textnormal{Declaration} & Statement and relation to the paper\\
+\textnormal{Declaration} & Formalized algebraic statement and role\\
 \midrule
-polarized & Polarized trace identity for three two-by-two matrices over a commutative ring.\\
+polarized & Polarized trace identity for three $2\times 2$ matrices over a commutative ring.\\
 determinant\_trace & $\tr(A)^2-\tr(A^2)=2\det A$.\\
-double\_pass & The trace of $A^2B$ from the traces of $A,AB,B$ and $\det A$.\\
+double\_pass & Trace of $A^2B$ in terms of traces of $A,AB,B$ and $\det A$.\\
 paired\_step & Second-order recurrence for $\tr(A^n)^2-2\det(A)^n$.\\
-pseudo\_step & Doubled recurrence from cyclicity and polarization on a monoid. These five identities are auxiliary.\\
+pseudo\_step & Doubled recurrence from cyclicity and polarization on a monoid (auxiliary).\\
 moment\_zero & Vanishing of the first $r$ positive weighted moments on $r$ nonzero nodes forces zero mass.\\
-paired\_detect & Two nonempty lists of nonzero field elements in characteristic zero admit a nonzero product of power sums by order $rs$.\\
-paired\_sharp & A root of exact order $rs$ realizes that bound. These two moment results are auxiliary.\\
-grid\_support & Matching moments through the node count with a nonzero point mass forces its point into the grid. See Section~\ref{sec:collision}.\\
-cancel\_tail & A sequence with a vanishing iterated difference and a zero positive tail vanishes at zero.\\
-invisible\_stabilizer & Removal of a common summand under the difference hypothesis in Lemma~\ref{lem:cancel}.\\
-forced\_witness & If each pair of witnesses covers all negative positions, the three witnesses coincide. See Lemma~\ref{lem:two}.\\
-charge\_collapse & With total sum $-3$, a lower bound $-3$ at the only possible negative position forces all other charges to vanish, as in \eqref{eq:only}.\\
-stable\_rank\_two & Recovery of both multiplicities from additivity on words, a swap, the two degree values and polynomial tails, as in \eqref{eq:coordinates}.\\
+paired\_detect & Two nonempty lists of nonzero field elements (char.\ $0$) admit a nonzero power-sum product by order $rs$.\\
+paired\_sharp & A root of exact order $rs$ attains that bound (auxiliary).\\
+grid\_support & Matching moments through the node count with nonzero point mass forces the node onto the grid (Section~\ref{sec:threshold}).\\
+cancel\_tail & A sequence with a vanishing iterated difference and zero positive tail vanishes at zero.\\
+invisible\_stabilizer & Cancellation of a common summand under the finite-difference hypothesis (Section~\ref{sec:additivity}).\\
+forced\_witness & If every pair of three designated witnesses covers all negative positions, all three coincide and the negative position is unique (Lemma~\ref{lem:two}).\\
+charge\_collapse & On a finite set of four-component charges summing to $-3$, a lower bound $-3$ at the sole negative position forces all other charges to zero \eqref{eq:only}.\\
+stable\_rank\_two & Recovery of both ordered multiplicities from word additivity, an additive swap, two values, and polynomial tails \eqref{eq:coord-S}.\\
 \bottomrule
 \end{tabular}
 \end{table}
 
-For example, \texttt{stable\_rank\_two} assumes an additive commutative monoid, an additive map interchanging the two generators, and a statistic valued in a characteristic-zero field. The hypotheses include its word formula and vanishing of sufficiently high forward differences on each common tail. The theorem recovers the two multiplicities after a common addition. Constructing the statistic and proving the geometric hypotheses of its application are mathematical arguments in this paper. The version with two different additions from $\cV$ is proved in Section~\ref{sec:applications}.
+\subsection{Offline symbolic verification and archive integrity}
 
-\subsection{Checks and their limits}
-
-The local run used Lean 4.36.0 and pinned Mathlib revision \texttt{fc4f59e577fe}. The two proof-bearing modules were compiled and exported separately. Lean paranoid, lean4lean, NanoDa, con-leche, con-ron and the default Lean kernel accepted the solution export. The recorded axiom lists are contained in \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The Windows run used locally generated exports without Linux sandbox isolation. This is a local comparison of formal terms. It provides neither a registry decision nor independent mathematical specifications.
-
-The upstream script \texttt{upstream.py} traversed 2,616 source modules in the \texttt{OAI} namespace reachable by textual imports from \texttt{OAI.Geometry.SmoothPoincare} at the reference revision. This count excludes external library internals, macro expansions and inferred kernel dependencies. It is a source inventory, separate from the fourteen local checks.
-
-From the root of the accompanying repository the offline replay command is
+From the repository root, the single offline command
 \begin{center}
-\texttt{python -B -X utf8 check\_release.py}
+ \texttt{python -B -X utf8 check\_release.py}
 \end{center}
-It repeats the exact arithmetic tests, compares their outputs with the recorded logs, and checks the formal source hashes, declaration list, kernel reports, manuscript and release manifests. It reads the Lean log without rerunning the compiler. The scripts \texttt{orientation.py} and \texttt{affine.py} check the explicit tensors and charge calculations using exact arithmetic. The Laurent tests include the mixed diagonal specializations in Section~\ref{sec:collision}. These checks do not implement a gauge-theoretic compactification or test diffeomorphisms.
+replays all exact symbolic and combinatorial verification suites without invoking Lean or live network queries, checks byte-level SHA-256 locks on all Lean sources and six-kernel logs, validates PDF structure and metadata alignment, and verifies all SHA-256 release manifests. In addition to the original exact tensor, charge, and Laurent collision checks (\texttt{orientation.py}, \texttt{affine.py}, \texttt{algebra.py}, and \texttt{check.py} suites), the SymPy module \texttt{v2\_upgrade/scripts/algebra.py} verifies symbolically and exhaustively:
+\begin{itemize}
+ \item the center order $|K_0|=8$, Dynkin indices $(12,12,12,32)$, framed and fixed-locus indices, the $S^2\times S^2$ obstruction $-12$, and the rational $\mathrm{SO}(2)$ block-rotation matrix;
+ \item inversion-orbit flat counts $h(P)=|H_1(P)|^4$ across $48$ cyclic groups and $343$ three-factor abelian products, normal kernel dimensions, and the $C_3*C_3$ cocycle rank check;
+ \item exhaustive enumeration of minimal witness covers, two-letter deletion, Newton forward-difference derivatives through degree $15$, spin factorial moments \eqref{eq:spin-avg}, and the cancellative versus idempotent dual models;
+ \item Seifert surgery determinants for all primes $7\le p<1000$, exhaustive $\PSL_2(\FF_7)$ triangle-group homomorphism counts, hyperbolic period constants, radial conformal Laplacians, and the exact invariance of $(\rho')^2$ under the meridian shear \eqref{eq:sheared-coframe}.
+\end{itemize}
 
-\paragraph{Outlook.}
-A separate project concerns the extension of the degree construction to spin rational homology spheres with even-order first homology. It would require checking the lifted gauge quotient, determinant orientations and the signed contribution of flat connections.
+\subsection{Authorship, AI assistance, and associated materials}
 
-\paragraph{Authorship and use of AI.}
-Haozun Huang selected the questions and directed the investigation. OpenAI Codex assisted substantially with mathematical derivations, counterexample searches, preparation of this manuscript, exact computations and the Lean proofs. In accordance with the human-authorship principle of the Leiden Declaration \cite{Leiden}, the author takes responsibility for the statements, proofs and presentation.
+Haozun Huang formulated the research questions, set the mathematical architecture, and directed the investigation. OpenAI Codex and Antigravity assisted with mathematical derivations, counterexample searches, Lean~4 formalizations, symbolic verification scripts, and manuscript preparation. In accordance with the human-authorship principle of the Leiden Declaration \cite{Leiden}, the human author takes full responsibility for the mathematical statements, proofs, and presentation.
 
-\paragraph{Associated materials.}
-The source package contains the statement map, proofs, logs and checksums. The planned repository is
-\href{\repourl}{\texttt{u5n/exotic-four-sphere-monoid}} on GitHub.
+The complete source package, Lean formalization, exact Python scripts, verification logs, and archived first-edition receipts are maintained at
+\begin{center}
+\href{\repourl}{\texttt{\repourl}}
+\end{center}
+and deposited on Zenodo under concept DOI \href{https://doi.org/10.5281/zenodo.25507539}{\texttt{10.5281/zenodo.25507539}}.

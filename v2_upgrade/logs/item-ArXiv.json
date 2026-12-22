@@ -1,0 +1,20 @@
+{
+ "url": "https://export.arxiv.org/api/query?id_list=2612.24478,2612.08655,2612.09805",
+ "utc": "2026-12-21T23:59:25.497121+00:00",
+ "sha256": "9f2bece93892a3904d0cd7afc1db05bda53df81c0822efe635317d82f08ea85d",
+ "status": 200,
+ "text": [
+  [
+   "Conditional consequences of the proposed exotic four-spheres for four-manifolds and solenoids",
+   "This expository paper asks what would follow if Theorem~1.1 of the December 4, 2026 OpenAI preprint \\emph{Exotic four-spheres detected by Khovanov homology} is correct. As of December 6, 2026, I am unaware of a published independent verification of that theorem. Every claim made here about the resulting exotic manifolds and solenoids is conditional on the correctness of that theorem. Removing a coordinate ball from one of the proposed spheres leaves a topological four-ball $C$ which, under this hypothesis, cannot embed smoothly in standard $S^4$. Inserting $C$ in a four-torus changes its smooth structure, as does the corresponding operation in every connected finite cover. These exotic tori admit no complex structure. Their common universal cover is a large exotic $\\R^4$ with no standard end. Towers of finite covers give two inequivalent smooth structures on the same four-dimensional McCord solenoid, distinguished by the smooth universal covers of their leaves. We also discuss contact boundaries, $h$-cobordisms, Gluck surgery and the exteriors of Cappell--Shaneson knots."
+  ],
+  [
+   "Homotopy four-spheres, projective planes, and circle surgery",
+   "Let $X_i$ be the homotopy four-spheres constructed by OpenAI from pairs of satellite knots. Let $C_0=S^4$ and $C_k=\\#^k\\mathbb{CP}^2$ for $k\\geq1$. Assume the announced calculation of the closed ordinary skein lasagna modules of the $X_i$. Then any connected sum $E$ of $k\\geq1$ manifolds $\\mathbb{CP}^2\\#(-X_i)$, with repetitions allowed, is an exotic smoothing of $C_k$. For every oriented smoothing $W$ of $C_\\ell$, $\\ell\\geq0$, the sum $E\\#W$ is an exotic smoothing of $C_{k+\\ell}$, admits no symplectic form in either orientation, and cannot be obtained from $C_{k+\\ell}$ by Gluck twists. The same calculation gives exotic smoothings of $(S^1\\times L(p,q))\\#\\mathbb{CP}^2$ for $p\\geq2$. Assume OpenAI's separation theorem for connected sums of the $X_i$. For either $S^2$-bundle $M\\to S^2$, let $F_i$ be a fiber in the bundle summand of $M\\#(-X_i)$. On an infinite subsequence the pairs $(M\\#(-X_i),F_i)$ are pairwise nondiffeomorphic, as are the compact exteriors of the $F_i$. A single smoothing of $S^2\\times S^2$ contains infinitely many topologically isotopic spheres with pairwise nondiffeomorphic compact exteriors. Each of the manifolds $H_g=\\#^g(S^1\\times S^3)$ for $g\\geq1$ and $S^1\\times L(p,q)$ for $p\\geq2$ admits infinitely many pairwise nondiffeomorphic exotic smoothings. These distinctions persist after forgetting orientation. Assuming the announced monopole results of OpenAI, both $H_g$ and $B_n\\#H_g$ admit infinitely many pairwise nondiffeomorphic smoothings with negative Yamabe invariant, where $B_n$ is the spin of $L(n,1)$ for odd $n\\geq3$. The two circle surgeries on the real Cartwright--Steger quotient give manifolds $Z_0,Z_1$ homeomorphic to $\\mathbb{CP}^2$. There is an orientation-preserving diffeomorphism $Z_0\\to Z_1$ restricting to the identity on $D^2\\times S^2$ in the given parametrizations."
+  ],
+  [
+   "Infinitely many exotic involutions on $S^2\\times S^2$",
+   "We construct infinitely many smooth involutions on the standard $S^2\\times S^2$, which have the same homological action, the same fixed point set and are all topologically conjugate but not pairwise smoothly conjugate. They arise as deck involutions of double covers of $\\CP^2$ branched along locally knotted conics and are distinguished using real Seiberg-Witten theory."
+  ]
+ ]
+}

@@ -1,46 +1,36 @@
-# Chirality, Low-Energy Additivity, and a Stable Rank-Two Free Submonoid of Smooth Homotopy Four-Spheres
+# Chirality, Normalized Monopole Degrees, and Cancellation in Smooth Four-Manifolds
 
-**Haozun Huang** · [ORCID](https://orcid.org/0009-0001-3656-0400) · 22 December 2026 · Preprint
+**Haozun Huang** · [ORCID](https://orcid.org/0009-0001-3656-0400) · Version 2.0.0 · 22 December 2026 · Zenodo concept DOI [10.5281/zenodo.25507539](https://doi.org/10.5281/zenodo.25507539)
 
-[Read the paper · 34 pages](paper/main.pdf) · [LaTeX](paper/main.tex) · [Paper-only source ZIP](release/paper1-source.zip) · [Lean statement map](4-lean/README.md) · [MIT license](LICENSE)
+[Read the paper (PDF)](paper/main.pdf) · [LaTeX master](paper/main.tex) · [Paper-only source ZIP (v2.0.0)](release/paper-v2-source.zip) · [Archived v1.0 release](release/v1-archive/main-v1.pdf) · [Lean statement map](4-lean/README.md) · [MIT license](LICENSE)
 
-Let $E$ be the oriented crossed filling in the [OpenAI preprints](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints). The paper proves, using the cited results and construction, that for every smooth homotopy four-sphere $T$,
+Building on the [December 2026 OpenAI preprints](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints) (D, Y, M, X), this monograph develops chirality, scalar-curvature obstructions, lifted even-order monopole degrees, strong connected-sum cancellation, and calibrated meridian variations across the nested monoids $\mathcal{S}\subset\mathcal{I}\subset\mathcal{R}$ of oriented smooth homotopy, integral homology, and spin rational homology four-spheres. Version 2.0.0 is a major expansion of Zenodo v1.0 (`10.5281/zenodo.25507540`, *Chirality, Low-Energy Additivity, and a Stable Rank-Two Free Submonoid of Smooth Homotopy Four-Spheres*, archived in [release/v1-archive/](release/v1-archive/main-v1.pdf)).
 
-$$
-mE+n(-E)+T \cong_{\mathrm{or}} pE+q(-E)+T
-\quad\Longrightarrow\quad (m,n)=(p,q).
-$$
+## Principal results (Theorems A–G)
 
-Thus connected sum gives a stable copy of $\mathbb N^2$. In particular $H=E\#(-E)$ is exotic. The words $rE+sH$ remain distinct when orientation is forgotten after forming the sum.
-
-**Verification scope.** The [local Lean 4.36.0 run](4-lean/run.log) records six kernel acceptances for the 14 algebraic targets of `Sweep381`. The analytic and geometric proofs are in the paper. Theorems A–D are independent of Appendix A, the even-order extension and the sweep project.
-
-## Offline check
-
-With Python 3.11 or later and [SymPy, PyYAML and PyMuPDF](requirements.txt) installed, run from this directory
-
-~~~sh
-python -B -X utf8 check_release.py
-~~~
-
-The [checker](check_release.py) replays six exact Python tests, checks the saved Lean evidence, reads the manuscript and metadata, compares the archived survey records, and verifies [SHA-256 checksums](MANIFEST.sha256). It invokes neither Lean nor a live search. The Windows Comparator run used trusted local exports without sandbox isolation. In the public log four absolute path prefixes are replaced with `<scratch>/`. Source and export hashes are unchanged. See [reproduction and limits](4-lean/README.md#2-palomar-project-and-verification).
-
-The optional `--cache CACHE --tex-root TEX_ROOT` audit also requires the pinned source checkout, original files and normalized TeX inputs. The default command uses the saved records. For maintainers, `--seal` refreshes the TeX archive and manifests after the checks.
-
-## Reading guide
-
-| Result | Main argument | Supporting notes |
+| Theorem | Main statement | Paper section |
 |---|---|---|
-| [A · Chirality](paper/main.pdf#page=5) | A sharp stabilizer bound and a local curvature obstruction give $\nu(E)\ne0$ and $\nu(-E)=0$ for every degree of D. | [Orientation](3-monoid/Orientation.md) · [Audit and counterexamples](3-monoid/OrientationAudit.md) |
-| [B · Low energy](paper/main.pdf#page=11) | The sharp circle estimate gives a simultaneous degree additive on words when **each piece** has $\max(0,-Y)^2<512\pi^2/3$. The cyclic-base conclusion has no exceptional positive multiplicity. | [Energy](2-degrees/Energy.md) · [Affine](2-degrees/Affine.md) |
-| [C · Stable separation](paper/main.pdf#page=19) | Two orientation values recover multiplicities under common addition. Applications include punctures, at most one exceptional slope and a double-cover criterion for attainment. | [Rays](3-monoid/Rays.md) · [Limits, §1](2-degrees/Limits.md) |
-| [D · Collision data](paper/main.pdf#page=23) | The optimal scalar arities are $d+3$ and $d+1$. An overlap criterion and a quantitative alternative for the knot-bar submonoid specify what these methods detect. | [Collision](3-monoid/Collision.md) · [Separation](3-monoid/Separation.md) |
-| [Appendix A](paper/main.pdf#page=31) | The arbitrary-energy improvement uses an additional index-zero argument. | [Perturbation](2-degrees/Perturbation.md) |
+| **A · Chirality** | Every monopole degree satisfies $\nu(E)\ne 0$ and $\nu(-E)=0$; $E\# T\not\cong_{\mathrm{or}}(-E)\# T$ for every $T\in\mathcal{S}$. | [§2](paper/chirality.tex) |
+| **B · Low-energy additivity** | Sharp $G_{iD}$-circle bound $|\mu|^2\ge|\psi|^4/4$ yields a simultaneous degree additive on words with $R<512\pi^2/3$, proving $E\#(-E)$ is exotic and $\mathbb{N}^2\hookrightarrow\mathcal{S}$ embeds stably. | [§3](paper/additivity.tex) |
+| **C · Unconditional Kähler–Einstein & neck obstructions** | $(S^2\times S^2)\#\Sigma$ admits no negative Kähler–Einstein metric for any $\Sigma\in\mathcal{S}$; localized Seiberg–Witten budget $R(N)\ge 32\pi^2 a^2$ rules out negative KE metrics on every finite cover of $M\# Z$ ($Y(M)>-\beta$); exact long-neck conformal limit $-(\sum b_i^2)^{1/2}$. | [§4](paper/covers.tex) |
+| **D · Lifted spin degrees & even-order $H_1$** | Actual $\mathrm{SU}(2)^4$-bundles modulo $K_0$ remove the odd-order restriction: $\nu_{s\#t}(Z\# P)=|H_1(P;\mathbb{Z})|^4\nu_s(Z)$, giving two-parameter exotic smoothings on all spun lens manifolds $B_n$—including $B_2$—with exact unattained $Y(B_n\# E)=-8\sqrt{2}\pi$; separate arbitrary-$\pi_1$ zero-charge source yields normalized polynomiality of $F=\bar\nu/h$. | [§5](paper/lifted.tex) · [App. A](paper/appendix_transport.tex) |
+| **E · Global additive character & equal-Yamabe $\mathbb{N}^{\oplus\infty}$** | Newton-derivative homomorphism $c\colon\mathcal{R}\to\mathbb{Q}^2$ gives strong cancellation modulo arbitrary $T\in\mathcal{R}$ and independent mild summands; spun Seifert spheres $W_p=P_p\# E$ ($p\ge 7$) freely generate a stably embedded $\mathbb{N}^{\oplus\infty}\hookrightarrow\mathcal{I}$ all with exact unattained $Y=-8\sqrt{2}\pi$. | [§6](paper/cancellation.tex) |
+| **F · Sharp algebraic boundaries** | Optimal collision arities $d+3$ / $d+1$, overlapping-support characterization, Tverberg dichotomy and Dickson uniform stabilizer, polarization into symmetric forms $B_j$, low-energy rank-two barrier, and dual cancellative/idempotent models. | [§7](paper/boundaries.tex) |
+| **G · Eight-parameter meridian family** | Calibrated horizontal cusp shears on corners $04,05,07,23$ preserve $(\rho')^2$ identically, yielding $E_{\mathbf v}$ ($\mathbf v\in(\mathbb{Z}^2)^4$) with $\nu(E_{\mathbf v})\equiv\pm 1\pmod 3$, $\nu(-E_{\mathbf v})=0$, and exact unattained $Y(E_{\mathbf v})=-8\sqrt{2}\pi$. | [§8](paper/meridians.tex) |
 
-The [source index](sources/Anchors.md) and [archived survey](sources/Survey.md) record the reference versions and the scope of the literature checks. The mathematical arguments are subject to independent review. The rank of the full knot-bar family and its cancellation problem remain open here.
+## Verification and offline check
 
-## Release files
+With Python 3.11+ and [SymPy, PyYAML, and PyMuPDF](requirements.txt) installed, run from the repository root:
 
-* Build the manuscript from `paper/` with `tectonic --untrusted --keep-logs main.tex` and an available TeX bundle. The [recorded build](paper/main.log) used Tectonic `0.17.0+20260731` with `SOURCE_DATE_EPOCH=1797897600`. A second build from the ten TeX files in the ZIP and the same cached bundle reproduced the PDF byte for byte. The only other archive entry is the license.
-* The [Palomar v0.4 record](4-lean/formalization.yaml) identifies the project, people, sources and automation. See the [preprint metadata](release/HEXAGON_ZENODO_METADATA.md) for citation details.
-* Two of the six regression scripts concern auxiliary algebra. The companion manuscripts on sweep operators and even-order homology are separate from this release.
+```sh
+python -B -X utf8 check_release.py
+```
+
+The checker replays all exact symbolic and combinatorial verification suites (including [v2\_upgrade/scripts/algebra.py](v2_upgrade/scripts/algebra.py)), validates byte-level SHA-256 locks on all 17 files in [4-lean/](4-lean/README.md) (14 Lean 4.36.0 theorems in `Sweep381` accepted by six kernels, checked strictly offline without invoking Lean), audits the compiled PDF and release metadata, and verifies every [SHA-256 manifest](MANIFEST.sha256).
+
+## Release layout
+
+* **Manuscript:** [paper/main.pdf](paper/main.pdf) built from the thirteen TeX sources in [paper/](paper/main.tex), bundled with `LICENSE` in [release/paper-v2-source.zip](release/paper-v2-source.zip).
+* **Archived first edition:** [release/v1-archive/](release/v1-archive/main-v1.pdf) preserves byte-identical v1.0 PDF, build log, `paper1-source.zip`, and manifests.
+* **Lean 4 & Palomar v0.4 package:** [4-lean/](4-lean/README.md) (`formalization.yaml`, `comparator.json`, `Challenge.lean`, `Solution.lean`, `Audit.lean`, and six-kernel verification logs, byte-unchanged from v1.0).
+* **Proof notes & upstream audit:** [v2\_upgrade/](v2_upgrade/SUMMARY.md) (including the 3,143-line [source ledger](v2_upgrade/source_audit.md) and exact algebra suite), [2-degrees/](2-degrees/Energy.md), [3-monoid/](3-monoid/Orientation.md), and [sources/Survey.md](sources/Survey.md).

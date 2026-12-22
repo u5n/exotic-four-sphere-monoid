@@ -1,0 +1,100 @@
+[
+ {
+  "url": "https://api.datacite.org/dois/10.5281/zenodo.25441331",
+  "utc": "2026-12-22T00:27:07.948689+00:00",
+  "status": 200,
+  "sha256": "9f877119ff1732631cb38bff19a436d65b5403f52abad6386df7c6c54a2844cc",
+  "titles": [
+   {
+    "title": "What settled Poincaré, and how can we test a smooth 4-sphere?"
+   }
+  ],
+  "text": [
+   "PROVED · Perelman's Ricci flow with surgery settled Poincaré in 2002–03, and a triangulated four-sphere is proved standard by a replayable chain of Pachner moves to the five-simplex boundary, although no failed search can prove one exotic.\nCLAIM UNDER REVIEW · Manuscripts dated 4 December 2026 claim exotic smooth four-spheres; an outside audit rebuilt their Lean proof, and expert review is pending. COMPUTED EVIDENCE · Our two move-certificate readers and Regina 7.4.1 judged all 45,242 test witnesses correctly, while each one-sided shortcut missed a whole class of false star lists. In our neck model the narrowest radius fell from 1 to 0.262.\nDeveloped with AI assistance; directed and reviewed by the author.",
+   "Research 139"
+  ]
+ },
+ {
+  "url": "https://api.datacite.org/dois/10.5281/zenodo.25416728",
+  "utc": "2026-12-22T00:27:07.963842+00:00",
+  "status": 200,
+  "sha256": "bb4062d7194c58c69e014f27355402a02900027242fb66ce3a90c5654d753da0",
+  "titles": [
+   {
+    "title": "The Exotic 4-Sphere, Milnor's 7-Sphere, and the Structural Resolution of the Smooth 4D Poincaré Conjecture: A Structure-Isomorphic Breakthrough at the Interface of Material Art History and Differential Topology"
+   }
+  ],
+  "text": [
+   "The Smooth 4-Dimensional Poincaré Conjecture (SPC4)—the question of whether there exists a smooth 4-manifold M⁴ that is topologically homeomorphic to the 4-sphere S⁴ yet not smoothly diffeomorphic to the standard S⁴—remains one of the foremost open problems in modern mathematics. Approaching the problem from the bottom up (A → B → C) through structural isomorphism, this paper demonstrates why current attempts to construct an exotic 4-sphere rest on a structural optical illusion: they conflate the infinite local folds of open 4-space (exotic ℝ⁴) with the closed 4-sphere (S⁴), and misproject the curvature (holonomy) of a higher-dimensional fiber bundle (5D–7D) onto the 4-dimensional base space.\n\nBy turning the gaze from the 4D base manifold verified in the material laboratory of Finnish art history (Markus Hiekkanen, Ville Lukkarinen, Kirsi Saarikangas, Renja Suominen-Kokkonen) toward the quaternionic Hopf fibration (S³ ↪ S⁷ → S⁴) and Milnor’s exotic 7-spheres (Θ₇ ≅ ℤ₂₈), this study demonstrates step by step why a smooth exotic 4-sphere cannot exist: the standard smooth 4-sphere (S⁴) is the unique stable base space capable of supporting the 28 differentiable structures of the 7-sphere (Θ₇ ≅ ℤ₂₈) without violating information conservation (no-hiding). Finally, the paper opens a cobordism bridge (∂W = M₁ ⊔ M₂) across an S⁶ interface to present a precise structural coupling proposition for mathematicians.\n\nMethodological Note: Grounded in time-locked primary empirical provenance and archival data (September 11 & September 24, 202"
+  ]
+ },
+ {
+  "url": "https://api.datacite.org/dois/10.5281/zenodo.24897638",
+  "utc": "2026-12-22T00:27:08.018095+00:00",
+  "status": 200,
+  "sha256": "bfe8293e1bc4915282bf9fccf3d4e3aa5be273968ffce9b7958c1ab1879c5d36",
+  "titles": [
+   {
+    "title": "The Topological Collapse of the 4D Smooth Poincaré Conjecture: Refuting AI-Generated Exotic Spheres via the ETD Framework and G₂ Holonomy"
+   }
+  ],
+  "text": [
+   "This paper addresses the recent claims by Artificial Intelligence models (such as OpenAI) regarding the resolution of the 4D Smooth Poincaré Conjecture through the construction of infinite \"exotic\" 4-spheres. We mathematically refute these claims by demonstrating that they stem from the flawed assumption of 4D space as an open, continuous vacuum that permits singularities and infinite topological variations.\n\nBy applying the Elmasaad Topological Dynamics (ETD) framework, we prove that the observable 4D universe is a closed brane embedded in a 7D bulk governed by G_2 holonomy. We introduce the metric compaction function \\Omega(r) and establish a strict Topological Floor at \\Omega_{eff} = 10^{-12}, which mathematically eliminates division by zero and prevents infinite topological degeneracies.\n\nFurthermore, we utilize the exact trace ratio (2/3) from the decomposition of the 2-form space \\Lambda^2(\\mathbb{R}^7) and the Universal Bridge Equation based on the true topological constant \\alpha^{-1}_{7D} = 495.53 (not the 4D geometric shadow 137.036). We present the Collapse Theorem, proving that any closed, simply connected 4-manifold—regardless of its \"exotic twists\"—is mathematically forced to collapse into a single equivalence class with the standard 4-sphere as it approaches the topological floor.\n\nThis paper provides a definitive mathematical proof that the 4D Poincaré Conjecture is true by geometric necessity, rendering AI-generated exotic spheres mathematically impossible. Real science does not divide by zero, nor does it s"
+  ]
+ },
+ {
+  "url": "https://api.datacite.org/dois/10.48550/arxiv.2612.25448",
+  "utc": "2026-12-22T00:27:07.978868+00:00",
+  "status": 200,
+  "sha256": "0b6c8f01af6aef400d3e3862c6305d5c7671c137e03f4a6affbe5ee8d68b0313",
+  "titles": [
+   {
+    "title": "An 83-vertex triangulation of the OpenAI Lean Exotic 4-sphere"
+   }
+  ],
+  "text": [
+   "We construct an ordinary simplicial triangulation of the OpenAI Lean Exotic 4-sphere, the smooth four-manifold specified by the pinned Lean development of OpenAI, and provide a recorded PL simplification to 83 vertices and 3,372 four-simplices. The resulting f-vector is $(83,1929,6906,8430,3372)$. A common marked specification describes two products of pairs of pants, their six seam maps and two prescribed torus fillings. An explicit product chart for the exceptional neighborhood expresses both attachments by integral unimodular matrices. An ordinary mathematical comparison preserves the full attaching maps and normal framings, identifying the finite model with the particular filling in the formal theorem. Exact geometric assembly gives a source with 1,873,054 four-simplices. A quotient-face check and 275 move journals connect this source to the small triangulation. The journals contain 80,415,159 geometric moves and have a published successful end-to-end replay. Removing one specified four-simplex gives an 83-vertex compact exotic PL four-ball with 3,371 four-simplices, standard five-tetrahedron boundary, and exact reclosure. We also determine the integral homology of the common torus exterior from the final homology-sphere theorem. The new finite constructions and replay predicates are distinct from the imported analytic exoticness theorem. The data and verifiers are identified by hashes and versioned public releases.",
+   "26 pages, 7 tables, 3 figures; ancillary replay scripts and seam table included. Construction and comparison data: https://doi.org/10.5281/zenodo.25213200 ; simplification, puncture and replay certificates: https://doi.org/10.5281/zenodo.25209191"
+  ]
+ },
+ {
+  "url": "https://api.datacite.org/dois/10.48550/arxiv.2612.20233",
+  "utc": "2026-12-22T00:27:09.257845+00:00",
+  "status": 200,
+  "sha256": "a2aaf21b777a9b4cae118e3f0d2448aa50f0a5fff8bc1f7762145f3ebf0c7c86",
+  "titles": [
+   {
+    "title": "Exotic diffeomorphisms of arbitrary finite order on homotopy 4-spheres"
+   }
+  ],
+  "text": [
+   "Assuming the skein-theoretic calculation in the recent OpenAI preprint on exotic 4-spheres, for every integer $n\\ge2$ there exists a smooth homotopy 4-sphere admitting an orientation preserving diffeomorphism of order $n$ that is topologically isotopic to the identity and whose smooth isotopy class has order exactly $n$. The result answers affirmatively Problem 4.80 of Konno and Ruberman in the Baykur-Kirby-Ruberman problem list. Under the same assumption, every finite group embeds in the exotic mapping class group of some smooth homotopy 4-sphere, and for a suitable smooth homotopy 4-sphere $X$ the alternating subgroup $A_7$ of its exotic mapping class group cannot be lifted to the diffeomorphism group of $X$."
+  ]
+ },
+ {
+  "url": "https://api.datacite.org/dois/10.5281/zenodo.24965203",
+  "utc": "2026-12-22T00:27:09.338159+00:00",
+  "status": 200,
+  "sha256": "cc53b38b3bc335c8517e8c918073b67ecd21cfa131109fe6728a3be7c5108d89",
+  "titles": [
+   {
+    "title": "FBGT Boundary Analysis of Smooth 4D Poincaré Counterexample Constructions"
+   }
+  ],
+  "text": [
+   "README — FBGT Boundary Analysis of Smooth 4D Poincaré Counterexample Constructions\n\nThis repository contains a LaTeX manuscript that applies the FBGT (Filter–BIBD–Gauge–Topos) meta-theoretical framework to analyze recent constructions of putative counterexamples to the smooth four-dimensional Poincaré conjecture. The document formalizes how low-dimensional observer truncation, Fisher-information metric degeneracy, cotangent Laplacian weight divergence, and boundary cup-product commutativity breaking give rise to the triple direct-sum decomposition T⊕P⊕H and a noncommutative boundary kernel κ.\n\nCrucially, the manuscript is scoped as an observational-layer analysis, not a mathematical adjudication. It explicitly aligns with Zhang Xun's FBGT proof, whose conclusion is strictly limited to \"joint-constraint U(M) isomorphism ⇒ smooth homotopy equivalence,\" and which deliberately stops short of differential homeomorphism. The document therefore does not claim to refute the counterexample, nor to prove the standard conjecture. The Fisher degeneracy and operator-norm blow-up are shown to apply equally to standard S4 and anomalous manifolds, so they cannot serve as discriminating criteria. The Cup–Ext pairing is presented as infrastructural, subject to the framework's own stated boundary conditions.\n\nThe revised manuscript removes circular reasoning and overreach present in earlier drafts. It is intended as a self-consistent exercise within the FBGT framework and as an explicit language of observer strata—not a substitute for standard"
+  ]
+ },
+ {
+  "url": "https://api.datacite.org/dois/10.5281/zenodo.24963236",
+  "utc": "2026-12-22T00:27:09.378666+00:00",
+  "status": 200,
+  "sha256": "14d80a37d52c7c6f5fe58febe67dba8e9b37ef1d9c95d85f6d7d3f4226575169",
+  "titles": [
+   {
+    "title": "Wu's Construction Method for Proving the Existence of Exotic 4-spheres (Counterexample to Smooth 4D Poincaré Conjecture)"
+   }
+  ],
+  "text": []
+ }
+]

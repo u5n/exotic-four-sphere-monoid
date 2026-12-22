@@ -1,0 +1,33 @@
+{
+ "url": "https://api.datacite.org/dois/10.5281/zenodo.25156376",
+ "utc": "2026-12-22T00:33:49.493407+00:00",
+ "status": 200,
+ "sha256": "4f1441d9a61ec7f5ebe3d47413fd4a11ec4bc7ee17ad5d92ceb65a889167ce1e",
+ "identifiers": [
+  {
+   "relationType": "IsSupplementedBy",
+   "relatedIdentifier": "https://github.com/david44hello/paper_exotic-cp2-negative-yamabe",
+   "relatedIdentifierType": "URL"
+  },
+  {
+   "relationType": "HasVersion",
+   "relatedIdentifier": "10.5281/zenodo.25156377",
+   "relatedIdentifierType": "DOI"
+  },
+  {
+   "relationType": "HasVersion",
+   "relatedIdentifier": "10.5281/zenodo.25349047",
+   "relatedIdentifierType": "DOI"
+  }
+ ],
+ "title": [
+  {
+   "title": "CP², 2CP², and 3CP² Admit Infinitely Many Unmarked Exotic Smoothings with Negative Yamabe Invariant"
+  }
+ ],
+ "version": "v2",
+ "description": [
+  "Building on the Airy nonabelian monopole theory of OpenAI (December 2026), we prove that CP², 2CP², and 3CP² each admit infinitely many pairwise nondiffeomorphic unmarked exotic smoothings—extending to connected sums with odd-order spun lens spaces B_n and H_g = #^g(S¹ × S³)—with strictly negative smooth Yamabe invariant (addressing Kirby's list, K3, and Rosenberg's 2007 conjecture). On M_k = k(CP²-bar) (k in {1, 2, 3}), coupling to K-hat = (Spin(4) × SU(2)⁴)/<(-1; -1, -1, -1, +1)> with triple twist w₂(P_A) = w₂(P_B) = w₂(P_C) = w₂(TX), w₂(P_D) = 0 keeps index zero, eliminates marked stabilizers, and gives bare CP²-bar moduli space (S²)³ with Euler count ±6. Connected-sum polynomiality and orientation-sign squaring establish all-pairs unmarked nondiffeomorphism and uniform bounds Y <= -4π√(8 - 2k) < 0 for m = 1 and all sufficiently large m, giving non-spin definite counterexamples to Rosenberg's conjecture (unconditionally for k = 2, 3, and in the small-perturbation chamber for k = 1). Elementary steps of the proofs are verified in Lean.",
+  "All rights reserved. First version: December 13, 2026. Version v2 (25 pages) adds the Lean 4 verification of elementary steps of the proofs (checked with lake comparator using nanoda 0.4.32); the mathematics is unchanged. MSC 2020: 57K41, 53C21, 57R57, 58J05, 53C27."
+ ]
+}

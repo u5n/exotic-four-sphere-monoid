@@ -1,0 +1,140 @@
+\section{Stabilizers, local curvature obstruction, and chirality}\label{sec:chirality}
+
+Chirality of the crossed filling $E$ rests on a rigid chain linking pointwise representation theory to global complex geometry: near the minimum of the nonabelian monopole energy, the spin curvature on any negative Einstein domain is forced into the Lie algebra stabilizer of a moment-minimizing spinor. Once we show that this stabilizer projects to at most a line in $\su(S^+)$, the spin curvature acquires rank one and produces a local parallel self-dual form. In the reverse orientation this splits the K\"ahler--Einstein core of Y into a local metric product of curvature $-1$, forcing holomorphic sectional curvature $\le -1/2$ and ruling out the punctured rational curve $\CC^\times\hookrightarrow U$.
+
+\subsection{Reduced densities and the four-vector Gram bound}
+
+Use the real spinor model of \Dref{\S\S2--3}. Let $U_0=\CC^2$ be the spin doublet, $U_A,U_B,U_C$ the three gauge doublets, and $D_0=\CC^3$ the complexified adjoint triplet. Put $j(z_1,z_2)=(-\bar z_2,\bar z_1)$ on each doublet. A real spinor is a tensor in
+\[
+ U_0\otimes U_A\otimes U_B\otimes U_C\otimes D_0
+\]
+fixed by $j^{\otimes 4}$ tensored with complex conjugation on $D_0$. The gauge group is $G=\prod_{i=A,B,C,D} G_i$ with $G_i=\SU(2)$, endowed on each $\su(2)$ with the inner product $-\tr(XY)/2$ in the defining doublet. For a self-dual two-form $u$ and a gauge generator $\xi$, the quadratic moment is
+\begin{equation}\label{eq:moment}
+ \langle\mu(\ps),u\otimes\xi\rangle
+ =\tfrac14\operatorname{Re}\langle c(u)\xi\ps,\ps\rangle,
+\end{equation}
+where $c$ is Clifford multiplication; in an orthonormal frame of $\Lambda^+$, the spin matrices are $\sqrt2\,i\sigma_h$ up to orthogonal frame change, with $\sigma_h$ the Pauli matrices.
+
+For a unit real spinor $\Psi$, write $[B]=\langle\Psi,B\Psi\rangle$, let $\rho_S$ be the partial trace of $\Psi\Psi^*$ retaining the factor subset $S$, and set $Z_{ab}=2i(E_{ab}-E_{ba})$ ($a<b$) on $D_0$. With $I=\{0,A,B,C\}$, put
+\[
+ p=\tr(\rho_D^2),\qquad
+ M_{ij}=\big([\sigma_h^{(i)}\sigma_k^{(j)}]\big)_{h,k=1}^3,\qquad
+ t_{ij}=\norm{M_{ij}}_{\mathrm F}^2,\qquad
+ d_i=\sum_{h,\,a<b}[\sigma_h^{(i)}Z_{ab}]^2,
+\]
+where superscripts mark tensor factors. By \eqref{eq:moment} and equality of purities across each bipartition $\{i,D\}\sqcup(I\setminus\{i\})$ (since $j^{\otimes 3}$ eliminates odd Pauli products on three doublets, while $\rho_{iD}=\tfrac12 I_2\otimes\rho_D+\tfrac1{16}\sum_{h,a<b}[\sigma_h^{(i)}Z_{ab}]\sigma_h\otimes Z_{ab}$ has Hilbert--Schmidt basis norm squared $16$), we have the identities \Dref{(3.2)--(3.4)}:
+\begin{align}
+ 8|\mu|^2&=t_{0A}+t_{0B}+t_{0C}+d_0,\qquad 8|\mu_D|^2=d_0,\label{eq:t0}\\
+ 1+\sum_{\substack{j<k\\ j,k\in I\setminus\{i\}}}t_{jk}&=4p+d_i/2\qquad(i\in I),\label{eq:tri}\\
+ 8|\mu|^2&=4p-1+\tfrac14(3d_0+d_A+d_B+d_C).\label{eq:pure}
+\end{align}
+Since $p-1/3=\norm{\rho_D-I_3/3}_{\mathrm F}^2$, the minimum of $|\mu|^2$ on unit spinors is $1/24$, and equality holds precisely when
+\begin{equation}\label{eq:min}
+ \rho_D=I_3/3,\qquad d_i=0\ (i\in I),\qquad
+ \sum_{\substack{j<k\\ j,k\ne i}}t_{jk}=\tfrac13,\qquad
+ \sum_{j<k}t_{jk}=\tfrac23.
+\end{equation}
+
+\begin{prop}[Stabilizer rank bound]\label{prop:stab}
+At a nonzero minimizing spinor, the Lie algebra stabilizer in $\su(2)^4$ acting on the four doublets with the triplet fixed has dimension at most one, and its projection to each doublet is injective. When nonzero, it forces $t_{ij}=1/9$ for all $i<j$ after normalization.
+\end{prop}
+
+\begin{proof}
+For any unit axes $n_j\in\RR^3$ ($j\in I$), let $Q$ be the $4\times 4$ real Gram matrix of the unit vectors $i(n_j\cdot\sigma)^{(j)}\Psi$. Then $Q_{jj}=1$ and $Q_{jk}^2\le t_{jk}$. By \eqref{eq:min}, every $3\times 3$ principal minor differs from $I_3$ by Frobenius norm at most $\sqrt{2/3}<1$, so every $3$-tuple is linearly independent and any nonzero infinitesimal stabilizer uses all four doublets. Choosing $n_j$ along the components of a nonzero relation forces $\rank Q=3$, whence
+\[
+ 16=(\tr Q)^2\le 3\,\tr(Q^2)\le 3\big(4+2\cdot\tfrac23\big)=16.
+\]
+Equality forces $Q=\tfrac43(I-uu^t)$ with $u_j^2=1/4$, so $t_{jk}=Q_{jk}^2=1/9$ and equality in matrix Cauchy--Schwarz gives $M_{jk}=Q_{jk}n_jn_k^t$. Thus all four axis lines are uniquely determined by $\Psi$, leaving at most a one-dimensional kernel.
+\end{proof}
+
+\begin{rem}[Representation-theoretic check and sharp tensors]
+The spin-projection bound $\dim\pi_0(\Stab)\le 1$ also follows directly by expanding $\Psi$ in an orthonormal triplet basis: the three components are linearly independent since $\rho_D=I_3/3$. A spin projection of dimension $\ge 2$ would be all of $\su(2)$, whose lifted complement ideal acts diagonally on $k\in\{2,4\}$ doublets (odd $k$ has no invariants by $-1$). For $k=4$ the invariant space has dimension $2<3$; for $k=2$ all three components factor through the same spin--gauge singlet $(|01\rangle-|10\rangle)/\sqrt2$, forcing $t_{0i}=3>1/3$. Both hypotheses in \eqref{eq:min} are essential and the bound is attained:
+\begin{itemize}
+ \item Setting $s=|01\rangle-|10\rangle$, the spinor $\Psi=\frac1{\sqrt{12}}\,s\otimes\bigl(|00\rangle+|11\rangle,\,s,\,i(|00\rangle-|11\rangle)\bigr)$ satisfies $\rho_D=I_3/3$ and $\mu_D=0$ yet admits a full diagonal $\su(2)$ spin--$A$ stabilizer, with $t_{0A}=3$ and $|\mu|^2=3/8$.
+ \item The three columns $(|x\rangle+|\bar x\rangle)/\sqrt6$ for $x\in\{0011,0101,0110\}$ (with $\bar x$ bitwise complement) form a real minimizing spinor ($p=1/3$, $d_i=0$) fixed by the diagonal circle $\sum_{j\in I}\sigma_3^{(j)}$.
+\end{itemize}
+\end{rem}
+
+\subsection{Energy excess and the local curvature gap}
+
+Let $P\in\cR$ be an oriented spin rational homology four-sphere with spin bundles $S^\pm$ and associated doublets $U_i$ ($i\in\{A,B,C,D\}$) of a lifted $G$-bundle of charges $q_i=\langle c_2(U_i),[P]\rangle$. Put $\qst=(-1,-1,-1,0)$, ordered componentwise. The ordinary monopole equations for a connection $A$ and a real positive spinor $\ps$ are
+\begin{equation}\label{eq:ordinary}
+ D_A\ps=0,\qquad F_A^+=\mu(\ps),
+\end{equation}
+with Chern--Weil convention $\norm{F_i^+}_2^2-\norm{F_i^-}_2^2=-4\pi^2 q_i$ \Dref{(2.3)}. Writing $v=|\ps|^2$ and defining the energy excess
+\[
+ \delta(g)=\tfrac3{32}\int_P (s_g^-)^2\dd V_g - 12\pi^2,
+\]
+the integrated Weitzenb\"ock identity \Dref{(4.1)} for any ordinary solution at $q\le\qst$ reads
+\begin{equation}\label{eq:excess}
+\begin{aligned}
+ \delta(g)={}&4\pi^2\sum_i(q_{*,i}-q_i)+\norm{F_A^-}_2^2+\tfrac12\norm{\nabla_A\ps}_2^2\\
+ &+\int_P\big(|\mu(\ps)|^2-v^2/24\big)+\tfrac18\int_P s_g^+ v+\tfrac1{24}\int_P\big(v-\tfrac32 s_g^-\big)^2.
+\end{aligned}
+\end{equation}
+Every term on the right is nonnegative, and \eqref{eq:excess} holds on any spin rational homology four-sphere carrying an ordinary solution at $q\le\qst$.
+
+Let $(U,g_U)$ be an oriented Einstein four-manifold with $\Ric=-g_U$ (so $s_{g_U}=-4$), and consider the positive spin curvature $F_{S^+}^+\colon\Lambda^+\to\su(S^+)$ on a coordinate ball $B_0\Subset U$.
+
+\begin{prop}[Local curvature gap]\label{prop:gap}
+If $\rank F_{S^+}^+\ge 2$ at some point of $B_0$, there exists $\epsilon(B_0,g_U)>0$ such that every closed oriented metric $g$ containing $(B_0,g_U)$ isometrically with the given orientation and carrying an ordinary solution as in \eqref{eq:excess} satisfies $\delta(g)\ge\epsilon(B_0,g_U)$.
+\end{prop}
+
+\begin{proof}
+Let $\nabla$ be the full tensor connection on $\ps$ and $\rho_*$ the infinitesimal gauge action. The self-dual curvature identity for $d_\nabla^2\ps$ substitutes \eqref{eq:ordinary} for the entire gauge curvature:
+\begin{equation}\label{eq:T}
+ T=(d_\nabla\nabla\ps)^+=\big(F_{S^+}^+\otimes 1+1\otimes\rho_*(\mu(\ps))\big)\ps,\qquad
+ B=\frac{T}{(1+v)^2}.
+\end{equation}
+Because $\mu$ is equivariant under frame changes, its polarized bilinear form is parallel for the associated connections; differentiating \eqref{eq:T} on any compact subball therefore introduces no gauge-curvature derivatives and yields $|T|\le C(t+t^3)$, $|\nabla T|\le C\bigl(t+(1+t^2)|\nabla\ps|\bigr)$ ($t=|\ps|$), and hence
+\[
+ |B|\le C,\qquad |\nabla B|\le C(1+|\nabla\ps|).
+\]
+Pick a closed subball $B_1\Subset B_0$ of positive volume on which a $2\times 2$ minor of $F_{S^+}^+$ is nowhere vanishing, and a cutoff $\chi\in C_c^\infty(B_0)$ equal to $1$ on $B_1$. Self-duality of $B$ and integration by parts give
+\begin{equation}\label{eq:ibp}
+ \int_{B_0}\frac{\chi^2|T|^2}{(1+v)^2}
+ =\int_{B_0}\langle\nabla\ps,d_\nabla^*(\chi^2 B)\rangle_\RR
+ \le C_\chi\norm{\nabla\ps}_2(1+\norm{\nabla\ps}_2),
+\end{equation}
+using only the global $L^2$ norm of $\nabla\ps$ with no pointwise upper bound on $\ps$.
+
+For $x\in B_1$ and a model real spinor $z$, let $T_x(z)$ be the right side of \eqref{eq:T} in a local frame and set
+\[
+ \Phi(x,z)=(|z|^2-6)^2+\big(|\mu(z)|^2-|z|^4/24\big)+\frac{|T_x(z)|^2}{(1+|z|^2)^2}\ge 0.
+\]
+As $|z|\to\infty$, $\Phi\to\infty$ uniformly on $B_1$, so $\Phi$ attains a global minimum $c_{B_1}$ on the model bundle over $B_1$. At a zero of $\Phi$, $|z|^2=6$, $\mu(z)$ is minimal (hence $\mu_D(z)=0$), and $T_x(z)=0$ means that for every $\xi\in\Lambda_x^+$ the tuple $\bigl(F_{S^+}^+(\xi),\mu_A(z)(\xi),\mu_B(z)(\xi),\mu_C(z)(\xi)\bigr)$ lies in the doublet stabilizer of $z$. Proposition~\ref{prop:stab} forces $\rank F_{S^+}^+\le 1$ at $x$, contradicting the choice of $B_1$. Thus $c_{B_1}>0$. Since $s_{g_U}^-=4$ on $B_1$, integrating $\Phi(x,\ps(x))$ over $B_1$ and combining \eqref{eq:excess} with \eqref{eq:ibp} gives
+\[
+ c_{B_1}\vol(B_1)\le 25\delta(g)+C_\chi\sqrt{2\delta(g)}\bigl(1+\sqrt{2\delta(g)}\bigr),
+\]
+bounding $\delta(g)$ strictly away from zero.
+\end{proof}
+
+\begin{cor}\label{cor:local}
+If every relatively compact ball of $(U,g_U)$ embeds isometrically with the given orientation into all sufficiently late members of a sequence of closed oriented metrics carrying ordinary solutions with $\delta\to 0$, then $\rank F_{S^+}^+=1$ everywhere on $U$, and every point of $U$ has a neighborhood admitting a parallel self-dual two-form of norm $\sqrt2$.
+\end{cor}
+
+\begin{proof}
+Proposition~\ref{prop:gap} forces $\rank F_{S^+}^+\le 1$. Because $g_U$ is Einstein with $s_{g_U}=-4$, the off-diagonal Ricci block vanishes and the self-dual block $W^++(s_{g_U}/12)I$ has trace $s_{g_U}/4=-1$ \cite[\S2.1]{CT}. Under the identification $\Lambda^+\cong\su(S^+)$, the full spin curvature is self-dual of rank exactly $1$, hence locally $a\otimes\omega$ for a unit adjoint section $a$ and nowhere-zero $\omega\in\Omega^+$. Projecting the Bianchi identity orthogonal to $a$ gives $(\nabla a)\wedge\omega=0$. Wedging with a nondegenerate self-dual two-form is an isomorphism $\Lambda^1\to\Lambda^3$, so $\nabla a=0$; transporting $a$ to $\Lambda^+$ yields the desired local parallel form.
+\end{proof}
+
+\subsection{The entire curve and proof of Theorem~\ref{thm:A}}
+
+\begin{lem}\label{lem:entire}
+A K\"ahler surface $(U,g,J)$ with $\Ric=-g$ admitting a holomorphic immersion $\CC\to U$ cannot carry a local parallel self-dual two-form of positive norm in the orientation opposite to the complex orientation.
+\end{lem}
+
+\begin{proof}
+Normalizing the proposed form to norm $\sqrt2$ yields a local parallel orthogonal complex structure $K$ opposite to $J$. Since the two $\su(2)$ ideals of $\mathfrak{so}(4)$ commute, $JK$ is a parallel symmetric involution whose eigenspaces are orthogonal $J$-invariant planes. Pair symmetry and the first Bianchi identity force curvature of a mixed pair to vanish and curvature of either plane to act trivially on the other; by $\Ric=-g$ both planes have constant sectional curvature $-1$. For any unit vector $X=X_1+X_2$ in this local product,
+\[
+ \sec(X,JX)=-|X_1|^4-|X_2|^4\le -1/2,
+\]
+independently of local choices. Pulling back $g$ along the holomorphic immersion $\CC\to U$ gives a metric $\lambda|dz|^2$ on a minimal surface ($\mathrm{II}(JX,JX)=-\mathrm{II}(X,X)$), whose Gauss curvature is at most $-1/2$; thus $\Delta\log\lambda\ge\lambda$. Comparing on $|z|<r$ with the Poincar\'e metric $\lambda_r=8r^2/(r^2-|z|^2)^2$ ($\Delta\log\lambda_r=\lambda_r$) by the maximum principle yields $\lambda(0)\le 8/r^2$ for all $r>0$, a contradiction.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:A}]
+Theorems~4.1 and~10.3 of Y provide the homotopy four-sphere $E$ with a clean endpoint of degree $\equiv\pm1\pmod 3$, so $\nu(E)\ne 0$ by \Dref{Theorem~4.1(1)}, and every metric on $E$ admits an ordinary solution at some $q\le\qst$ by \Dref{Corollary~4.2}. By \Yref{Proposition~11.1}, $E$ carries a sequence of metrics with $\int_E(s_g^-)^2\to 128\pi^2$ ($\delta\to 0$) agreeing on compact truncations exhausting $U=S\setminus D_{\mathrm{div}}$ with a fixed K\"ahler--Einstein metric of $\Ric=-g$.
+
+In \Yref{\S4.1, p.~9}, blowing up the intersection $ab\cap cd$ leaves the exceptional $\mathbb{CP}^1$ inside $U$ punctured at its two intersections with the proper transforms, giving a holomorphic immersion $\CC^\times\hookrightarrow U$; precomposing with $\exp\colon\CC\to\CC^\times$ gives an entire curve in $U$. On a connected exhaustion, the orientation of the embedded truncations stabilizes and must agree with the complex orientation of $U$, lest Corollary~\ref{cor:local} contradict Lemma~\ref{lem:entire}. Reversing the orientation of the same sequence of closed metrics therefore precludes ordinary solutions at $q\le\qst$ for all sufficiently late metrics. Any such late reversed metric is an empty clean endpoint, giving $\nu(-E)=0$.
+
+Finally, if $E+T=(-E)+T$ in $\Sph$, then the polynomials $\nu(E+kT)$ and $\nu((-E)+kT)$ agree for every integer $k\ge 1$, hence at $k=0$, contradicting $\nu(E)\ne 0=\nu(-E)$.
+\end{proof}

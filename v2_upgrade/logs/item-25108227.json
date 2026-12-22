@@ -1,0 +1,34 @@
+{
+ "url": "https://api.datacite.org/dois/10.5281/zenodo.25108227",
+ "utc": "2026-12-22T00:33:50.813361+00:00",
+ "status": 200,
+ "sha256": "3bded4b38bec42a1615d4529ff05c604b9c199bc5b8d3031ae4e4e86f29bbd0d",
+ "identifiers": [
+  {
+   "relationType": "IsReferencedBy",
+   "relatedIdentifier": "10.5281/zenodo.25113556",
+   "resourceTypeGeneral": "Preprint",
+   "relatedIdentifierType": "DOI"
+  },
+  {
+   "relationType": "IsReferencedBy",
+   "relatedIdentifier": "10.5281/zenodo.25128409",
+   "resourceTypeGeneral": "Preprint",
+   "relatedIdentifierType": "DOI"
+  },
+  {
+   "relationType": "IsVersionOf",
+   "relatedIdentifier": "10.5281/zenodo.25093715",
+   "relatedIdentifierType": "DOI"
+  }
+ ],
+ "title": [
+  {
+   "title": "Sharp Sectional–Scalar Curvature Deficits and Noncollapsed Rigidity in Dimension Four"
+  }
+ ],
+ "version": "v1.1r1",
+ "description": [
+  "For a closed oriented four-manifold, we consider the integral of the squared positive part of $R_g/24-K_{\\min,g}$, where $R_g$ is scalar curvature and $K_{\\min,g}$ is the least sectional curvature at each point. When $R_g\\leq0$, a sharp estimate for the Weyl tensor and the Chern–Gauss–Bonnet formula give a lower bound of $\\pi^2\\chi(X)/3$ and an exact formula for the excess over that bound. Equality is impossible on a simply connected manifold with strictly negative scalar curvature. For unit-volume metrics of constant scalar curvature $R_g=-r$, $r\\geq a>0$, on smooth homotopy four-spheres, we prove a positive gap above this lower bound that depends only on $a$ and the prescribed positive lower bound on the volume ratios of balls of radii at most one. In particular the gap is independent of the smooth structure. The proof uses the $L^2$-curvature flow, a topological obstruction to embedded asymptotically locally Euclidean spaces, and a localized comparison of Levi-Civita connections. Without the volume hypothesis the lower bound is sharp on the standard smooth four-sphere: for every fixed $0<a\\leq8\\sqrt6\\pi$, we construct unit-volume Yamabe metrics with constant scalar curvature $-r$, $r\\geq a$, whose deficits tend to $2\\pi^2/3$. The infimum is not attained. The construction uses fixed torus fillings of a finite-volume hyperbolic complement and a local volume-preserving perturbation to include the endpoint $a=8\\sqrt6\\pi$."
+ ]
+}

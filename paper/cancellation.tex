@@ -1,0 +1,107 @@
+\section{Additive characters, strong cancellation, and equal-Yamabe infinite rank}\label{sec:cancellation}
+
+Normalizing by $h(X)=|H_1(X;\ZZ)|^4$ turns the monopole degree into a genuine polynomial family across the entire spin rational homology monoid $\cR$. Differentiating the univariate polynomial $F(nX)$ at the origin extracts a canonical additive character $c\colon\cR\to\QQ^2$ without choosing a vector-space basis, upgrading stable separation to strong cancellation modulo arbitrary stabilizers in $\cR$ and independent mild summands. Combining $c$ with upper-triangular finite-group counts on spun Seifert homology three-spheres produces an explicit countably infinite-rank free submonoid of integral homology four-spheres all sharing the exact unattained Yamabe invariant $-\beta$.
+
+\subsection{The Newton-derivative character and strong cancellation}\label{sec:newton-char}
+
+Let $F=\bar\nu/h\colon\cR\to\QQ$ be the simultaneous normalized degree of Theorem~\ref{thm:D}, and write $\alpha=\nu(E)\ne 0$. For each $X\in\cR$, let $p_X\in\QQ[t]$ be the unique polynomial satisfying $p_X(n)=F(nX)$ for all $n\in\NN$, and define
+\begin{equation}\label{eq:char-def}
+ c\colon\cR\longrightarrow\QQ^2,\qquad
+ c(X)=\alpha^{-1}\big(p_X'(0),\,p_{-X}'(0)\big).
+\end{equation}
+Since $\deg p_X\le d=3L(X)$, differentiating the Newton forward-difference interpolation formula at $t=0$ expresses the first component explicitly as
+\begin{equation}\label{eq:newton-diff}
+ c_1(X)=\frac1\alpha\sum_{j=1}^d\frac{(-1)^{j-1}}{j}\,\Delta^j p_X(0),
+\end{equation}
+where $\Delta^j p_X(0)=\sum_{i=0}^j(-1)^{j-i}\binom{j}{i}F(iX)$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:E}(i)]
+For any $X,Y\in\cR$, let $Q(s,t)\in\QQ[s,t]$ be the bivariate polynomial with $Q(m,n)=F(mX+nY)$ for $m,n\in\NN$. Restricting to the diagonal gives $p_{X+Y}(t)=Q(t,t)$, so the chain rule yields
+\[
+ p_{X+Y}'(0)=\partial_s Q(0,0)+\partial_t Q(0,0)=p_X'(0)+p_Y'(0).
+\]
+Applying the same identity to $-(X+Y)=(-X)+(-Y)$ proves that $c\colon\cR\to\QQ^2$ is a monoid homomorphism satisfying $c(-X)=(c_2(X),c_1(X))$.
+
+If $R(X)<512\pi^2/3$, Theorem~\ref{thm:D}(ii) gives $F(nX)=nF(X)$, so $p_X'(0)=F(X)$ and $c(X)=\alpha^{-1}(F(X),F(-X))$. In particular, $c(E)=(1,0)$, $c(-E)=(0,1)$, and every generator $Z$ of $\cV$ (satisfying $R(Z)<128\pi^2$) has $F(Z)=F(-Z)=0$ and hence $c(Z)=(0,0)$. Since $c$ is a homomorphism, $c(\cV)=0$.
+
+Now suppose $T+A+mE+n(-E)=T+A'+m'E+n'(-E)$ in $\cR$, with $T\in\cR$ and $A,A'\in\cV$. Applying $c$ gives
+\[
+ c(T)+(m,n)=c(T)+(m',n'),
+\]
+forcing $(m,n)=(m',n')$. (On $\Sph$, the exact same derivation uses only Theorem~\ref{thm:B}; on sums of homotopy spheres and finite-$\pi_1$ positive-scalar-curvature manifolds, it uses only Theorem~\ref{thm:D}(i).)
+
+For unoriented comparisons, put $\delta_T=c_1(T)-c_2(T)$. An orientation-reversing diffeomorphism between $T+A+mE+n(-E)$ and $T+A'+m'E+n'(-E)$ equates $(c_1(T)+m,c_2(T)+n)$ with $(c_2(T)+n',c_1(T)+m')$, i.e.,
+\[
+ m'=n-\delta_T,\qquad n'=m+\delta_T.
+\]
+Hence $m'-n'+\delta_T=-(m-n+\delta_T)$. On either closed half-plane $m-n+\delta_T\ge 0$ or $m-n+\delta_T\le 0$, two distinct pairs $(m,n)\ne(m',n')$ cannot satisfy this reversal identity unless both lie on the boundary $m-n+\delta_T=0$, where $(m',n')=(m,n)$. Thus translation by $T$ is injective even on unoriented diffeomorphism types on each half-plane separately. Across the boundary, unoriented cancellation can fail: in $\Sph$, take $T=E$ ($\delta_T=1$), $X=2(-E)$, and $Y=E+(-E)$. Here $X$ and $Y$ are unorientedly distinct by $\{0,2\}\ne\{1,1\}$, whereas $T+X=E+2(-E)$ and $T+Y=2E+(-E)$ are orientation reverses of one another.
+\end{proof}
+
+\subsection{Exact unattained Yamabe values and strictness}\label{sec:exact-yamabe}
+
+We record the full curvature picture combining Theorems~\ref{thm:C} and~\ref{thm:D}.
+
+\begin{prop}[Exact unattained values and positive-length strictness]\label{prop:strict-all}
+Let $M\in\cR$ satisfy $Y(M)>-\beta$, and put $W=M\# mE\# l(-E)$ with $m,l\in\NN$ and $m+l>0$. Then:
+\begin{enumerate}[label=\textup{(\roman*)}]
+ \item Every smooth metric $g$ on $W$ satisfies $\int_W(s_g^-)^2\dd V_g>128\pi^2$, and every conformal class on $W$ has Yamabe constant strictly less than $-\beta$.
+ \item If $Y(M)\ge 0$, then $Y(M\# E)=Y(M\#(-E))=-\beta$ (unattained).
+\end{enumerate}
+For $M=B_{2k}$ or any finite-$\pi_1$ positive-scalar-curvature manifold, both statements follow from the finite branch Theorem~\ref{thm:D}(i) and Theorem~\ref{thm:C}(ii) alone.
+\end{prop}
+
+\begin{proof}
+Since $R(M)<128\pi^2$, we have $\bar\nu(M)=\bar\nu(-M)=0$, so Theorem~\ref{thm:D} gives
+\[
+ \big(\bar\nu(W),\bar\nu(-W)\big)=h(M)\alpha\,(m,l)\ne(0,0).
+\]
+Choosing the orientation with nonzero degree yields an ordinary solution at some $q\le\qst$ for every smooth metric on $W$, hence $\int_W(s_g^-)^2\ge 128\pi^2$. Equality for some metric would produce a negative K\"ahler--Einstein double cover of $W$ by Proposition~\ref{prop:attain}, contradicting Theorem~\ref{thm:C}(ii) (applied with $Z=mE\# l(-E)\in\Sph$). When $Y(M)\ge 0$ and $m+l=1$, Kobayashi's connected-sum inequality \cite{Kob} supplies the matching lower bound $Y(M\# E)\ge Y(E)=-\beta$.
+\end{proof}
+
+\subsection{Spun Seifert homology spheres and proof of Theorem~\ref{thm:E}(ii)}\label{sec:spun-infinite}
+
+To build a countable-rank free submonoid of $\cI$ at the single unattained Yamabe value $-\beta$, we pair $E$ with explicit spun Brieskorn homology spheres whose fundamental groups are detected in an upper-triangular pattern by $\PSL_2(\FF_r)$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:E}(ii)]
+\emph{Step 1: Seifert homology three-spheres and spinning.} For each prime $p\ge 7$, set $\delta_p\in\{1,-1\}$ with $\delta_p\equiv p\pmod 6$, and $b_p=(\delta_p-p)/6\in\ZZ$. Start with the product of a pair of pants and $S^1$, with consistently based boundary loops $x,y,z$ ($xyz=1$) and fiber $h$, and fill the three boundary tori along primitive slopes $(2,1)$, $(3,-1)$, and $(p,b_p)$ to obtain a closed oriented three-manifold $Q_p$. By van Kampen's theorem, $\Gamma_p=\pi_1(Q_p)$ is generated by $x,y,z,h$ with $h$ central and
+\begin{equation}\label{eq:seifert-rel}
+ xyz=1,\qquad x^2 h=1,\qquad y^3 h^{-1}=1,\qquad z^p h^{b_p}=1.
+\end{equation}
+The abelianization relation matrix
+\[
+ \begin{pmatrix}
+  2 & 0 & 0 & 1\\
+  0 & 3 & 0 & -1\\
+  0 & 0 & p & b_p\\
+  1 & 1 & 1 & 0
+ \end{pmatrix}
+\]
+has determinant $-(p+6b_p)=-\delta_p=\pm 1$, so $H_1(Q_p;\ZZ)=0$ and $Q_p$ is an integral homology three-sphere. Define the spun four-manifold and its exotic companion by
+\[
+ P_p=\partial\bigl((Q_p\setminus\operatorname{int}B^3)\times D^2\bigr),\qquad
+ W_p=P_p\# E.
+\]
+Since $Q_p\setminus\operatorname{int}B^3$ is an integral homology $3$-ball, Poincar\'e--Lefschetz duality for $(Q_p\setminus\operatorname{int}B^3)\times D^2$ shows $P_p\in\cI$ (spin since $H^2(P_p;\FF_2)=0$). Decomposing $\partial=\bigl((Q_p\setminus\operatorname{int}B^3)\times S^1\bigr)\cup(S^2\times D^2)$ kills only the $S^1$-factor in $\pi_1$, giving $\pi_1(P_p)\cong\Gamma_p$, while disk reflection reverses orientation.
+
+\emph{Step 2: Scalar collapse and exact Yamabe value.} Give $Q_p\setminus\operatorname{int}B^3$ a fixed smooth metric with a unit round $S^2$-product collar near the boundary, and cross with a circle of radius $\epsilon>0$. The scalar curvature equals that of $Q_p\setminus\operatorname{int}B^3$ while the volume scales by $2\pi\epsilon$, so $\int(s^-)^2=O(\epsilon)$. Cap the boundary with $S^2\times D^2$ carrying the product of the unit round $S^2$ and a rotationally symmetric disk metric $dr^2+f_\epsilon(r)^2d\theta^2$, where $f_\epsilon(r)=\epsilon f(r/\epsilon)$ for a smooth concave function $f$ equal to $r$ near $0$ and constant $1$ near the boundary (obtained by integrating a nonincreasing cutoff from $1$ to $0$, rescaled to have integral $1$). Because $f''\le 0$, the disk has nonnegative Gauss curvature and the product collars match smoothly, adding zero negative scalar curvature (compare \cite{Suciu} for the topology of spun $3$-manifolds). Letting $\epsilon\to 0$ gives $R(P_p)=0$, i.e.\ $Y(P_p)\ge 0$.
+
+By Proposition~\ref{prop:strict-all}(ii), $Y(W_p)=-\beta$ with no attaining conformal class. Replacing $E$ topologically by $S^4$ via topological sphere recognition \Dref{\S4.1} shows $W_p$ is homeomorphic to $P_p$, while $Y(W_p)=-\beta<0\le Y(P_p)$ proves $W_p$ is an exotic smoothing of $P_p$.
+
+\emph{Step 3: Upper-triangular $\PSL_2(\FF_r)$ detection.} For each prime $r\ge 7$, set $J_r=\PSL_2(\FF_r)$ and define
+\[
+ N_r(X)=|\Hom(\pi_1 X,J_r)|\in\ZZ_{>0}
+\]
+(without dividing by conjugacy). By van Kampen, $\pi_1(X\# Y)=\pi_1(X)*\pi_1(Y)$, so $N_r(X\# Y)=N_r(X)N_r(Y)$ is strictly multiplicative under connected sum. We claim:
+\begin{itemize}
+ \item $N_p(P_p)>1$: in $\mathrm{SL}_2(\FF_p)$, the matrices $S=\begin{psmallmatrix}0&-1\\1&0\end{psmallmatrix}$ and $T=\begin{psmallmatrix}1&1\\0&1\end{psmallmatrix}$ satisfy $S^2=(ST)^3=-I$, $S(ST)T^{-1}=-I$, and $T^p=I$. Projecting to $J_p$ and sending $(x,y,z,h)\mapsto(S,ST,T^{-1},1)$ defines a nontrivial homomorphism $\Gamma_p\to J_p$.
+ \item $N_r(P_p)=1$ whenever $p>r$: the order $|J_r|=r(r^2-1)/2$ is divisible by no prime larger than $r$. In any homomorphism $\rho\colon\Gamma_p\to J_r$, $\rho(z)^p=\rho(h)^{-b_p}$ is central; because $\gcd(p,|J_r|)=1$, $\rho(z)$ itself is central. Then $\rho(x)\rho(y)=\rho(z)^{-1}$ is central, so $\rho(x)$ and $\rho(y)$ commute and $\operatorname{im}\rho$ is abelian. Since $\Gamma_p$ is perfect ($H_1(Q_p;\ZZ)=0$), $\rho$ is trivial.
+\end{itemize}
+
+\emph{Step 4: Stable freeness and fixed-$H_1$ variant.} Suppose two nonnegative combinations of $E,-E,W_7,W_{11},\dots$ become oriented-diffeomorphic after adding a common stabilizer $T\in\cR$:
+\[
+ T+aE+b(-E)+\sum_p m_p W_p = T+a'E+b'(-E)+\sum_p m_p' W_p.
+\]
+Note that $N_r(E)=N_r(-E)=1$ and $N_r(W_p)=N_r(P_p)$. For each prime $r\ge 7$, apply $N_r$ and cancel the positive integer $N_r(T)$. If $m_p\ne m_p'$ for some $p$, let $r$ be the smallest such prime: all $p<r$ have equal multiplicities and cancel, all $p>r$ satisfy $N_r(W_p)=1$, leaving $N_r(P_r)^{m_r}=N_r(P_r)^{m_r'}$ with $N_r(P_r)>1$, a contradiction. Thus $m_p=m_p'$ for all $p$. Absorbing $\sum m_p W_p$ into $T$ and applying the additive character $c$ of Theorem~\ref{thm:E}(i) then yields $(a,b)=(a',b')$.
+
+Finally, replacing each $W_p$ by $B_2\# W_p$ produces generators with fixed $H_1=\ZZ/2$, homeomorphic to $B_2\# P_p$, all sharing the exact unattained Yamabe value $-\beta$ by Proposition~\ref{prop:strict-all}(ii) (as $Y(B_2\# P_p)\ge 0$ by Kobayashi's inequality). In any stabilized equality among sums of $B_2\# W_p$, the mod-$2$ first Betti number $\dim_{\FF_2}H_1(-;\FF_2)$ recovers the total multiplicity $\sum m_p$, allowing cancellation of the common power $N_r(B_2)^{\sum m_p}$ before running the same triangular detection.
+\end{proof}

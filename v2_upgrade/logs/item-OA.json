@@ -1,0 +1,12 @@
+{
+ "url": "https://api.openaire.eu/graph/v3/research-products?mainTitle=homotopy%20four-spheres&page=1&pageSize=45",
+ "utc": "2026-12-21T23:59:26.876964+00:00",
+ "sha256": "2c322e5579f4fa72c330c7d0f7035c6f42eb795401892790b632461158d81de0",
+ "status": 200,
+ "text": [
+  "Coprime lens-space covers and smooth homotopy four-spheres",
+  null,
+  "[{'scheme': 'doi', 'value': '10.5281/zenodo.24762786'}, {'scheme': 'oai', 'value': 'oai:zenodo.org:24762786'}]",
+  "[{'id': None, 'fullName': 'Henriksson, Adam', 'name': None, 'surname': None, 'rank': 0, 'pid': None}]"
+ ]
+}

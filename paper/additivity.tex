@@ -1,279 +1,178 @@
-\section{A resonant circle bound and low-energy additivity}\label{sec:add}
+\section{Resonant circle bound and low-energy additivity}\label{sec:additivity}
 
-The polynomial theorem of D guarantees a finite degree for a fixed tuple. To control that degree we go back to its construction. We first isolate a pointwise inequality and choose the individual punctured problems. We then explain which parts of the finite-diagram argument are unchanged, and prove the two changes needed for the word formula.
+Polynomiality in D provides a finite-degree bound for a fixed tuple, whereas establishing linear independence of $E$ and $-E$ (and ruling out $E\#(-E)\cong S^4$) requires additivity on words of arbitrary length. The mechanism is a sixfold sharpening of the pointwise moment lower bound on spinors fixed by a circle in any doublet--triplet pair $G_{iD}=G_i\times G_D$ ($i\in\{A,B,C\}$): below energy $256\pi^2$, continuous $G_{iD}$-stabilizers vanish automatically on negative-charge trees before any perturbation, allowing us to shrink the decoration targets and eliminate every multi-factor decomposition except a single witness of charge $\qst$.
 
-\subsection{Circles in a pair of gauge factors}
+\subsection{Sharp moment estimate on doublet--triplet circles}
 
-Write $K_i=G_i\times G_D\subset G$ for $i=A,B,C$, with identity entries elsewhere. The condition on a closed subgroup $H_0\subset G$ that we will encode in the decorations is
+Write $G_{iD}=G_i\times G_D\subset G$ for $i\in\{A,B,C\}$, with identity in the other two factors. The stabilizer condition encoded in our refined decorations for a closed subgroup $H_0\subset G$ is
 \begin{equation}\label{eq:Acond}
-               \abs{H_0\cap K_i}<\infty\qquad(i=A,B,C).
-               \tag{A}
+ \abs{H_0\cap G_{iD}}<\infty\qquad(i\in\{A,B,C\}).
+ \tag{A}
 \end{equation}
-The intersections here cannot be replaced by projections. For example a diagonal circle in $G_A\times G_B$ meets each $K_i$ trivially while its projection to $K_A$ is a circle.
+Condition~\eqref{eq:Acond} is strictly weaker than finiteness of projections: a diagonal circle in $G_A\times G_B$ meets each $G_{iD}$ trivially while projecting onto a circle in $G_{AD}$.
 
-\begin{prop}[Sharp circle bound]\label{prop:pair}
-If a circle in any $K_i$ fixes the real spinor $\ps$, then
+\begin{prop}[Resonant circle bound]\label{prop:pair}
+If a circle in some $G_{iD}$ ($i\in\{A,B,C\}$) fixes the real spinor $\ps$, then
 \[
-                        |\mu(\ps)|^2\ge\tfrac14|\ps|^4 .
+ |\mu(\ps)|^2\ge\tfrac14|\ps|^4,
 \]
-The constant is optimal.
+and the constant $1/4$ is optimal.
 \end{prop}
 
 \begin{proof}
-Suppose $|\ps|=1$. By conjugation the weights on the chosen doublet and on the triplet are respectively $\pm a$ and $2d,0,-2d$, with $a,d$ not both zero. The other factors have weight zero.
-\begin{enumerate}[label=\textup{(\arabic*)}]
-\item If $d=0$ there is no fixed vector of length one.
-\item If $a=0$ the triplet support is the zero-weight axis. Thus $p=1$ and \eqref{eq:pure} gives $8|\mu|^2\ge3$.
-\item Otherwise a zero weight requires $|a|=2|d|$. After changes of signs, the joint support on $U_i\otimes D_0$ lies in the span of the two product eigenvectors with eigenvalue pairs $(1,-2),(-1,2)$ for normalized Hermitian generators. The triplet density has rank at most two, so $p\ge1/2$. The product of these two generators acts by $-2$ on both vectors. They are unit linear combinations in the respective Pauli and $Z_{ab}$ bases with the conventions of Section~\ref{sec:stab}. Cauchy--Schwarz on the coefficient array of mixed expectations gives $d_i\ge4$. Hence
+Assume $|\ps|=1$. After conjugation in $G_{iD}$, the circle weights on $U_i$ and $D_0$ are $\pm a$ and $2d,0,-2d$ with $(a,d)\ne(0,0)$, and zero on the other factors. If $d=0$, no nonzero vector has weight zero; if $a=0$, the spinor is supported on the zero-weight triplet axis, forcing $p=1$ and $8|\mu|^2\ge 3$ by \eqref{eq:pure}. Otherwise zero weight occurs only at resonance $|a|=2|d|$. Up to sign, the support on $U_i\otimes D_0$ lies in the span of the two eigenvectors with eigenvalue pairs $(1,-2)$ and $(-1,2)$ for normalized Hermitian generators $u_i,u_D$. Hence $\rank\rho_D\le 2$, giving $p\ge 1/2$, while $u_i\otimes u_D$ acts as $-2$ on the entire support. In the orthonormal Pauli and $Z_{ab}$ bases of Section~\ref{sec:chirality}, Cauchy--Schwarz yields $d_i\ge 4$, so \eqref{eq:pure} gives
 \[
-                    8|\mu|^2\ge 4(1/2)-1+4/4=2.
+ 8|\mu|^2\ge 4(1/2)-1+4/4=2.
 \]
-\end{enumerate}
-The estimate on $d_i$ is essential. The rank estimate on the triplet alone yields only $8|\mu|^2\ge1$. Homogeneity proves the assertion for arbitrary length.
+Note that $d_i\ge 4$ is indispensable: $p\ge 1/2$ alone yields only $8|\mu|^2\ge 1$. Homogeneity extends the inequality to all $\ps$.
 
-For sharpness take $i=C$, put $\phi=(|000\rangle+|111\rangle)/\sqrt2$ on $0,A,B$, and let $u=(1,i,0)^t/\sqrt2$ on the triplet. Then $Z_{12}u=-2u$. Define
+For optimality at $i=C$, set $\phi=(|000\rangle+|111\rangle)/\sqrt2$ on $U_0\otimes U_A\otimes U_B$ and $u=(1,i,0)^t/\sqrt2$ on $D_0$ (so $Z_{12}u=-2u$). The unit real spinor
 \[
- \Psi=\frac{\phi\otimes|0\rangle\otimes u+
-             j^{\otimes3}\phi\otimes|1\rangle\otimes\bar u}{\sqrt2}.
+ \Psi=\frac{\phi\otimes|0\rangle\otimes u+j^{\otimes 3}\phi\otimes|1\rangle\otimes\bar u}{\sqrt2}
 \]
-The tensor is real, of norm one, and is killed by $2\sigma_3^{(C)}+Z_{12}$. The two triplet vectors are orthogonal, so $p=1/2$. For the spin and the first two gauge doublets the expectations against a single Pauli matrix in either three-qubit vector vanish, and cross terms vanish by the $C$ factor. For $C$ the off-diagonal terms vanish by orthogonality of $\phi$ and $j^{\otimes3}\phi$. Among the diagonal tests only $\sigma_3^{(C)}Z_{12}$ contributes. Thus $(d_0,d_A,d_B,d_C)=(0,0,0,4)$, giving equality in \eqref{eq:pure}.
+is annihilated by $2\sigma_3^{(C)}+Z_{12}$ and satisfies $p=1/2$ and $(d_0,d_A,d_B,d_C)=(0,0,0,4)$, attaining $|\mu|^2=1/4$.
 \end{proof}
 
-\subsection{Single problems with controlled charge}
+\subsection{Controlled single problems and refined decoration targets}
 
-Set $s(q)=\sum_i q_i$ and $n(q)=\sum_i\max(0,-q_i)$. We use $s(q)$ only with a charge argument to distinguish it from a scalar curvature function. A \emph{single problem} is one fixed twice-punctured manifold in D, with a distinguished incoming and outgoing end. A path or a stretch is a separate problem.
+For a charge $q=(q_A,q_B,q_C,q_D)\in\ZZ^4$, set $\csum(q)=\sum_i q_i$ and $n(q)=\sum_i\max(0,-q_i)$. A \emph{single problem} is a fixed twice-punctured manifold in D with distinguished incoming and outgoing ends.
 
-\begin{lem}\label{lem:energy}
-For each $P\in\cD$ one can choose a single problem such that every original solution tree has $n(q)\le L(P)$. If $\cR(P)<256\pi^2$, the same choice can ensure \eqref{eq:Acond} for every tree with $n(q)>0$, regardless of the weights of its final marks.
+\begin{lem}[Controlled energy singles]\label{lem:energy}
+For each $P\in\cD$, there is a single problem whose solution trees all satisfy $n(q)\le L(P)$. If $R(P)<256\pi^2$, the same single problem ensures \eqref{eq:Acond} for every tree with $n(q)>0$, regardless of final mark weights.
 \end{lem}
 
 \begin{proof}
-The infimum of $\int(\Sc_g^-)^2$ over closed metrics is $\cR(P)$. In dimension four the Yamabe quotient of $u^2g$ is
-\[
-      \frac{\int(6|du|^2+\Sc_g u^2)}{(\int u^4)^{1/2}}
-                 \ge-\norm{\Sc_g^-}_2 .
-\]
-Taking a unit-volume Yamabe metric in each of a sequence of classes with constants tending to the supremum gives the reverse bound, also when the supremum is zero \cite{LP}.
+In dimension four, H\"older's inequality bounds the Yamabe quotient of $u^2g$ below by $-\norm{s_g^-}_2$, and unit-volume Yamabe metrics \cite{LP} achieve the matching infimum $\inf_g\int_P(s_g^-)^2=R(P)$. Pick a metric with $\int_P(s_g^-)^2<(L(P)+1)128\pi^2/3$, and also $<256\pi^2$ when $R(P)<256\pi^2$. Flatten two small normal coordinate balls on annuli of radii $\delta,2\delta$ as in \Dref{Proposition~5.1, p.~13}; since the volume of the transition annuli vanishes with $\delta$ while derivatives stay $O(1)$, both strict energy bounds persist.
 
-Choose a metric with the integral strictly below $(L(P)+1)128\pi^2/3$ and also below $256\pi^2$ in the second assertion. In two normal coordinate balls flatten the metric, interpolating on annuli of radii $\delta,2\delta$ as in \Dref{Proposition~5.1, p.~13}. The change of coefficients is $O(\delta^2)$, with first and second derivatives $O(\delta)$ and $O(1)$. The affected volume tends to zero. Thus both strict estimates that apply survive this operation.
-
-On the completion take no Dirac modification and choose $0\le f\le1$ equal to one off the flat balls and zero near their centers. Use the equations
-\begin{equation}\label{eq:cutoff}
-                       D_A\ps=0,\qquad F_A^+=f\mu(\ps).
-\end{equation}
-Make a conformal change to exact cylinders on a neighborhood of the zero set of $f$. Under $g\mapsto\Omega^2g$ use $\ps\mapsto\Omega^{-3/2}\ps$ and $f\mapsto\Omega f$ as in \Dref{\S5.1}. This gives the required positive scalar curvature near the zero set on the punctured problem. The estimates below use $f\le1$ on the \emph{completion}. Conformal correspondence and removal at the punctures identify the solutions and their gauge automorphisms, with charge computed on the completion. Cleanness is unnecessary for this test.
-
-Suppose $|\mu(\ps)|^2\ge b|\ps|^4$ along a solution, $b>0$. Let $a=\Sc_g^-$, $v=|\ps|^2$. Sum \eqref{eq:CW} just over negative coordinates. The integrated twisted Dirac formula for \eqref{eq:cutoff} gives
+On the closed completion take unmodified $D_A\ps=0$ and $F_A^+=f\mu(\ps)$, where $0\le f\le 1$ equals $1$ off the flat balls and vanishes near their centers. Passing conformally to exact round cylinders near $\{f=0\}$ via $g\mapsto\Omega^2g$, $\ps\mapsto\Omega^{-3/2}\ps$, $f\mapsto\Omega f$ \Dref{\S5.1} gives positive scalar curvature near $\{f=0\}$ while identifying solutions, gauge automorphisms, and completed charges. Along any solution satisfying $|\mu(\ps)|^2\ge b|\ps|^4$ ($b>0$), summing Chern--Weil over negative coordinates and applying the integrated Dirac formula on the completion yields
 \begin{equation}\label{eq:fundamental}
 \begin{aligned}
- 4\pi^2 n(q)&\le\norm{F_A^+}_2^2
-       =\int f^2|\mu|^2\le\int f|\mu|^2\\
- &=-\tfrac18\int\Sc_g v-\tfrac12\norm{\nabla_A\ps}_2^2-\int f|\mu|^2\\
- &\le\int_{\{f=1\}}(av/8-bv^2)
- \le\frac{1}{256b}\int a^2 .
+ 4\pi^2 n(q)\le\norm{F_A^+}_2^2
+ &=\int f^2|\mu|^2\le\int f|\mu|^2\\
+ &=-\tfrac18\int s_g v-\tfrac12\norm{\nabla_A\ps}_2^2-\int f|\mu|^2\\
+ &\le\int_{\{f=1\}}\!\bigl(\tfrac18 s_g^- v-b v^2\bigr)\le\frac1{256b}\int_P(s_g^-)^2,
 \end{aligned}
 \end{equation}
-Here the scalar term is zero wherever $f\ne1$, and the last difference in the integrand is $b(v-a/(16b))^2$. With $b=1/24$ the estimate gives $n(q)\le L(P)$ by integrality.
+since $s_g=0$ wherever $f\ne 1$. Taking $b=1/24$ gives $n(q)\le L(P)$ by integrality. If $R(P)<256\pi^2$, $n(q)>0$, and \eqref{eq:Acond} failed on an unbroken main piece, a circle in $H_0\cap G_{iD}$ would conjugate by parallel transport into every fiber and fix $\ps$ everywhere; Proposition~\ref{prop:pair} ($b=1/4$) then forces $4\pi^2\le\norm{F_A^+}_2^2\le\frac1{64}\int(s_g^-)^2<4\pi^2$, a contradiction.
 
-Now let $n(q)>0$ on an unbroken main piece. Its incoming-frame stabilizer consists of parallel automorphisms preserving the spinor. If \eqref{eq:Acond} fails, a positive-dimensional compact Lie subgroup in a $K_i$ contains a circle. Parallel transport conjugates that circle factor by factor to every fiber, where it fixes the spinor. Proposition~\ref{prop:pair} applies everywhere, including the zero set of the spinor. In the second energy range \eqref{eq:fundamental} now gives
-\[
-            4\pi^2\le\norm{F_A^+}_2^2\le\frac1{64}\int a^2<4\pi^2 .
-\]
-This proves \eqref{eq:Acond} on the main piece. Marking points did not change the equation.
-
-For completeness, the compactification in \Dref{\S5.4} includes all matching trees, whether or not smoothable. There is one main vertex for a single problem. The cylinder and insertion vertices have nonnegative charges in each factor. Thus if $q_0$ is the main charge, $q_0\le q$, so $n(q)\le n(q_0)$. Charge excludes final weights. Detaching a subtree and restoring a weighted mark can only decrease the remaining charge componentwise. A negative coordinate therefore persists down to the marked main vertex. Along the distinguished through chain a stabilizer propagates by conjugation through the matches and parallel transports, as in \Dref{Lemma~9.1}. Cylinder translations cannot give additional continuous stabilizers, by finite nonzero energy or the stability marks on a ghost. Each $K_i$ is normal in $G$. Its intersection with the tree stabilizer injects up to conjugation into the corresponding intersection on the main piece. This proves both assertions on the full tree space.
+On the compactification \Dref{\S5.4}, a single problem has one main vertex, while cylinder and insertion vertices carry nonnegative charges; detaching subtrees only decreases the main charge componentwise, so $n(q)\le n(q_0)$ and $n(q)>0$ persists down to the marked main vertex. Stabilizers propagate along the distinguished through chain by conjugation \Dref{Lemma~9.1}, and normality of $G_{iD}\triangleleft G$ injects $H_0\cap G_{iD}$ up to conjugation into the main-piece stabilizer.
 \end{proof}
 
-\subsection{Where the finite-diagram construction is used}\label{sec:diagram}
-
-We recall the part of D needed to pass from the lemma to scalar evaluations. All decorations are taken with finite bounds on polynomial degrees and finite representation lists. They may be enlarged inside a finite diagram. All current cohomology here has real coefficients.
-
-\paragraph{Original targets.}
-A transport $p$ is a tuple of four quaternionic polynomials in a real variable $t$, each nonzero as a polynomial. A tag $\tau$ is a polynomial with values in a sum of real tensor products of the quaternion modules for the factors. Input and output frames act by
-\[
-      (p,\tau)\cdot(g,h)=(g^{-1}ph,g^{-1}\tau).
-\]
-The product with the next decoration is
+We now pass to D's finite-diagram decoration calculus \Dref{\S\S10--12}. A decoration $(p,\tau)$ consists of a four-tuple $p$ of nonzero quaternionic polynomials (transport) and a polynomial tag $\tau$ valued in a finite sum of real tensor products of quaternion modules, with frame action $(p,\tau)\cdot(g,h)=(g^{-1}ph,g^{-1}\tau)$ and composition
 \begin{equation}\label{eq:prod}
-               (p,\tau)(p',\tau')=(pp',\tau\oplus p\tau').
+ (p,\tau)(p',\tau')=(pp',\,\tau\oplus p\tau'),
 \end{equation}
-The tensor extension of quaternion multiplication is used on the second tag. Keep different positions in disjoint summands. For generic $t$, the quaternion entries are positive scalars times unit quaternions. The scalar factors rescale separate tensor summands by nonzero numbers. Thus a transported stabilizer is conjugate to the original one, and the stabilizer of a direct sum is the intersection.
+placing distinct positions in disjoint summands. Let $O_q$ be the original open target of \Dref{\S10.1}: at generic $t$, the stabilizer of $\tau(t)$ has finite projection to $G_i$ whenever $q_i<0$, and finite intersection with $G_D$ whenever $\csum(q)+\csum(w)<0$ (for final mark weight $w$).
 
-Denote by $O_q$ the original open target of \Dref{\S10.1}, suppressing the list and any final marks of total weight $w$. The stabilizer of $\tau(t)$ at generic $t$ has finite projection to $G_i$ whenever $q_i<0$. Its intersection with $G_D$ is finite if $s(q)+s(w)<0$. The former condition is automatic for geometric stabilizers. A noncentral parallel automorphism in a nonzero-charge factor would split its doublet into line bundles with torsion first Chern classes, forcing zero second Chern number. The latter condition is arranged in D by equivariant perturbations.
+For a decoration target $T$, the test space and current complex of \Dref{\S10.2} are $\mathcal T(T)=(\Omega(T)\otimes W_{\mathrm{out}})_{\mathrm{out\text{-}basic}}$ and $\cC(T)=\Hom_{G_{\mathrm{in}},\iota_{\mathrm{in}}}(\mathcal T(T),W_{\mathrm{in}})$, where $W_{\mathrm{in}},W_{\mathrm{out}}$ are Weil algebras; smooth tests have unrestricted support, so currents have compact support in each test degree, and composition $(K_1K_2)(\alpha)=K_1\bigl((1\otimes K_2)m^*\alpha\bigr)$ satisfies associativity and the graded Leibniz rule on any target closed under the composition map $m$.
 
-\paragraph{Order of the choices.}
-Use the single problems of Lemma~\ref{lem:energy} for the energy calculations. When $\cR<256\pi^2$ these singles, including their marked problems, already satisfy the second condition. Indeed negative augmented sum implies a negative coordinate, and $G_D\subset K_i$. In D's induction one takes cylinders and the requisite marked face factors first, the singles before comparison paths and stretches. No stabilizer correction is needed on these chosen low-energy singles. The later relative perturbations are fixed on prescribed faces. Auxiliary parameters for integration are still used.
+In a finite diagram, choose cylinders and marked face factors first, then the energy singles of Lemma~\ref{lem:energy} before comparison paths and stretches. When $R(P)<256\pi^2$, these singles already satisfy the $G_D$-condition (since $G_D\subset G_{iD}$), so no fixed-locus perturbation is needed on them. Keep separate copies $P^{\mathrm{low}}$, $P^{\mathrm{unit}}$, and $P^{\mathrm{clean}}$ whenever energy, zero-charge unit, or clean-count data differ, joined by ordinary paths in original targets.
 
-Use different copies $P^{\mathrm{low}},P^{\mathrm{unit}},P^{\mathrm{clean}}$ whenever the energy calculation, the zero coefficient computation of \Dref{Lemma~12.1} for a homotopy sphere, and a prescribed clean count call for different data. Use a separate cyclic test when necessary. Join copies by ordinary paths in D. On comparison problems, impose exactly the original conditions. This is the separation of choices used in \Dref{\S12.4}.
-
-\begin{lem}[Refinement of the decoration target]\label{lem:tag}
-For the selected low-energy singles and their marked factors, at charges with $n(q)>0$ the decorations can be chosen in the smaller open subset
-\[
-                  O'_{q,(\mathrm A)}\ \xhookrightarrow{\ \iota_q\ }\ O_q
-\]
-where the generic stabilizer of the tag satisfies \eqref{eq:Acond}. Put $O'_q=O'_{q,(\mathrm A)}$ in this case and $O'_q=O_q$ otherwise.
+\begin{lem}[Refined decoration target and cycle lift]\label{lem:taglift}
+For each selected single problem with $R(P)<256\pi^2$ and its marked face factors, let $O'_q\xhookrightarrow{\iota_q} O_q$ be the open subset $O'_{q,(\mathrm A)}$ where the generic tag stabilizer satisfies \eqref{eq:Acond} when $n(q)>0$, and $O'_q=O_q$ otherwise. Then:
+\begin{enumerate}[label=\textup{(\roman*)}]
+ \item all decorations on these singles can be chosen in $O'_q$, compatible across faces;
+ \item with the common cylinder current $\mathcal B$ and transport series $U$ ($dU=\mathcal B U$, supported on nonnegative charges) of \Dref{Propositions~10.2, 11.3}, the conjugated current $\cK_{P,q}=(U^{-1}\Phi_P U)_q$ vanishes for $n(q)>L(P)$ and lifts to a closed current $\cK'_{P,q}$ on $O'_q$ whose class $C'_{P,q}=[\cK'_{P,q}]\in H^{-I(q)}(\cC(O'_q))$ ($I(q)=-4(q_A+q_B+q_C)-24q_D$) satisfies $(\iota_q)_*C'_{P,q}=C_{P,q}$.
+\end{enumerate}
 \end{lem}
 
 \begin{proof}
-For each $i$ the additional condition is injectivity of
-$\mathfrak k_i\to V_{\rm tag}$, $X\mapsto X\tau(t)$, where $\mathfrak k_i$ has dimension six. A nonzero maximal minor at one value of $t$ is a nonzero polynomial in $t$, and persists at that value for nearby tags. The simultaneous condition for the three factors is open and holds away from finitely many exceptional values of $t$.
+For each $i$, \eqref{eq:Acond} is injectivity of $\mathfrak g_{iD}\to V_{\mathrm{tag}}$, $X\mapsto X\tau(t)$, an open condition given by nonvanishing of a $6\times 6$ minor at some $t$. On a through face or point-bubbling face, the main vertex retains a negative coordinate whenever $n(q)>0$, so \eqref{eq:prod} and normality of $G_{iD}$ ensure boundary compatibility. At an interior orbit with geometric stabilizer $H_0$, matrix coefficients of standard tensor modules averaged over $H_0$ yield a constant tag with exact stabilizer $H_0$ \Dref{Lemma~10.1}; extending from the boundary by openness and localized group-averaged summands as in \Dref{Lemmas~8.1, 10.1} proves (i).
 
-On a through face the main factor still has a negative coordinate if the whole tree does. Its tag suffices by \eqref{eq:prod} and normality. A point-bubbling face receives the tag of the marked parent alone, to which the charge observation in Lemma~\ref{lem:energy} applies. These prescriptions agree at corners by associativity. They extend to comparison endpoints by disjoint placement and zero padding.
-
-At an interior orbit with geometric stabilizer $H_0$ use a constant tag with stabilizer exactly $H_0$, as in \Dref{Lemma~10.1}. To recall why this is possible, polynomial matrix coefficients of the standard modules separate points of $G$. Approximate continuous functions on $G/H_0$ by such polynomials lifted to $G$ and averaged on the right over $H_0$. The resulting coefficients use $H_0$-fixed vectors in tensor modules and separate the identity coset from any other prescribed coset. Their common vector stabilizer is exactly $H_0$. Noetherianity of the polynomial stabilizer equations reduces the list to a finite one.
-
-Extend boundary prescriptions as in \Dref{Lemmas~8.1 and 10.1}. Openness suffices on a neighborhood of the faces. On the remaining compact set, a localized orbit extension averaged over the group approximates the chosen vector, so the strict minor conditions persist. Place finitely many such local choices with cutoffs in separate summands, supported away from the prescribed boundary. At each point one valid summand suffices. Shrinking the integration germs as in \Dref{\S8.1} preserves the conditions on the reductions. This argument imposes no pointwise estimate on arbitrary solutions of perturbed equations outside those germs.
+For (ii), every term in $(U^{-1}\Phi_P U)_q$ evaluates $\Phi_P$ at a charge $q'\le q$, so $n(q)\le n(q')$. Thus $\cK_{P,q}=0$ for $n(q)>L(P)$. When $n(q)>0$, every contributing $q'$ has $n(q')>0$, left transport conjugates the generic tag stabilizer, and right transport adds no tag; hence the same formula defines a current $\cK'_{P,q}$ on $O'_q$ with $(\iota_q)_*\cK'_{P,q}=\cK_{P,q}$. Pushforward by the open inclusion $\iota_q$ is injective on compactly supported currents: in each test degree, multiplying a test on $O'_q$ by an output-invariant bump function equal to $1$ near the support of the current detects any nonzero pairing \Dref{p.~53}. Thus $(\iota_q)_*d\cK'_{P,q}=d\cK_{P,q}=0$ implies $d\cK'_{P,q}=0$.
 \end{proof}
 
-\subsection{Lifting individual cycles}
-
-For a decoration space $T$ the test space and current complex of \Dref{\S10.2} are
+Crucially, comparison with another copy $P^\circ$ takes place in the \emph{original} common target:
 \[
- \mathcal T(T)=(\Omega(T)\otimes W_{\rm out})_{\rm out\text{-}basic},
- \qquad
- \cC(T)=\operatorname{Hom}_{G_{\rm in},\iota_{\rm in}}
-                     (\mathcal T(T),W_{\rm in}).
+ C'_{P^{\mathrm{low}},q}\xmapsto{\ (\iota_q)_*\ } C_{P^{\mathrm{low}},q}=C_{P^\circ,q},
 \]
-Here the $W$'s are Weil algebras. The maps are continuous graded maps respecting the input action and graded contractions. Smooth tests are unrestricted in support. Currents consequently have compact support in each test degree. A smooth equivariant map pushes currents forward by pullback of tests. For composition $m$ the product is
-\[
-               (K_1K_2)(\alpha)=K_1\big((1\otimes K_2)m^*\alpha\big)
-\]
-with the graded sign convention. The pullback is basic for the matched frames. The contraction identity for $K_2$ preserves this basicness when the second input is replaced by the intermediate Weil algebra. This gives associativity and the graded Leibniz rule also for a composition into a smaller open, provided its image lies there on the full domain.
+requiring no path invariance inside $O'_q$.
 
-Write $\mathcal B,\Phi_P$ for the cylinder and single current series of \Dref{Proposition~10.2}. Their differential identities are
-\[
-                 d\mathcal B=\mathcal B^2,\qquad
-                 d\Phi_P=\mathcal B\Phi_P-\Phi_P\mathcal B.
-\]
-By \Dref{Proposition~11.3} the finite diagram has a common transport series $U$, with constant term one and $dU=\mathcal B U$. Both $U$ and $U^{-1}$ are supported on componentwise nonnegative charges. Put
-\begin{equation}\label{eq:C}
-  K_{P,q}=(U^{-1}\Phi_P U)_q,\qquad
-  C_{P,q}=[K_{P,q}]\in H^{-I(q)}(\cC(O_q)),
- \quad I(q)=-4(q_A+q_B+q_C)-24q_D .
-\end{equation}
-Conjugation makes the differential zero. The original classes agree along paths and multiply under stretches. All statements are made at finite charge ranges sufficient for the specified comparisons. The value on a twice-punctured manifold is $v_P=8\ev(C_{P,\qst})$ by D, \S12. The factor eight corrects for the ineffective center. In particular $I(\qst)=12=\dim G$.
+\subsection{Two-witness deletion and proof of Theorem~\ref{thm:B}}
 
-\begin{lem}\label{lem:lift}
-For the energy singles, $C_{P,q}$ is supported on $n(q)\le L(P)$. For each selected low-energy single there is a class $C'_{P,q}$ in the current cohomology of $O'_q$ mapping to $C_{P,q}$.
-\end{lem}
-
-\begin{proof}
-The lower charge restrictions survive stabilization in germs of the original compact solution sets. In particular no integration germ is required at an empty compactification. Each term of \eqref{eq:C} has main coefficient at $q'\le q$, so $n(q)\le n(q')$. This proves the support assertion. When $n(q)>0$ the same inequality forces $n(q')>0$. Any left transport conjugates the generic tag stabilizer, and a right transport adds no tag. By Lemma~\ref{lem:tag} the same formula thus defines a current $K'_{P,q}$ on $O'_q$ with $(\iota_q)_*K'_{P,q}=K_{P,q}$.
-
-Pushforward by this open inclusion is injective on currents. In each test degree multiply a test on the smaller open by an output-invariant cutoff supported there and equal to one near the compact support of the current, then extend by zero. Such cutoffs exist by averaging over the compact output group. This works on basic tests and detects any nonzero value, as in \Dref{p.~53}. Therefore
-\[
-                   (\iota_q)_*dK'_{P,q}=dK_{P,q}=0
-                    \quad\Longrightarrow\quad dK'_{P,q}=0 .
-\]
-Taking its class proves the assertion.
-\end{proof}
-
-Only the indicated implication on currents is used. In particular we never pull back a cohomology identity across an open inclusion. For any applicable comparison copy $P^\circ$ we have
-\[
-       C'_{P^{\rm low},q}
-       \ \xmapsto{\ (\iota_q)_*\ }\ C_{P^{\rm low},q}
-       = C_{P^\circ,q}
-                 \quad\text{in the original common target}.
-\]
-The equality on the right uses the path in D after enlarging the original lists. No path invariance on $O'_q$ is asserted.
-
-\subsection{Evaluation after deleting tags}\label{sec:forget}
-
-Let $\mathcal P_j$ be the space of transports alone at position $j$, with sufficiently large finite degree bounds. Write $\overline C_{P,q}$ for the result of forgetting the tag. By \Dref{Lemmas~11.1 and 12.1} we have
+Write $\overline C_{P,q}$ for the image of $C_{P,q}$ under forgetting the tag into the space $\cP$ of transports alone. By \Dref{Lemmas~11.1 and~12.1},
 \begin{equation}\label{eq:forget}
  \overline C_{P,q}=0\quad(n(q)>0),\qquad
- \overline C_{Z,0}=1\quad(Z\in\Sph).
+ \overline C_{Z,0}=\mathbf 1\quad(Z\in\Sph).
 \end{equation}
-The first follows from the drop in stabilizer rank and torsion over $H^*(BG)$ versus freeness on transports. The second is arranged on $Z^{\rm unit}$ and compared to $Z^{\rm low}$ in the original target. We make no unit assumption for a nonsimply connected base. In both cases forgetting a lifted class is the same as first applying $(\iota_q)_*$ and then forgetting.
+Note that forgetting tags from a lifted class $C'_{P,q}$ factors through $(\iota_q)_*$.
 
-Fix a decomposition $\sum_{j=0}^r q_j=\qst$. For the moment take only pieces of energy $\cR<256\pi^2$. Choose a set $J$ of retained positions witnessing negative coordinates in two distinct factors among $A,B,C$. One position can witness both. Let $T_{\rm orig}$ be the usual enlarged target at $\qst$, with the list of all positions kept separate. Let $T'_{\rm prod}$ be its open subset on which the retained direct summands alone have finite generic stabilizer. Let $T'_{\rm ret}$ consist of transports and just the retained tags with finite generic stabilizer. No additional charge condition is imposed on this last space.
+Fix a decomposition $\sum_{j=0}^r q_j=\qst$ of pieces with $R<256\pi^2$, and choose a subset $J$ of positions witnessing negative coordinates in at least two distinct letters among $A,B,C$ (possibly one position witnessing both). Let $T_{\mathrm{orig}}$ be the enlarged target at $\qst$, $T'_{\mathrm{prod}}\subset T_{\mathrm{orig}}$ the open locus where the retained summands alone have finite generic stabilizer, and $T'_{\mathrm{ret}}$ the space of transports with only the retained tags having finite generic stabilizer.
 
-\begin{lem}[Two coordinate witnesses]\label{lem:two}
-The scalar evaluation of this decomposition is unchanged when the tags outside $J$ are forgotten on the individual factors before multiplying. In particular the scalar vanishes if an omitted position has a negative coordinate.
+\begin{lem}[Two-witness deletion]\label{lem:two}
+The scalar evaluation of the product $\prod_{j=0}^r C_{P_j,q_j}$ at $\qst$ is unchanged when tags at all positions $j\notin J$ are forgotten before multiplication. In particular, the scalar vanishes whenever any omitted position $j\notin J$ has $n(q_j)>0$.
 \end{lem}
 
 \begin{proof}
-At generic $t$, excluding the finitely many transport zeros as well, the common stabilizer of the transported retained tags has finite projections to the two witnessed factors by the original conditions. Its identity component lies in $K_i$ for the remaining letter $i$. At least one retained witness has negative charge in some coordinate and therefore satisfies \eqref{eq:Acond}. The identity component is trivial. A closed zero-dimensional subgroup of a compact Lie group is finite. This argument applies on the entire product of the input opens.
+At generic $t$, the common stabilizer of the transported retained tags has finite projections to the two witnessed letters, so its identity component lies in $G_{iD}$ for the third letter $i$. Because at least one retained position has $n(q_j)>0$, its tag satisfies \eqref{eq:Acond}, forcing the identity component to be trivial and hence the stabilizer finite across the entire product domain $D'=\prod_j O'_{q_j}$. (By contrast, under the original target conditions alone, a circle of weights $(2,1)$ in $G_{CD}$ passes the tests at $(-1,-1,0,0)$.)
 
-The distinction from the original conditions matters. At $q=(-1,-1,0,0)$ a circle with weights $(2,1)$ in $G_C\times G_D$ and trivial first two projections meets $G_D$ in a finite group. It passes the original two tests at $q$ and is infinite. This is a subgroup test, independent of whether such a circle occurs geometrically.
-
-Let $D'=\prod_j O'_{q_j}$, ordered by position. Write $D'_J$ for the same product with $\mathcal P_j$ in place of $O'_{q_j}$ when $j\notin J$. The following diagram displays the two factorizations. Composition is taken with the indicated matching of intermediate frames.
+Let $D'_J$ replace $O'_{q_j}$ by $\cP_j$ for $j\notin J$. The composition maps fit into the commutative diagram
 \begin{equation}\label{eq:square}
-\begin{tikzcd}[column sep=large,row sep=large]
- D' \arrow[r,"m'"] \arrow[d,"f_J"'] \arrow[rr,bend left=24,"m_{\rm orig}\circ\prod\iota_{q_j}"]
-       & T'_{\rm prod} \arrow[r,hook,"i"] \arrow[d,"\pi_J"]
-       & T_{\rm orig}\\
- D'_J \arrow[r,"m_J"'] & T'_{\rm ret} &
-\end{tikzcd}
+\begin{tikzpicture}[baseline=(current bounding box.center),>=stealth]
+ \matrix (m) [matrix of math nodes,row sep=2.2em,column sep=3.4em,
+              text height=1.5ex,text depth=0.25ex]
+ {
+  D' & T'_{\mathrm{prod}} & T_{\mathrm{orig}} \\
+  D'_J & T'_{\mathrm{ret}} & \\
+ };
+ \path[->]
+  (m-1-1) edge node[above] {$\scriptstyle m'$} (m-1-2)
+  (m-1-1) edge node[left] {$\scriptstyle f_J$} (m-2-1)
+  (m-1-1) edge[bend left=22] node[above] {$\scriptstyle m_{\mathrm{orig}}\circ\prod\iota_{q_j}$} (m-1-3)
+  (m-1-2) edge[right hook->] node[above] {$\scriptstyle i$} (m-1-3)
+  (m-1-2) edge node[right] {$\scriptstyle \pi_J$} (m-2-2)
+  (m-2-1) edge node[below] {$\scriptstyle m_J$} (m-2-2);
+\end{tikzpicture}
 \end{equation}
-Here $f_J$ forgets individual tags and $\pi_J$ discards their output summands. The top composition is defined by \eqref{eq:prod}. The bottom one is given on all of $D'_J$ by
+where $f_J$ forgets individual tags outside $J$, $\pi_J$ discards their output summands, and $m_J$ maps into $T'_{\mathrm{ret}}$ by $(p,\tau)=\bigl(p_0\cdots p_r,\,\bigoplus_{j\in J}(p_0\cdots p_{j-1})\tau_j\bigr)$. Since the output action is free on transports, all three target spaces on the right have locally free input actions on their output quotients. By \Dref{Lemma~11.1(3)}, evaluation in degree $-I(\qst)=-12$ is invariant under $i$ and $\pi_J$: for the product class $K=m'_*\bigl(\prod C'_{P_j,q_j}\bigr)$,
 \[
-         p=p_0\cdots p_r,\qquad
-         \tau=\bigoplus_{j\in J}(p_0\cdots p_{j-1})\tau_j .
+ \ev(i_*K)=\ev(K)=\ev((\pi_J)_*K)=\ev\bigl((m_J)_*(f_J)_*\textstyle\prod C'_{P_j,q_j}\bigr).
 \]
-The stabilizer argument just made uses no omitted tag, so $m_J$ lands in $T'_{\rm ret}$ even on this larger choice of omitted inputs. These formulas prove the square commutes and justify each inclusion in the diagram.
-
-The output action is free on the transport coordinate. After quotienting by it, each input stabilizer fixes the polynomial tag and hence every evaluation. The three spaces on the right in \eqref{eq:square} therefore have locally free input action on their output quotients. Evaluation in current degree $-12$ is natural under $i$ and $\pi_J$ by \Dref{Lemma~11.1(3)}. In particular for the product class $K$ on $T'_{\rm prod}$,
-\[
-                  \ev(i_*K)=\ev(K)=\ev((\pi_J)_*K).
-\]
-For the last expression, pull back an arbitrary test by the displayed formula for $m_J$ and apply currents from last to first. The pullback ignores the omitted input tags. Basicness for each pair of intermediate frames is preserved as in Section~\ref{sec:diagram}. Equivalently the multilinear map on cohomology is composition on the retained classes and the transport images of all omitted classes. It is well defined on this domain by the graded Leibniz rule. No freeness of partial products is required. This proves the asserted equality of scalars and allows \eqref{eq:forget} to be applied to any omitted factor.
+Pulling back basic tests along $m_J$ ignores the omitted tags while preserving intermediate frame basicness, yielding the claimed factorization and allowing \eqref{eq:forget} on every omitted slot.
 \end{proof}
 
-The same proof with the original targets gives the selection rule of \Dref{Proposition~12.2, p.~54}. In that version retain witnesses to negative charge in each of the first three factors and one negative coordinate sum. The first three projections are then finite and the remaining intersection with $G_D$ is finite by the last witness.
-
-\subsection{Surviving charges and finite differences}
-
-First use the stronger rule. Let
-\[
-                   B_j=\{i\in\{A,B,C\}:q_{j,i}<0\}.
-\]
-Their union is all three letters. If one $B_j$ has at least two letters, retain just that position. Lemma~\ref{lem:two} kills the contribution if any other position has a negative coordinate. Otherwise each $B_j$ has at most one letter. Retain witnesses for $A$ and $B$. A negative $C$ position was omitted, so again the contribution vanishes. Thus a surviving decomposition has exactly one position $j$ with a negative coordinate. In particular, an additional position negative only in $D$ cannot survive.
-
-It follows that $q_j\le\qst$. Under $\cR<512\pi^2/3$ on the pieces, $n(q_j)\le3=n(\qst)$. Since every coordinate of $\qst$ is nonpositive,
-\begin{equation}\label{eq:only}
-                  q_j=\qst,\qquad q_l=0\quad(l\ne j).
-\end{equation}
-In a word of spheres, retain the single tag at $j$ and replace all other factors by the unit of \eqref{eq:forget}. The unit is identity transport with identified Weil algebras \Dref{pp.~44--45}. This yields exactly $\ev(C_{P_j,\qst})$ for the placement $j$, by the equality of evaluations in Lemma~\ref{lem:two}. Summing over placements and multiplying once by eight proves the word formula for the diagram values. The empty word is the round sphere and has value zero.
-
-For a general base use the forward differences $\Delta_i f(\mathbf n)=f(\mathbf n+e_i)-f(\mathbf n)$. Include the standard sphere $S=S^4$ with its low-energy test. For a mixed difference of order $r$ at the origin, D constructs the ordered sums with each variable position independently $Z_{j_i}$ or $S$. The paths removing copies of $S$ identify values. Proposition~12.2 of D thus expresses the difference as
+\begin{proof}[Proof of Theorem~\ref{thm:B}]
+Consider first a mixed forward difference of order $r$ at the origin in a finite diagram for $P\in\cD$ and $Z_1,\dots,Z_k\in\Sph$. Including the standard sphere $S=S^4$ with its low-energy test, \Dref{Proposition~12.2} expresses the difference as
 \begin{equation}\label{eq:mixed}
-         8\,\ev\left(\left[C_P
-               \prod_{i=1}^r(C_{Z_{j_i}}-C_S)\right]_{\qst}\right).
+ 8\,\ev\left(\left[C_P\prod_{l=1}^r(C_{Z_{j_l}}-C_S)\right]_{\qst}\right),
 \end{equation}
-Place the two lists at each variable position in a common list with zero padding. Different positions still use disjoint summands. At a fixed decomposition all choices of witnesses depend only on the charges. Consequently multilinearity permits the use of \eqref{eq:forget} on differences themselves. An omitted zero-charge difference gives $1-1=0$.
+with each variable difference placed in a common zero-padded list and distinct positions in disjoint summands. Since the choice of witness set $J$ depends solely on the charge tuple $(q_0,\dots,q_r)$, multilinearity lets us apply \eqref{eq:forget} directly to each omitted difference, killing any omitted zero-charge difference ($1-1=0$) as well as any omitted negative-charge position. Every omitted difference position in a surviving term therefore has strictly positive coordinate sum $\csum(q_l)\ge 1$.
 
-If all pieces have $\cR<256\pi^2$, the unique negative position in a surviving term has sum at least $-L$. Every other difference position has sum at least one. Thus
+\emph{Part (i) (unrestricted energy).} Under the original selection rule of \Dref{Proposition~12.2}, choose an inclusion-minimal witness set $J$ covering all three negative letters $A,B,C$ and at least one negative coordinate sum. Let $p\ge 1$ be the number of positions in $J$ with $\csum(q_j)<0$. If $p=1$, then $|J|\le 4$, giving $-3=\csum(\qst)\ge -L+(r-4)$ and $r\le L+1$. If $p\ge 2$, no position in $J$ is indispensable for the negative-sum witness, so each uniquely witnesses a letter among $A,B,C$; thus $|J|\le 3$ and $-3\ge -3L+(r-3)$, giving $r\le 3L$. Both bounds yield $r\le 3L$ for $L\ge 1$, while $L=0$ permits no negative coordinates at all.
+
+\emph{Parts (ii)--(iii) ($R<256\pi^2$ and $R<512\pi^2/3$).} Set $B_j=\{i\in\{A,B,C\}:q_{j,i}<0\}$; their union is $\{A,B,C\}$. If some $|B_j|\ge 2$, setting $J=\{j\}$ kills the term by Lemma~\ref{lem:two} whenever any other position has $n(q_l)>0$. Otherwise every $|B_j|\le 1$, and taking $J$ to witness $A$ and $B$ omits a negative-$C$ position, killing the term. Hence every surviving decomposition has \emph{at most one} (and thus exactly one) position $j$ with $n(q_j)>0$. That single position satisfies $\csum(q_j)\ge -L$, while all other difference positions have $\csum(q_l)\ge 1$, yielding
 \begin{equation}\label{eq:degree}
-                       -3\ \ge\ -L+\max(0,r-1).
+ -3\ge -L+\max(0,r-1).
 \end{equation}
-This excludes order zero as well when $L<3$. Otherwise $r\le L-2$, giving in particular the affine bound at $L=3$. Alternatively \eqref{eq:only} forces an omitted zero-charge difference as soon as $r\ge2$ in the affine range.
+For $L<3$ even $r=0$ is excluded; for $L\ge 3$ we get $r\le L-2$. In particular, under $R<512\pi^2/3$ ($L\le 3$), $f_{P,Z}$ is affine and on any word of homotopy spheres the unique negative position satisfies $q_j\le\qst$ with $n(q_j)\le 3=n(\qst)$, forcing
+\begin{equation}\label{eq:only}
+ q_j=\qst,\qquad q_l=0\quad(l\ne j).
+\end{equation}
+Retaining $J=\{j\}$ replaces all other slots by the transport unit $\mathbf 1$ of \eqref{eq:forget}, giving $\ev(C_{P_j,\qst})$; summing over $j$ and multiplying by $8$ yields $\nu(P_1\#\cdots\# P_h)=\sum_j\nu(P_j)$.
 
-\begin{prop}[The unrestricted estimate]\label{prop:3L}
-With the original tag conditions the diagram values in \eqref{eq:mixed} vanish for $r>3L$, and for all $r$ if $L=0$.
-\end{prop}
-\begin{proof}
-Choose an inclusion-minimal set of positions witnessing all three negative first coordinates and a negative coordinate sum. By the original selection rule, every omitted position has nonnegative coordinates in any surviving term. Each omitted difference has sum at least one. Let $p$ be the number of selected positions with negative sum. If $p=1$, at most four positions were selected, and $-3\ge-L+r-4$. Thus $r\le L+1$. If $p\ge2$, no selected position is indispensable for the negative sum. Each must uniquely witness one of three letters, so at most three are selected and $-3\ge-3L+r-3$. Both estimates give $r\le3L$ for $L\ge1$. When $L=0$ no position can supply a negative coordinate.
+\emph{Simultaneous rational extension.} Take one rational unknown per oriented diffeomorphism class in $\cD$, and impose all linear constraints of \Dref{\S12.4} together with all word identities and mixed-difference vanishings established above. Every finite subsystem is realized on a single finite diagram with finite charge rectangles determined backwards from $\qst$ by the lower charge bounds, hence admits a real solution. Every rational linear dependence among the constraints involves finitely many equations and therefore annihilates the prescribed right sides; extending the resulting linear functional on the constraint span to a $\QQ$-basis gives a simultaneous degree $\nu$ satisfying (i)--(iii) via the Newton binomial expansion $f(\mathbf n)=\sum_{\alpha\le\mathbf n}(\Delta^\alpha f)(0)\prod_i\binom{n_i}{\alpha_i}$.
+
+\emph{Stable rank two in $\Sph$.} We use a general cancellation principle for polynomial statistics: if a rational statistic $F$ on a commutative monoid is polynomial along every finite tuple over every fixed translate, and $P,Q$ have equal images in $\QQ\otimes_\ZZ\Gr$, then $F(T+P)=F(T+Q)$ for every $T$. Indeed, $dP+W=dQ+W$ ($d\ge 1$) implies $f(x,y)=F(T+xP+yQ)$ obeys $f(x+d,y)=f(x,y+d)$ on $\NN^2$ (first cancelling $W$ by evaluating $F(T+xP+yQ+kW)$ at $k\ge 1$, hence $k=0$), so $f$ is periodic of period $d$ along direction $(1,-1)$ and therefore constant along it, giving $f(1,0)=f(0,1)$.
+
+Apply this to our simultaneous $\nu$ and set $\alpha=\nu(E)\ne 0$. Since $R(E)=R(-E)=128\pi^2<512\pi^2/3$ \Yref{Theorem~1.1} and every generator $Z$ of $\cV\cap\Sph$ satisfies $R(Z)<128\pi^2$ and hence $\nu(Z)=\nu(-Z)=0$ by \Dref{Corollary~4.2}, part (iii) and Theorem~\ref{thm:A} yield
+\begin{equation}\label{eq:coord-S}
+ \big(\nu(W),\,\nu(-W)\big)=(m\alpha,\,n\alpha)
+ \qquad\text{for }W=mE+n(-E)+A,\quad A\in\cV\cap\Sph.
+\end{equation}
+If $mE+n(-E)+A+T=pE+q(-E)+A'+T$ in $\Sph$, cancelling $T$ in both orientations via the polynomial cancellation principle equates both coordinates of \eqref{eq:coord-S}, forcing $(m,n)=(p,q)$. In particular $H=E\#(-E)$ has $(\nu(H),\nu(-H))=(\alpha,\alpha)\ne(0,0)$ and is exotic. Because reversal exchanges the ordered coordinates, the unoriented type of $rE+sH$ recovers $\{r+s,s\}$ and hence $(r,s)$, even up to independent additions from $\cV\cap\Sph$.
 \end{proof}
 
-\subsection{One degree for all the comparisons}
+We record two immediate consequences within $\Sph$ and $\cD$.
 
-\begin{proof}[Completion of the proof of Theorem~\ref{thm:B}]
-Take one unknown per oriented diffeomorphism type in $\cD$. In addition to the equations in \Dref{\S12.4}, impose the word identities and all mixed-difference vanishings just proved. Fix the cyclic tests determining the integers $\eta_P$ as in D. The equations are linear over $\QQ$ with rational right sides.
-
-For a finite subsystem include all its words, the chosen singles and the comparison copies above, paths equating repeated types, and the stretches forming the products. The charge lower bounds for the fixed tests are independent of the words. Given an upper bound $b$ for a product and componentwise lower bounds $a_i$ for its factors, a contributing charge at $j$ is at most $b-\sum_{i\ne j}a_i$. Applying this backwards through the finite products gives finite rectangles as in \Dref{p.~51}. Include the cylinder problems and all face factors required there. One chooses the common $\mathcal B,U$ on this diagram. Neither the choices of primitives nor the smaller opens need be identified across different finite subsystems. The preceding construction gives a real solution to that subsystem.
-
-Every rational dependence of left sides involves only finitely many equations, hence also annihilates their prescribed right sides. The latter define a rational linear functional on the span of the constraint vectors in the free rational vector space on diffeomorphism types. Extend it to a basis. Its values on the original generators give one $\nu$ with all the required properties. Finally
-\[
- f(\mathbf n)=\sum_{\alpha\le\mathbf n}
-             (\Delta^\alpha f)(0)\prod_i\binom{n_i}{\alpha_i}
-\]
-by expanding the shift operators. The imposed vanishings give the claimed total degrees.
-\end{proof}
-
-\begin{cor}\label{cor:small}
-Suppose each variable satisfies $Y(Z_i)>-8\pi\sqrt{2/3}$. For the same choice of $\nu$, one can impose that $f_{P,Z}$ vanish identically if $L(P)<3$ and have total degree at most $L(P)-3$ otherwise. If $A$ is a word of homotopy spheres with nonnegative Yamabe invariant, then $Y(E+A)=-\beta$.
+\begin{cor}[Small-energy variables, slopes, and punctured balls]\label{cor:small-slope}
+\leavevmode
+\begin{enumerate}[label=\textup{(\roman*)}]
+ \item If every variable $Z_i\in\Sph$ satisfies $Y(Z_i)>-8\pi\sqrt{2/3}$ ($L(Z_i)=0$), the same simultaneous degree can be chosen so that $f_{P,Z}\equiv 0$ for $L(P)<3$ and $\deg f_{P,Z}\le L(P)-3$ for $L(P)\ge 3$.
+ \item For any fixed $Z\in\Sph$, at most one slope $a/b\in\QQ_{\ge 0}$ ($b>0$) can fail to have all powers of $aZ+bE$ pairwise distinct (even unoriented) and stably distinct as oriented types after arbitrary common addition in $\Sph$.
+ \item Removing a coordinate ball from $E$ and $-E$ yields a free rank-two embedding into oriented smoothings of $B^4$ under boundary connected sum (and unoriented separation for punctures of $rE+sH$).
+\end{enumerate}
 \end{cor}
+
 \begin{proof}
-The variable tests have $L(Z_i)=0$. The base alone must witness all original tag requirements, so every surviving difference has positive sum. This gives $-3\ge-L(P)+r$. Impose these linear conditions in the same construction. For the last assertion the word formula gives nonzero degree, and the connected-sum inequality of Kobayashi \cite{Kob} gives the reverse Yamabe bound from $Y(E)=-\beta$.
+For (i), $L(Z_i)=0$ forces the base $P$ alone to supply all negative witnesses, so every difference slot in \eqref{eq:mixed} has positive sum and $-3\ge -L(P)+r$. For (ii), in $V=\QQ\otimes_\ZZ\Gr(\Sph)$ we have $[E]\ne 0$, so at most one $a/b$ solves $[E]+(a/b)[Z]=0$; for any other $x=a[Z]+b[E]\ne 0$, $mx+t=nx+t$ gives $m=n$, and an unoriented equality $mx=nJx$ ($J$ orientation reversal) implies $m^2x=n^2x$, hence $m=n$. For (iii), capping the boundary recovers the closed connected sum canonically since coordinate balls are isotopic and every diffeomorphism of $S^3$ extends across the standard $4$-ball \Mref{Corollary~2.2}.
 \end{proof}

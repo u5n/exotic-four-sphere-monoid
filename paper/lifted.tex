@@ -1,0 +1,169 @@
+\section{Lifted spin monopole degrees and even-order first homology}\label{sec:lifted}
+
+The odd-order restriction in D enters solely where effective bundles and $\ZZ/2$-cohomology are used to lift gauge transformations and count flat connections. Passing directly to actual principal $G=\SU(2)^4$-bundles on a spin rational homology four-sphere $(X,s)$, modulo only the constant ineffective center $K_0$, removes every parity condition. Two structural facts govern the determinant signs: the spinor representation has even Dynkin indices $(12,12,12,32)$, forcing every gauge transformation---even in $H^3$-components---to act with positive Dirac sign, while rotating a quaternionic multiplicity off a ball proves ASD sign invariance under arbitrary oriented adjoint frame changes. Sections~\ref{sec:lifted-cat}--\ref{sec:finite-branch} establish the complete finite-$\pi_1$ branch (Theorem~\ref{thm:D}(i)) with no zero-charge source perturbation; Section~\ref{sec:arbitrary-pi1} treats the separate equivariant first-order source construction for arbitrary fundamental groups (Theorem~\ref{thm:D}(ii)).
+
+\subsection{The lifted gauge category and determinant signs}\label{sec:lifted-cat}
+
+Fix an oriented spin rational homology four-sphere $(X,s)\in\cR$. In \Dref{\S2.1}, take actual principal $G$-bundles $P\to X$ with integer second Chern charges $q=(q_A,q_B,q_C,q_D)\in\ZZ^4$, and take all genuine $G$-bundle automorphisms. The constant ineffective subgroup acting trivially on all fields is the order-$8$ central subgroup
+\[
+ K_0=\{(\epsilon_A,\epsilon_B,\epsilon_C,\epsilon_D)\in\{\pm1\}^4:\epsilon_A\epsilon_B\epsilon_C=1\}\subset Z(G).
+\]
+Form the closed effective configuration quotient by dividing by $K_0$, while keeping the full framed action on punctured problems. Because $\chi(X)=2$, $\sigma(X)=0$, and $BG$ is $3$-connected, the bundle classification and index calculation of \Dref{\S2.2} remain verbatim: the framed virtual index is $I(q)=-4(q_A+q_B+q_C)-24q_D$, with $I(\qst)=12=\dim G$. A \emph{lifted clean endpoint} satisfies the two conditions of \Dref{\S4} in this actual quotient at $\qst=(-1,-1,-1,0)$. On the odd-order subclass $\cD$, this category agrees identically with D's original quotient \Dref{\S2.1}.
+
+\begin{prop}[Gauge and adjoint determinant signs]\label{prop:signs}
+On any $(X,s)\in\cR$:
+\begin{enumerate}[label=\textup{(\roman*)}]
+ \item Every genuine $G$-gauge transformation acts with sign $+1$ on the real Dirac determinant line of the coupled spinor operator.
+ \item Every oriented orthogonal automorphism of the real adjoint bundle acts with sign $+1$ on the real framed ASD determinant line, even when it does not lift to $G$.
+\end{enumerate}
+\end{prop}
+
+\begin{proof}
+\emph{Part (i).} Turn off the zeroth-order couplings equivariantly. Following \Dref{\S2.3}, the sign character on the Dirac block factors through symplectic gauge transformations on the $24$-dimensional quaternionic spinor bundle $W_P$, and is a homomorphism because the space of symplectic connections is affine. Deform a given $G$-gauge transformation $u$ via radial cutoffs to the identity on a small ball $B$ and collar (first contracting $u|_B$ to a constant value, then joining that value to $1\in G$). Since $X\setminus B^\circ$ has the homotopy type of a $3$-complex and $G$ is $2$-connected, trivialize the four $G$-bundles---and compatibly $W_P$---over $X\setminus B^\circ$.
+
+On $W_P$, the restriction of each factor $G_i=\SU(2)\cong S^3$ yields a based map $\rho_i\colon S^3\to\Sp(12)$. By the symplectic sphere fibrations, the first $\Sp(1)$ block generates $\pi_3(\Sp(12))\cong\ZZ$. The clutching Dynkin indices of the four factors are $(12,12,12,32)$: each of $G_A,G_B,G_C$ acts on $W_P$ as $12$ doublets, while $G_D$ acts as $8$ triplets whose weight-square ratio relative to a doublet is $(4+0+4)/(1+1)=4$, giving $8\cdot 4=32$. Each $\rho_i$ is therefore based-homotopic to the corresponding even pointwise power of the first $\Sp(1)$ block. Precomposing with $u|_{X\setminus B^\circ}$, the homotopy stays constant on the identity collar and extends by the identity across $B$. Because the determinant sign is a homomorphism and every exponent $12,12,12,32$ is even, the sign of $u$ is $+1$ on every homotopy component of the gauge group, including $H^3(X;\ZZ)$-components.
+
+\emph{Part (ii).} The symbol of the real ASD operator with coefficient bundle $V$ is that of the negative spin Dirac operator $D^-(S^+,V)$ with quaternionic multiplicity $S^+$ and real twist $V$. Adjoin a second copy $D^-(B_0,V)$ with constant quaternionic multiplicity $B_0$. Deform an oriented orthogonal automorphism $\phi$ of $V$ to the identity on a ball $B$ and collar, and trivialize $S^+$ off $B$. Off $B$, rotate the two quaternionic multiplicities $S^+$ and $B_0$ through $\pi/2$ to conjugate $\phi\oplus\id$ on the first copy to $\id\oplus\phi$ on the second, tapering the rotation smoothly to the identity on the collar of $B$. The homotopy preserves the direct-sum symbol, and lower-order operators form an affine space, so the determinant sign is unchanged. On the second copy, $D^-(B_0,V)$ is a quaternionic-linear spin Dirac operator with real twist, whose determinant is canonically positive under every real automorphism.
+\end{proof}
+
+\subsection{Spin comparison and finite diagrams}\label{sec:spin-comp}
+
+Changing the spin structure $s\mapsto s+\lambda$ by a real sign line $\lambda\in H^1(X;\FF_2)$ while simultaneously twisting $U_A\mapsto U_A\otimes\lambda_\CC$ with its flat sign connection canonically trivializes $\det(U_A\otimes\lambda_\CC)$ (since $\lambda^2=1$) and leaves $c_2(U_A)$ unchanged integrally (since $c_1(\lambda_\CC)^2=0$ in $H^4(X;\ZZ)$). The adjoint bundles, real coupled spinors, genuine gauge groups, stabilizers, and clean endpoints identify canonically in both directions.
+
+\begin{lem}[Spin-change orientation comparison]\label{lem:spin-sign}
+Under the identification $(s,U_A)\leftrightarrow(s+\lambda,U_A\otimes\lambda_\CC)$, lifted clean endpoint counts agree with sign.
+\end{lem}
+
+\begin{proof}\hspace{0pt plus .2em}%
+At charge zero, choose a common quaternionic-linear spin Dirac perturbation (Lemma~\ref{lem:reg} below) making both the untwisted and $\lambda$-twisted spin blocks invertible. On $(X,s+\lambda)$, the image of the original trivial connection is the central flat connection $\lambda$ in $G_A$, whose parallel adjoint frame gives the same ASD sign by Proposition~\ref{prop:signs}(ii). Join the new trivial connection to $\lambda$ along a straight path in the affine space of $G_A$-connections while keeping $B,C,D$ trivial. Along this path, the real coupled Dirac operator splits as $12$ identical real blocks, whose canonical power orientation is positive at invertible ends and agrees with the quaternionic reference orientation of \Dref{Lemma~7.1}. For arbitrary charges $q$, apply the spherical ball-transfer construction of \Dref{Lemma~7.1}, trivializing $\lambda$ on the joining ball; the two $\lambda$-factors cancel in the transmission operators, so determinant signs commute with gluing continuations.
+\end{proof}
+
+Appendix~\ref{app:transport} carries out the line-by-line proof-transport verification of \Dref{\S\S5--11} in this lifted spin category (actual $G$-cocycle patching off bubbles, absence of covering multiplicity at seams since $H^1$ of a tree vanishes, and the full-stabilizer fixed-locus index bound $(8-r/2)d+4m+1\le -3$). Consequently, on every finite diagram of spin problems in $\cR$, \Dref{Propositions~10.2 and~11.3} yield
+\begin{equation}\label{eq:lifted-diagram}
+ C_X=[U^{-1}\Phi_X U],\qquad C_{X\# P}=C_X C_P,\qquad v_X=8\,\ev(C_{X,\qst}),
+\end{equation}
+with $\overline C_{X,q}=0$ whenever $n(q)>0$ for arbitrary $\pi_1(X)$.
+
+\subsection{Toral signs and the finite-\texorpdfstring{$\pi_1$}{π₁} positive scalar curvature count}\label{sec:finite-count}
+
+\begin{lem}[Simultaneous regularization]\label{lem:reg}
+On the closed completion of a punctured problem in $\cR$, given finitely many flat unitary line twists, there exists a common quaternionic-linear zeroth-order perturbation of the spin Dirac operator supported in a ball with $f>0$ making all twisted Dirac operators (and their formal adjoints) simultaneously invertible.
+\end{lem}
+
+\begin{proof}
+Each twisted operator has index zero because $c_1$ is torsion and $\sigma(X)=0$. If one operator has nontrivial kernel and cokernel, pick nonzero sections $\phi\in\ker$ and $\eta\in\operatorname{coker}$; by unique continuation both are simultaneously nonzero at some point $x$ in the ball. In a local parallel trivialization of the flat line, a quaternionic-linear endomorphism maps $\phi(x)$ to $\eta(x)$, producing a nonzero real pairing after bump localization. Thus the first-order derivative from kernel to cokernel has positive rank, so a small parameter reduces the nullity while openness preserves all previously achieved invertibilities. Iterating finitely many times (including products and inverses of all listed characters) yields simultaneous invertibility.
+\end{proof}
+
+\begin{lem}[Relative orientation at a toral flat]\label{lem:toral-sign}
+Fix a charge-zero flat $G$-connection $A$ whose holonomy in each factor lies in a maximal torus, determined by characters $\chi_i\colon H_1(X;\ZZ)\to U(1)$. In each noncentral factor, decompose $\su(2)=\RR\oplus\CC_{\chi_i^2}$ into the fixed axis and the weight-$2$ complex plane. Relative to the trivial connection:
+\begin{enumerate}[label=\textup{(\roman*)}]
+ \item the framed ASD determinant is positive on central factors and on the fixed axis, and agrees with the complex orientation (including the moving frame) on the weight-$2$ plane;
+ \item the coupled Dirac determinant (regularized by Lemma~\ref{lem:reg}, or unperturbed under $s_g>0$) has positive relative sign $+1$.
+\end{enumerate}
+\end{lem}
+
+\begin{proof}
+\emph{Part (i).} Identify the flat adjoint bundles $V_0,V_1$ of the trivial and toral charge-zero $\SU(2)$-bundles on a common bundle, matching their parallel axis-and-plane frames on a small ball $B$ (extending by contraction on a larger ball) and interpolating connections $V_t$ constantly inside $B$. Compare
+\[
+ D^-(S^+,V_t)\oplus D^-(B_0,V_0)
+ \quad\text{with}\quad
+ D^-(B_0,V_t)\oplus D^-(S^+,V_0),
+\]
+where $B_0$ is a constant quaternionic multiplicity. Off $B$, identify multiplicities directly; inside $B$ (where $V_t=V_0$), swap the two blocks with one minus sign; on the connecting annulus, interpolate by an oriented $\pi/2$ two-block rotation using the off-ball trivialization of $S^+$. At both endpoints the interpolations are complex-linear on the weight-$2$ plane and identical on the fixed axis, carrying frame factors unchanged at the ball center. Thus the relative ASD sign reduces to $D^-(B_0,V_t)$, which is quaternionic-linear throughout and invertible at both ends under the perturbation of Lemma~\ref{lem:reg}, giving positive relative orientation.
+
+\emph{Part (ii).} Deform from the trivial flat to $A$ in three stages: first vary $A_D$ with $A_A,A_B,A_C$ trivial (giving copies of the quaternionic spin Dirac with real twist); next vary $A_A$ with $A_B,A_C$ trivial (giving four identical real blocks); finally keep $A_A$ toral (or central) and vary $A_B,A_C$ sequentially, where a parallel traceless diagonal complex structure on $U_A$ induces a complex structure on the entire real coupled Dirac path. Because every intermediate flat end is invertible by Lemma~\ref{lem:reg} (or by the Lichnerowicz formula under $s_g>0$), each stage preserves sign positively.
+\end{proof}
+
+\begin{prop}[Finite-$\pi_1$ positive scalar curvature degree]\label{prop:finite-psc}
+Let $(P,t)\in\cR$ admit a metric of positive scalar curvature and have finite fundamental group $\pi_1(P)$. Then on the unmodified positive cylindrical test of \Dref{\S12.3}, the charge-zero framed degree equals $h(P)=|H_1(P;\ZZ)|^4$.
+\end{prop}
+
+\begin{proof}
+Positive scalar curvature forces $\ps=0$ and $q_i\ge 0$ in all four factors. At $q=0$, every solution is flat, so the framed moduli space is $\Hom(\pi_1 P,G)$, a finite disjoint union of compact $G$-conjugacy orbits. The flat Dirac operator is invertible by the Lichnerowicz formula. On each orbit, flatness and Stokes give $d_A a=0$ for the ASD kernel, and twisted $H^1(\pi_1 P;\ad\rho)=0$ by pulling back to the finite simply connected universal cover and averaging. Hence every orbit is cleanly cut out with framed index zero per factor, and by \Dref{\S12.3} each orbit contributes the Euler number of its cokernel bundle with the relative sign of Lemma~\ref{lem:toral-sign}:
+\begin{itemize}
+ \item A nontoral factor representation has centralizer $\{\pm 1\}$, which acts trivially on the rank-$3$ ASD cokernel bundle; the bundle is trivial and has Euler number $0$.
+ \item A central character ($\chi^2=1$) has trivial orbit (a point) and regular positive ASD block, contributing $+1$.
+ \item A noncentral toral orbit $S^2=\SU(2)/S^1$ has tangent line of circle weight $2$; the axis has zero framed cohomology, so the cokernel bundle is also the complex weight-$2$ tangent bundle of $S^2$ with positive relative sign, contributing $\chi(S^2)=+2$.
+\end{itemize}
+Since every noncentral character pairs with its distinct inverse while central characters are fixed by inversion, summing $+1$ over central characters and $+2$ over inverse pairs gives exactly $|H_1(P;\ZZ)|$ per factor. The four factors decouple into even-dimensional orbits, yielding total framed degree $|H_1(P;\ZZ)|^4=h(P)$.
+\end{proof}
+
+\subsection{The finite-\texorpdfstring{$\pi_1$}{π₁} product law, spin averaging, and even-order spun lens spaces}\label{sec:finite-branch}
+
+We now complete the proof of Theorem~\ref{thm:D}(i), keeping it completely independent of Section~\ref{sec:arbitrary-pi1}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:D}(i)]
+For a lifted clean base $(Z,s)$ and a finite-$\pi_1$ positive-scalar-curvature manifold $(P,t)\in\cR$, place $Z$ first with its clean punctured test \Dref{Proposition~5.1} and $P$ second with the positive test of Proposition~\ref{prop:finite-psc}. Because $P$ carries no negative charges, any positive charge on $P$ or in the conjugation $U^{\pm 1}$ would force a charge strictly below $\qst$ on $Z$, where $Z$ is empty. At $(\qst,0)$ the tag of $Z$ makes the action locally free; the vertical Thom fiber integral of \Dref{\S12.3} evaluates Proposition~\ref{prop:finite-psc} on the fiber, giving $v_{Z\# P}=h(P)v_Z$ with the single center factor $8$ absorbed on $Z$.
+
+To construct the simultaneous degrees in the finite branch, run the low-energy diagram argument of Section~\ref{sec:additivity} using raw series on homotopy-sphere variables over arbitrary fixed spin bases (using only \Dref{Lemma~12.1} for the homotopy-sphere unit, and Proposition~\ref{prop:finite-psc} for finite-$\pi_1$ positive bases), imposing all clean values, the product law \eqref{eq:thmD-prod}, and the mixed-difference vanishings via rational linear extension as in Section~\ref{sec:additivity}.
+
+Spin structures on $X\in\cR$ form a torsor over $H^1(X;\FF_2)$, with $\Spin(X\# Y)\cong\Spin(X)\times\Spin(Y)$ naturally under oriented diffeomorphisms. Define the oriented average
+\[
+ \bar\nu(X)=|\Spin(X)|^{-1}\sum_{s\in\Spin(X)}\nu_s(X).
+\]
+By Lemma~\ref{lem:spin-sign}, $\bar\nu$ agrees with every clean integer. For repeated copies of a piece with $d=|\Spin|$ spin structures, averaging independently and uniformly over spin assignments preserves total polynomial degree by the factorial-moment identity
+\begin{equation}\label{eq:spin-avg}
+ \mathbb E\prod_{j=1}^d\binom{M_j}{a_j}
+ =\binom{n}{\sum a_j}\binom{\sum a_j}{a_1,\dots,a_d}d^{-\sum a_j}
+\end{equation}
+(proved by counting disjoint labeled subsets of $\{1,\dots,n\}$), where $M_j$ counts copies assigned spin structure $j$.
+
+Now fix any integer $n\ge 1$ and form the spun lens manifold
+\[
+ B_n=\partial\bigl((L(n,1)\setminus\operatorname{int}D^3)\times D^2\bigr).
+\]
+The codimension-$3$ product-framed surgery argument of \Dref{\S4.1} holds for \emph{every} $n\ge 1$, including $n=2$ and all even $n$: it kills the $S^1$-generator, yields $\chi(B_n)=2$, $\pi_1(B_n)=\ZZ/n$, a spin structure induced from a framing of $L(n,1)\setminus\operatorname{int}D^3$, an orientation-reversing disk reflection $-B_n\cong B_n$, and a metric of positive scalar curvature. Hence $\bar\nu(B_n)=0$ and $h(B_n)=n^4$. For $W=B_n\# mE\# l(-E)$, the affine polynomiality in homotopy-sphere variables together with \eqref{eq:thmD-prod} at $(m,l)=(1,0)$ and $(0,1)$ (and Theorem~\ref{thm:A}) yields
+\[
+ \big(\bar\nu(W),\bar\nu(-W)\big)=n^4\alpha\,(m,l).
+\]
+Topological sphere recognition \Dref{\S4.1} shows all $W$ at fixed $n$ are homeomorphic to $B_n$. The ordered pair distinguishes oriented diffeomorphism types and $\{m,l\}$ distinguishes unoriented types. Whenever $m+l>0$, at least one orientation has nonzero degree, forcing an ordinary solution at $q\le\qst$ for every metric. By Proposition~\ref{prop:attain} and Theorem~\ref{thm:C}(ii) (as $Y(B_n)>0>-\beta$), no metric can achieve $\int_W(s_g^-)^2=128\pi^2$, giving $\int_W(s_g^-)^2>128\pi^2$ for every smooth metric. At $m+l=1$, Kobayashi's connected-sum inequality \cite{Kob} matches $Y(B_n\# E)\ge Y(E)=-\beta$, proving exact unattained $Y(B_n\# E)=Y(B_n\#(-E))=-\beta$.
+\end{proof}
+
+Note why passing to actual $G$-bundles is indispensable: on $B_2$, the $16$ framed central representations are genuinely distinct, whereas quotienting by non-lifting $K_0$-valued characters would collapse them eight at a time and destroy the $2^4=16$ character factor.
+
+\subsection{Separate extension: zero-charge transport class for arbitrary \texorpdfstring{$\pi_1$}{π₁}}\label{sec:arbitrary-pi1}
+
+To normalize degrees across arbitrary spin rational homology four-spheres (including infinite $\pi_1$ where $H^1(\pi_1 X;\ad\rho)$ need not vanish), we establish the transport identity
+\begin{equation}\label{eq:U-unit}
+ \overline C_{X,0}=h(X)\,\mathbf 1
+\end{equation}
+for every $(X,s)\in\cR$. This section is the sole analytic input separating Theorem~\ref{thm:D}(ii) from the finite branch Theorem~\ref{thm:D}(i).
+
+\begin{prop}[Zero-charge transport class]\label{prop:U-unit}
+For every $(X,s)\in\cR$, the tag-forgotten zero-charge class on a dedicated regularized test satisfies $\overline C_{X,0}=h(X)\,\mathbf 1$.
+\end{prop}
+
+\begin{proof}
+We construct an equivariant first-order source isolating the finitely many full-rank toral orbits at charge zero, without assuming vanishing of twisted $H^1$.
+
+\emph{Step 1: Isolating the full-rank locus.} Equip a dedicated copy of $X$ at charge zero with the common spin Dirac perturbation of Lemma~\ref{lem:reg} covering all characters of $H_1(X;\ZZ)$ (extended by the identity on gauge coefficients). On the unbroken interior problem at $q=0$, any solution whose stabilizer has full rank $4$ contains a maximal torus $T\subset G$. Its central sign $(-1,1,1,1)$ forces $\ps=0$, ASD at $q=0$ forces flatness, and commuting with $T$ forces all holonomy into $T$. The full-rank locus therefore consists precisely of the finitely many $G$-orbits $O=G/H$ of toral flat connections, indexed factorwise by characters modulo inversion. At any boundary break of the unmarked zero single, stability forces positive charge outside the main vertex and hence a negative coordinate on the main vertex, dropping stabilizer rank below $4$ \Dref{Lemma~12.1}. Since full rank is closed under compact group convergence, face corrections stay outside small disjoint tubes around the toral orbits, with stabilizer rank $<4$ on the compact complement.
+
+\emph{Step 2: Normal kernel splitting.} At a framed toral point $x\in O$ with stabilizer $H$ (a product of $\SU(2)$ and $S^1$ factors) and framed linearization $D_x$, the coupled Dirac block is invertible by Lemma~\ref{lem:reg}. Central factors have zero framed ASD kernel and cokernel; in each noncentral factor, the fixed real axis has zero framed cohomology, while the remaining domain, range, and frame all carry pure circle weight $2$ with factorwise framed index $0$. Thus $\ker D_x$ and $\operatorname{coker}D_x$ have equal complex dimension in each factor, and $T_x O$ contributes one weight-$2$ complex line per noncentral factor. We obtain an $H$-equivariant splitting and a factorwise complex-linear injection
+\begin{equation}\label{eq:normal-split}
+ \ker D_x=T_x O\oplus V,\qquad
+ J\colon V\hookrightarrow\operatorname{coker}D_x,\qquad
+ \operatorname{coker}D_x/J(V)\simeq T_x O.
+\end{equation}
+
+\emph{Step 3: Intrinsic loop-holonomy first-order source.} Choose a transverse $H$-invariant slice to $O$ in the smooth framed configuration space. Temporarily framing an interior point in the thick region, take the holonomy tuple of a finite generating set of based loops. For an infinitesimal ASD deformation $a$ at the flat connection $x$, Stokes gives $d_A a=0$, so the derivative of loop holonomy is a group $1$-cocycle; if it is tangent to simultaneous conjugation, subtracting the coboundary kills all generators, so integration from the basepoint yields a single-valued gauge primitive and places the tangent in $T_x O$. Projection normal to the conjugation orbit thus embeds $V$ into a finite-dimensional representation. Choosing an $H$-equivariant left inverse on that vector space and a right inverse to the cokernel projection spanned by thick smooth columns \Dref{Lemma~6.1}, multiplying the normal holonomy coordinate by the columns, cutting off smoothly inside the tube, averaging over $H$, and extending $G$-equivariantly across the tube $G\times_H\mathrm{slice}$ produces a smooth source vanishing along $O$ whose derivative vanishes on $T_x O$ and realizes $J$ on $V$. Removing the temporary basepoint frame descends the construction by simultaneous conjugation, and loop transports on fixed compact paths have compact field derivatives at equation order as in \Dref{Lemma~9.1}. Extend this one-parameter family (supported inside disjoint interior tubes) to all later faces before choosing a small nonzero parameter $\epsilon$.
+
+Eliminating the complement on which $D_x$ is invertible yields reduced derivative $\epsilon J+O(\epsilon^2)$ on $V$, making $O$ locally the entire zero set for small $\epsilon\ne 0$ with cokernel bundle $T_x O$; because the Schur complement is $H$-equivariant and complex-linear on each weight-$2$ block, normal elimination preserves the complex relative sign of Lemma~\ref{lem:toral-sign} independently of the sign of $\epsilon$.
+
+\emph{Step 4: Uniform exclusion of extra full-rank points.} Let $T\subset H$ be the maximal torus. By Step 2, $D_x$ has zero kernel and cokernel on $T$-fixed variations transverse to $O$. Any full-rank stabilizer inside the tube conjugates into $H$ to contain $T$, so the implicit function theorem on the $T$-fixed slice forces $x$ to be the unique nearby $T$-fixed zero uniformly for all small $\epsilon$. Compactness off the tubes at $\epsilon=0$ rules out any other full-rank zeros once $\epsilon\ne 0$ is fixed.
+
+\emph{Step 5: Evaluation.} On each isolated orbit $O$, choose zero tag and constant-polynomial transport along a fixed path throughout the tube, collapsing the output quotient of its transport image to the identity-transport point \Dref{\S10.2}. Thick stabilization \Dref{Lemma~8.1, \S10.3} identifies the degree-$0$ pushforward scalar with the framed Euler integral of $\operatorname{coker}/JV\simeq TO$, namely $\chi(O)\mathbf 1$ with positive sign (by Lemma~\ref{lem:toral-sign}). Outside the tubes, tags have generic stabilizer rank $<4$; subtracting the isolated orbit currents leaves a closed remainder killed on transports by \Dref{Lemma~11.1(2)}. Summing $\chi(O)$ over all four independent factors counts $+1$ per central character and $+2$ per noncentral inverse pair, yielding $\overline C_{X,0}=|H_1(X;\ZZ)|^4\mathbf 1=h(X)\mathbf 1$.
+\end{proof}
+
+\begin{ex}[Nonzero normal kernel stress test: $B_3\# B_3$]
+On $X=B_3\# B_3$ ($\pi_1=C_3*C_3$), consider a doublet representation mapping both generators to nontrivial cube roots $\zeta^a,\zeta^b$ in the same circle. Because $1+\zeta^k+\zeta^{2k}=0$, any complex pair is a cocycle while coboundaries span one line, giving $\dim_\CC H^1=1$: the framed flat component is $S^2\times S^2$ with a $2$-dimensional diagonal orbit, so finite abelianization cannot substitute for finite $\pi_1$ in Proposition~\ref{prop:finite-psc}. In \eqref{eq:normal-split}, $J$ injects the extra complex normal line into the $2$-dimensional cokernel, leaving one weight-$2$ line of Euler number $2$. Across the $9$ characters ($1$ central, $4$ inverse pairs), Proposition~\ref{prop:U-unit} gives $(1+4\cdot 2)^4=9^4=(3^4)^2$, matching the product of the two finite positive tests.
+\end{ex}
+
+\begin{proof}[Proof of Theorem~\ref{thm:D}(ii)]
+Given Proposition~\ref{prop:U-unit}, forgetting the second tag in a clean product $Z\# P$ by \Dref{Lemma~11.1(3)} and comparing to the dedicated zero test yields $\nu_{s\# t}(Z\# P)=h(P)\nu_s(Z)$ for arbitrary $\pi_1(P)$ whenever $L(P)=0$. Since Mayer--Vietoris gives $h(X\# P)=h(X)h(P)$ and $h(S^4)=1$, setting $A_X=C_X/h(X)$ and $f_X=v_X/h(X)$ preserves $A_{X\# P}=A_X A_P$ while normalizing the transport unit to $\overline A_{X,0}=\mathbf 1$ for every $X\in\cR$.
+
+The energy bounds of Lemma~\ref{lem:energy} and the smaller-open lifts of Lemma~\ref{lem:taglift} require only spin completion, integer Chern--Weil numbers, and $R(X)$, so they hold identically on $\cR$ without perturbing energy singles. Replacing $C$ by $A$ in the mixed-difference formula \eqref{eq:mixed} gives
+\[
+ 8\,\ev\left(\left[A_P\prod_{l=1}^r(A_{X_{j_l}}-A_{S^4})\right]_{\qst}\right),
+\]
+where multiplicativity of $h$ matches term by term and $\overline A_{X,0}-\overline A_{S^4,0}=\mathbf 1-\mathbf 1=0$ kills every omitted zero-charge difference. The witness-counting arguments of Section~\ref{sec:additivity} then yield total degree $\le 3L$ (vanishing for $L=0$), $\le L-2$ when all $R<256\pi^2$ (vanishing for $L<3$), and additivity of $F=\bar\nu/h$ when all $R<512\pi^2/3$; multiplying back by $\prod h(X_i)$ yields the weighted word law. Spin averaging via \eqref{eq:spin-avg} preserves all degree bounds. Finally, for any $M\in\cR$ with $Y(M)\ge 0$, $F(M\# E)=F(E)=\alpha\ne 0$ gives $\bar\nu(M\# E)=h(M)\alpha\ne 0$, while Kobayashi's inequality \cite{Kob} and Theorem~\ref{thm:C}(ii) with Proposition~\ref{prop:attain} establish exact unattained $Y(M\# E)=Y(M\#(-E))=-\beta$.
+\end{proof}

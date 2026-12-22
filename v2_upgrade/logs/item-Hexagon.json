@@ -1,0 +1,24 @@
+{
+ "url": "https://hexagonmath.org/api/query?search_query=id:2612.01801%20OR%20id:2612.01696%20OR%20id:2612.04956%20OR%20id:2612.00992",
+ "utc": "2026-12-21T23:59:25.338750+00:00",
+ "sha256": "99d0c8cf9f3221324d0ed469c56f8e22c1417380981a4dd4218e38489734597c",
+ "status": 200,
+ "text": [
+  [
+   "An explicit description of the Alpöge–Claude homotopy 4-sphere",
+   "The goal of this expository note is to provide an explicit picture of one of the recent homotopy $4$-spheres for anyone interested in investigating it further. We draw balanced genus-$9$ trisection diagrams for the Alpöge–Claude sphere $X_1$ and the quotient $Q$ of a homotopy $S^2\\times S^2$ by an involution. The torus surgery from $Q$ to $X_1$ changes just two curves. Destabilizing the trisection of $Q$ gives another proof that $Q$ is diffeomorphic to $S^4$. From the trisection of $X_1$ we obtain a Kirby diagram with three $1$-handles, six $2$-handles and three $3$-handles. Using the six attaching words, we give a computer-assisted proof that $X_1$ is a homotopy $4$-sphere."
+  ],
+  [
+   "Stable equivalence of homotopy 4-spheres and exotically knotted tori",
+   "We explain how the homotopy 4-spheres of Alpöge–Claude and OpenAI arise by torus surgery and knot surgery on S^4, respectively, and show that one stabilization by either S^2 x S^2 or CP^2 # - CP^2 makes them standard. We also obtain two infinite families of smoothly knotted, topologically trivial tori in S^4, distinguished by the Seiberg–Witten invariants of their double branched covers."
+  ],
+  [
+   "CP², 2CP², and 3CP² Admit Infinitely Many Unmarked Exotic Smoothings with Negative Yamabe Invariant",
+   "Building on the Airy nonabelian monopole theory of OpenAI (December 2026), we prove that CP², 2CP², and 3CP² each admit infinitely many pairwise nondiffeomorphic unmarked exotic smoothings—extending to connected sums with odd-order spun lens spaces B_n and H_g = #^g(S¹ × S³)—with strictly negative smooth Yamabe invariant (addressing Kirby's list, K3, and Rosenberg's 2007 conjecture). On M_k = k(CP²-bar) (k in {1, 2, 3}), coupling to K-hat = (Spin(4) × SU(2)⁴)/<(-1; -1, -1, -1, +1)> with triple twist w₂(P_A) = w₂(P_B) = w₂(P_C) = w₂(TX), w₂(P_D) = 0 keeps index zero, eliminates marked stabilizers, and gives bare CP²-bar moduli space (S²)³ with Euler count ±6. Connected-sum polynomiality and orientation-sign squaring establish all-pairs unmarked nondiffeomorphism and uniform bounds Y <= -4π√(8 - 2k) < 0 for m = 1 and all sufficiently large m, giving non-spin definite counterexamples to Rosenberg's conjecture (unconditionally for k = 2, 3, and in the small-perturbation chamber for k = 1)."
+  ],
+  [
+   "A symplectic homotopy $S^2 \\times S^2$ and surgeries on its fixed torus",
+   "We construct a symplectic form of negative first Chern degree on a homotopy \\(S^2\\times S^2\\). An involution reverses the form and fixes a torus. Two punctured elliptic curves join to give a symplectic surface of genus nine representing the canonical class. The classification of ruled symplectic surfaces then distinguishes this manifold from the standard product. Surgery on the fixed torus gives infinitely many further smooth structures on \\(S^2\\times S^2\\). Their small-chamber Seiberg--Witten invariants have absolute values \\(3,7,11,\\ldots\\). Each filled manifold is a double cover of a homotopy four-sphere branched along a torus."
+  ]
+ ]
+}

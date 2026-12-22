@@ -1,0 +1,79 @@
+\section{Calibrated meridian variations of crossed fillings}\label{sec:meridians}
+
+The crossed filling $E$ of Y closes four boundary tori along a single baseline choice of unit-base meridians. Moving the Dehn filling surgery inside four deep ordinary double-cusp corners and shearing the angular coframes by a smooth horizontal interior one-form leaves the canonical volume form $(\rho')^2$ identically unchanged. Every replaced corner disk stays wholly calibrated for the Dirichlet exchange theorem of Y, transferring the nonzero mod-$3$ reduced degree, the K\"ahler--Einstein core exhaustion, and the chirality obstruction across the entire eight-integer parameter space $(\ZZ^2)^4$. This section is completely independent of the lifted even-order extension of Section~\ref{sec:lifted}.
+
+\subsection{Corner selection and framed meridian shear}\label{sec:meridian-corners}
+
+Adopt the oriented marked exterior of \Yref{Theorem~4.1}. On each of the four boundary $3$-tori ($j=0,1,2,3$), orient a unit-base meridian to have base degree $+1$ and write it as $\mu_j+v_j$, where $\mu_j$ is the baseline circle of origins and $v_j\in\ZZ^2$ lies in the fixed integral fiber lattice. Set $\mathbf v=(v_0,v_1,v_2,v_3)\in(\ZZ^2)^4$ and write $E_{\mathbf v}$ for the resulting oriented smooth homotopy four-sphere, so $E_{\mathbf 0}=E$.
+
+In the circuit decomposition of \Yref{\S\S4.1--4.2}, select the four ordinary double-point corners $04,05,07,23$---one per circuit, avoiding the two index-two slots $25$ and $67$. Around each selected corner, the linking $2$-torus is given in tubular seam coordinates by holding both normal moduli constant, and its two angular circles furnish an integral basis. Increasing both depths simultaneously follows a product path over the corner rectangle into the boundary collar via the constant integral basis change of \Yref{\S4.2}, and continuing radially across the attached disk isotops the linking torus onto the core of its cap. Because the two transverse depth directions are independent of the torus point across the rectangle and affine collars, the normal framing transports without torus winding (equivalently, enlarging each cap base disk by a disjoint narrow finger along the path slides a concentric subdisk smoothly into the corner).
+
+Excising a small concentric product disk $D^2\times T^2$ at each selected corner and regluing by the boundary diffeomorphism
+\begin{equation}\label{eq:shear}
+ (\theta,\phi)\longmapsto(\theta,\phi+v\theta),\qquad
+ \theta\in\RR/2\pi\ZZ,\quad \phi\in(\RR/2\pi\ZZ)^2,
+\end{equation}
+changes the $j$-th meridian by $v_j$ in the transported basis (matching the lower-unitriangular matrix in $(\text{base},\text{fiber})$ order and the affine extension convention of \Yref{\S4}). Performing \eqref{eq:shear} on the four disjoint corner disks therefore realizes the marked filling $E_{\mathbf v}$ directly inside the deep cusp geometry.
+
+\subsection{Wholly calibrated cusp replacement}\label{sec:calibrated-shear}
+
+Work first with the degree metrics of \Yref{Proposition~8.1}. Deep inside each ordinary double corner $04,05,07,23$---before any strip splice---the metric and Hermitian structure agree with the exact product cusp model: in logarithmic coordinates $x_i=\log(t_i/T)$ ($i=1,2$), with orthonormal coframe $a_i=dx_i$, $b_i=t_i^{-1}d\phi_i$,
+\[
+ g=\sum_{i=1}^2(a_i^2+b_i^2),\qquad \rho=\sum_{i=1}^2\epsilon_i\,a_i\wedge b_i,
+\]
+where $\epsilon_i\in\{\pm 1\}$ fixes the complex orientation. Choose collar and interior buffer widths $D$ as required by \Yref{Theorem~7.1 and Lemma~7.2}, fix a disk $|x|\le R$ with $R>3D+3$, and then choose $T$ large depending on $|v|$ and $(R,D)$ (followed by the global degeneration parameter $W$ sufficiently large so both depths in $[T e^{-R-D},T e^{R+D}]$ lie inside the exact product cusp).
+
+On a fresh copy of the disk $|x|\le R$, let $\theta$ be the polar angle in the $x$-plane, choose a smooth radial cutoff $\chi(|x|)$ equal to $0$ near $x=0$ and $1$ for $|x|\ge R-D-1$, and form the smooth interior one-form $\lambda=\chi(|x|)\,d\theta$. Define the sheared coframe and pre-corrected metric by
+\begin{equation}\label{eq:sheared-coframe}
+ b_i'=t_i^{-1}(d\phi_i+v_i\lambda),\qquad
+ g'_{\mathrm{pre}}=\sum_{i=1}^2\bigl(a_i^2+(b_i')^2\bigr).
+\end{equation}
+On the outer collar $|x|\ge R-D-1$, $\lambda=d\theta$ makes \eqref{eq:sheared-coframe} the exact pullback of the product cusp under \eqref{eq:shear}, while on the interior $\lambda$ is a smooth globally defined one-form (no multivalued map is interpolated). In unwrapped charts, $\phi$-translation remains an isometry and the coframe difference $b_i'-b_i=v_i t_i^{-1}\lambda$ satisfies
+\[
+ \norm{b_i'-b_i}_{C^k}=O_{R,D,k}(|v|/T)
+\]
+for every prescribed finite $k$, independent of angular periods because $\lambda$ vanishes near $x=0$.
+
+\begin{lem}[Exact preservation of the canonical volume form]\label{lem:rho-inv}
+In the unitary frame dual to $(a_i,b_i')$, define the primed canonical connection by the real potential $-\sum_{i=1}^2\epsilon_i b_i'$ (matching the cusp Chern potential $-\sum\epsilon_i b_i$ since $db_i=-a_i\wedge b_i$). Its curvature $\rho'=-\sum_{i=1}^2\epsilon_i db_i'$ satisfies
+\begin{equation}\label{eq:rho-prime}
+ \rho'=\sum_{i=1}^2\epsilon_i\,a_i\wedge b_i'-\sum_{i=1}^2\epsilon_i v_i t_i^{-1}d\lambda,\qquad
+ (\rho')^2=2\dd V_{g'_{\mathrm{pre}}}=2\dd V_g,
+\end{equation}
+and agrees on the collar with the exact pullback of the cusp canonical connection under \eqref{eq:shear}.
+\end{lem}
+
+\begin{proof}
+Differentiating $b_i'=t_i^{-1}(d\phi_i+v_i\lambda)$ using $d(t_i^{-1})=-a_i t_i^{-1}$ yields
+\[
+ db_i'=-a_i\wedge b_i'+v_i t_i^{-1}d\lambda,
+\]
+giving the first formula in \eqref{eq:rho-prime}. Because $\lambda$ depends solely on the two-dimensional base variables $(x_1,x_2)$, its exterior derivative $d\lambda$ is proportional to $a_1\wedge a_2$ (purely horizontal). Consequently, both $(d\lambda)^2$ and $(a_i\wedge b_i')\wedge d\lambda$ vanish identically, leaving
+\[
+ (\rho')^2=2\epsilon_1\epsilon_2\,a_1\wedge b_1'\wedge a_2\wedge b_2'
+ =2\epsilon_1\epsilon_2\,a_1\wedge b_1\wedge a_2\wedge b_2,
+\]
+since $b_1'\wedge b_2'\equiv b_1\wedge b_2\pmod{a_1,a_2}$. On the collar, $d\lambda=0$ and all original coframe expressions are $\phi$-independent, so the connection and curvature pull back identically under \eqref{eq:shear}.
+\end{proof}
+
+Applying the polar correction of \Yref{Proposition~8.1} to $(g'_{\mathrm{pre}},\rho')$ (which is the identity on the collar) and transporting the canonical connection and tautological identification from the logarithmic frame produces a calibrated metric with all $C^k$-deviations $O_{R,D,k}(|v|/T)$. Choosing $T$ large enforces the tautological and covariant-derivative bounds of \Yref{\S6}, making each replacement disk \emph{wholly calibrated} (including the exact spin-connection modification of \Yref{\S6}), without interpolating any spinor through zero.
+
+\subsection{Dirichlet exchange, recovery metrics, and proof of Theorem~\ref{thm:G}}\label{sec:meridian-proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:G}]
+\emph{Step 1: Nonvanishing clean degree modulo $3$.} Both the original corner disks and their sheared replacements are wholly calibrated, and removing the four codimension-$2$ disk interiors leaves a connected exterior carrying the unchanged degree metric and a fixed calibrated ball away from the four corners. In the unwrapped cusp charts, the circular boundary $|x|=R$ has bounded second fundamental form and fixed collar radius; counting angular translates gives chart multiplicity at most $C_{R,D}T^2$ (comparable on enlargements) while downstairs areas and volumes are $O_{R,D}(T^{-2})$. Because the exceptional cost of the unchanged exterior (including buffers) is $o(W^{-1})$ \Yref{Proposition~8.1}, its product with $C_{R,D}T^2$ tends to zero as $W\to\infty$ for fixed $T$. Thus the calibration and pinning estimates of \Yref{Proposition~6.1 and Corollary~6.2} hold on the closed manifolds $E,E_{\mathbf v}$ and on every cut piece.
+
+Each $E_{\mathbf v}$ is a smooth homotopy four-sphere \Yref{Theorem~4.1} with a unique spin structure. In the reduced equation, the combined spin-gauge structure and reference line are functorial \Yref{\S6}, with the central spin sign canceling the diagonal gauge sign; relative sectors on the unchanged exterior retain identical boundary data because \eqref{eq:shear} matches canonical collar identifications. By \Yref{Corollary~6.2 and Proposition~5.2}, the symmetrically perturbed full equations are free, empty at lower charges, and have full degree congruent modulo $3$ to the reduced degree (closed reduced index $-11-1+12=0$). By \Yref{Lemma~7.4}, each old and new wholly calibrated Dirichlet disk contributes a single regular solution on the specified branch, while the connected exterior has index zero by index additivity \Yref{\S7}. Applying the Dirichlet exchange theorem \Yref{Theorem~7.1} before and after replacement preserves the absolute reduced degree:
+\[
+ |\nu_{\mathrm{red}}(E_{\mathbf v})|=|\nu_{\mathrm{red}}(E)|.
+\]
+Since $\nu_{\mathrm{red}}(E)\equiv\pm 1\pmod 3$ by \Yref{Theorem~10.3}, every $E_{\mathbf v}$ admits a clean endpoint with $\nu(E_{\mathbf v})\equiv\pm 1\pmod 3$.
+
+\emph{Step 2: Exact unattained Yamabe invariant and reverse vanishing.} Consider the recovery metrics of \Yref{Proposition~11.1} parameterized by an expanding truncation $S_j\to\infty$ of the complete K\"ahler--Einstein core $U$. For each $j$, pick $T_j$ large enough that $T_j e^{-R-D}>3S_j$ (absorbing bounded depth shifts) so the shear box lies strictly outside the truncation interpolation, and then choose $W_j$ sufficiently large for both the recovery metric and the exact double-cusp box. Performing the smooth replacement \eqref{eq:sheared-coframe} keeps curvatures uniformly bounded on a region of downstairs volume $O_{R,D}(T_j^{-2})\to 0$. Hence the exhaustion by the exact same complete K\"ahler--Einstein core $U$ and the negative-scalar-energy limit $\int(s^-)^2\to 128\pi^2$ persist verbatim on $E_{\mathbf v}$.
+
+This yields $Y(E_{\mathbf v})\ge -\beta$, while the nonzero clean degree gives $Y(E_{\mathbf v})\le -\beta$ by \Dref{Corollary~4.2}. Because the oriented K\"ahler--Einstein core $U$ and its punctured rational curve $\CC^\times\hookrightarrow U$ are completely unchanged, Corollary~\ref{cor:local} and Lemma~\ref{lem:entire} apply verbatim to the reversed recovery sequence on $-E_{\mathbf v}$, producing an empty clean endpoint and $\nu(-E_{\mathbf v})=0$. Finally, since $E_{\mathbf v}$ is a homotopy four-sphere, it has no connected double cover, so Proposition~\ref{prop:attain} enforces the strict metric inequality $\int_{E_{\mathbf v}}(s_g^-)^2>128\pi^2$ for every smooth metric $g$.
+\end{proof}
+
+\begin{rem}[Marked parameters versus unmarked rank]
+All members $E_{\mathbf v}$ have energy $R(E_{\mathbf v})=\beta^2<512\pi^2/3$ and $(\nu(E_{\mathbf v}),\nu(-E_{\mathbf v}))=(\nu(E_{\mathbf v}),0)$, forming a one-row statistic under any single degree satisfying Theorem~\ref{thm:B}. By Proposition~\ref{prop:polar}(iv), this single scalar degree cannot separate unmarked diffeomorphism types among $\{E_{\mathbf v}\}$, and the eight integer parameters of the marked construction do not by themselves imply infinitely many unmarked smooth structures. Setting $a_{\mathbf v}=\nu(E_{\mathbf v})/\nu(E)\in\QQ^\times$, if $[E_{\mathbf v}]$ lies in the rational plane $U=\langle[E],[-E]\rangle\subset V$, its only possible value is $a_{\mathbf v}[E]$; any failure of $[E_{\mathbf v}]=a_{\mathbf v}[E]$ in $V$ would immediately yield a stable free triple in $\Sph$.
+\end{rem}
