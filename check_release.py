@@ -296,7 +296,7 @@ def check_drafts(title, tex, names):
     abstract = metadata.split("## Abstract\n", 1)[1].split("\n## ", 1)[0].strip()
     expected = tex.split(r"\begin{abstract}", 1)[1].split(r"\end{abstract}", 1)[0].strip()
     expected = (expected.removeprefix(r"\noindent").lstrip().replace(r'\"a', "ä")
-                .replace("---", "—").replace("--", "–"))
+                .replace(r"\#", r"\sharp").replace("---", "—").replace("--", "–"))
     assert abstract == expected, "Draft abstract differs from the TeX abstract"
     assert 0 < len(abstract.split()) <= 250
     declarations = issue.split("| Use | Declarations |", 1)[1]
